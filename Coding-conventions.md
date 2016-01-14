@@ -14,7 +14,7 @@ Comments marked with "Comment -" do not actually belong in the file, as you may 
 
 ***
 # Commenting
-- Doxygen is used to generate documentation
+- [Doxygen](https://www.stack.nl/~dimitri/doxygen/manual/index.html) is used to generate documentation
 - Add at least some brief documentation to every public class, method and variable before merging into master
 
 **[Documented class header sample](https://drive.google.com/open?id=0B7yNTwO_KgKXZE14SjlZYVYxYXM)**
