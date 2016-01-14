@@ -8,9 +8,13 @@ These conventions must be followed when making commits, **especially in the mast
 Comments marked with "Comment -" do not actually belong in the file, as you may figure.
 
 ***
-
 # General
 - Every single header/source file must include the license on the top of the file. Exactly as it's written in the LICENSE file
 - Never use tabs! You can set Visual Studio to replace all tabs with spaces
 
+***
+# Commenting
+- Doxygen is used to generate documentation
+- Add at least some brief documentation to every public class, method and variable before merging into master
 
+**[Documented class header sample](https://drive.google.com/open?id=0B7yNTwO_KgKXZE14SjlZYVYxYXM)**
