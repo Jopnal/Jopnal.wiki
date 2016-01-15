@@ -11,6 +11,7 @@ Comments marked with "Comment -" do not actually belong in the file, as you may 
 # General
 - Every single header/source file must include the license on the top of the file. Exactly as it's written in the LICENSE file
 - Never use tabs! You can set Visual Studio to replace all tabs with spaces
+- Use .hpp and .cpp extensions, not .h or .c
 
 ***
 # Commenting
