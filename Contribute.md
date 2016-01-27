@@ -1,0 +1,1 @@
+### - **[Coding Conventions](https://github.com/DrJonki/Jopnal/wiki/Coding-conventions)**
