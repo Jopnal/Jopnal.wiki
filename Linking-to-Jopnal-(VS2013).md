@@ -1,7 +1,6 @@
 # Linking to Jopnal (Visual Studio 2013)
 
 ### 1. [Download](https://github.com/DrJonki/Jopnal/releases/latest) the Jopnal library and extract it
-___
 ### 2. Create a project
 - Open Visual Studio 2013 and select **FILE->New Project...**
 - Select **Win32 Project**, click **Next >**
