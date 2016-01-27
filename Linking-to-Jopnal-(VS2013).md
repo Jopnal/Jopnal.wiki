@@ -1,6 +1,5 @@
 # Linking to Jopnal (Visual Studio 2013)
 
-***
 ### 1. [Download](https://github.com/DrJonki/Jopnal/releases/latest) the Jopnal library and extract it
 ___
 ### 2. Create a project
@@ -93,7 +92,7 @@ public:
         static double count = 0.0;
         count += deltaTime;
 
-        // Close the engine after three seconds or when the window close button is pushed.
+        // Close the engine after five seconds or when the window close button is pushed.
         if (count > 5.0)
             jop::Engine::exit();
     }
