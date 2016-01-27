@@ -2,32 +2,63 @@
 
 ***
 ### 1. [Download](https://github.com/DrJonki/Jopnal/releases/latest) the Jopnal library and extract it
+___
 ### 2. Create a project
-1. Open Visual Studio 2013 and select **FILE->New Project...**
-2. Select **Win32 Project**, click **Next >**
-3. Select **Empty Project**, click **Finish**
+- Open Visual Studio 2013 and select **FILE->New Project...**
+- Select **Win32 Project**, click **Next >**
 
+![](http://s24.postimg.org/7fn30w11x/new_Project.png)
+
+- Select **Empty Project**, click **Finish**
+
+![](http://s24.postimg.org/qw7snew5x/project_Options.png)
+___
 ### 3. Include the library
-1. **Right click** on your project and select **Properties**
-2. From the menu on the left, select **Configuration Properties->C/C++->General**
-3. In the **Additional Include Directories** box, click on the arrow on the side and select **<Edit...>**
-4. Add the path to the library's **include** directory, click **OK**
+- **Right click** on your project and select **Properties**
 
+![](http://s24.postimg.org/d19i4y1qt/project_Properties.png)
+
+- From the menu on the left, select **Configuration Properties->C/C++->General**
+- In the **Additional Include Directories** box, click on the arrow on the side and select **<Edit...>**
+
+![](http://s24.postimg.org/o4oiwsxn9/include_Edit.png)
+
+- Add the path to the library's **include** directory, click **OK**
+
+![](http://s24.postimg.org/3yl0xx1zp/include_Dir.png)
+___
 ### 4. Link to the library
-1. In the property pages, select **Configuration Properties->Linker->General**
-2. In the **Additional Library Directories** box, click on the arrow on the side and select **<Edit...>**
-3. Add the path to the library's **lib** directory, click **OK**
-4. In the property pages, select **Configuration Properties->Linker->Input**
-5. Edit the **Additional Dependencies** field and add **jopnald.lib** and **jopnal-maind.lib**, click **OK**. (Note: In release configuration, you would leave out the 'd' suffix)
-6. Close the property pages by clicking **OK**
+- In the property pages, select **Configuration Properties->Linker->General**
+- In the **Additional Library Directories** box, click on the arrow on the side and select **<Edit...>**
 
+![](http://s24.postimg.org/6xrxl1bh1/lib_Dir_Edit.png)
+
+- Add the path to the library's **lib** directory, click **OK**
+
+![](http://s24.postimg.org/y9n6mdg7p/lib_Dir_Edit_Path.png)
+
+- In the property pages, select **Configuration Properties->Linker->Input**
+- Edit the **Additional Dependencies** field and add **jopnald.lib** and **jopnal-maind.lib**, click **OK**. (Note: In release configuration, you would leave out the 'd' suffix)
+
+![](http://s24.postimg.org/i6apmkeol/input.png)
+
+- Close the property pages by clicking **OK**
+
+___
 ### 4. Add code
-1. Click on the **Source** filter under your project and select **Add->New Item...**
-2. Select **C++ File** and click *Add*
-3. Paste the code from below
-4. Finally create a new folder called **Resources** where your project file resides. You can easily find this location by right-clicking on your project in Visual Studio and selecting **Open Folder in File Explorer**
-5. Hit F5 to compile and run the program. If you see something akin to the next picture, then congratulations, you've successfully linked Jopnal!
+- Click on the **Source** filter under your project and select **Add->New Item...**
 
+![](http://s24.postimg.org/q6kexb68l/create_File_Select.png)
+
+- Select **C++ File** and click **Add**
+
+![](http://s24.postimg.org/8hso5ouhh/add_File.png)
+
+- Paste the code from below
+- Finally create a new folder called **Resources** where your project file resides. You can easily find this location by right-clicking on your project in Visual Studio and selecting **Open Folder in File Explorer**
+- Hit F5 to compile and run the program. If you see something akin to the next picture, then congratulations, you've successfully linked Jopnal!
+
+![](http://s24.postimg.org/5u7t92qtx/finished.png)
 
 ***
 ### HelloWorld.cpp
