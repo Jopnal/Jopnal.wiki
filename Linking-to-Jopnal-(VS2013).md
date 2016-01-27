@@ -1,10 +1,10 @@
 # Linking to Jopnal (Visual Studio 2013)
 
 ***
-1. [Download](link-to-stable-build) the Jopnal library
-2. Include (TODO)
-3. Link (static/dynamic) (TODO)
-4. Compile (TODO)
+### 1. [Download](https://github.com/DrJonki/Jopnal/releases/latest) the Jopnal library
+### 2. Include (TODO)
+### 3. Link (static/dynamic) (TODO)
+### 4. Compile (TODO)
 
 
 ***
