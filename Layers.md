@@ -20,4 +20,4 @@ Layers are able to store references to other layers with the purpose of drawing 
 - You can bind another layer by calling `bindOtherLayer`. The other layer will remain bound until it's deleted or unbindOtherLayer is called.
 
 ### Off-screen rendering
-This tutorial is a WIP
+To render off-screen, you would create and bind a `jop::RenderTexture` into a layer. You can do this by calling `setRenderTexture` from the layer you wish to bind the render texture into. To remove the binding, you would pass `nullptr` into the same function.
