@@ -1,4 +1,5 @@
-This tutorial will show you the initial starting-up of the Jopnal engine and how to begin adding your own functionality. See the [reference page](http://drjonki.github.io/Jopnal/Doxygen/classjop_1_1_engine.html) for more details on the methods mentioned on this page.
+This tutorial will show you the initial starting-up of the Jopnal engine and how to begin adding your own functionality.  
+ See the [reference page](http://drjonki.github.io/Jopnal/Doxygen/classjop_1_1_engine.html) for more details on the methods mentioned on this page.
 
 ### Engine construction
 1. Contruct a `jop::Engine` object. The constructor will take three arguments: The project name and the arguments passed from main().
