@@ -20,5 +20,8 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
     - Scene (`"Sc"`).
   - The filter has to appear in the **very beginning** of the message, otherwise it will be disregarded or worse, it may produce errors.
 
+### Message result
+WIP
+
 ### Message utilities
 There's a class called `MessageUtil`, which contains some useful functions for handling messages. See the [reference](http://drjonki.github.io/Jopnal/Doxygen/classjop_1_1_message_util.html) for details.
