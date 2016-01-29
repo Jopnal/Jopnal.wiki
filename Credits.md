@@ -1,2 +1,14 @@
-- Contributors
-- 3rd parties
+- **Contributors**
+  - [Joona Tiinanen](https://github.com/DrJonki)
+  - [Olli Salminen](https://github.com/Ormanus)
+  - [Pyry Kosola](https://github.com/Purilainen)
+  - [Niko Tauriainen](https://github.com/Tauski)
+  - [Juuso Martikainen](https://github.com/Hakerai)
+  - [Lassi Kesäläinen](https://github.com/Kesisto)
+  - [Ville Koskinen](https://github.com/Wolohoo)
+
+- **Third party libraries**
+  - [GLFW](http://www.glfw.org/) (zlib)
+  - [PhysicsFS](https://icculus.org/physfs/) (zlib)
+  - [GLM](http://glm.g-truc.net/0.9.7/index.html) (MIT)
+  - [RapidJSON](https://github.com/miloyip/rapidjson) (MIT)
