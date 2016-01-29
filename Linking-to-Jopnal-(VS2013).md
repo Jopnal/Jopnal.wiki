@@ -53,7 +53,6 @@ ___
 ![](http://s24.postimg.org/8hso5ouhh/add_File.png)
 
 - Paste the code from below
-- Finally create a new folder called **Resources** where your project file resides. You can easily find this location by right-clicking on your project in Visual Studio and selecting **Open Folder in File Explorer**
 - Hit F5 to compile and run the program. If you see something akin to the next picture, then congratulations, you've successfully linked Jopnal!
 
 ![](http://s24.postimg.org/5u7t92qtx/finished.png)
