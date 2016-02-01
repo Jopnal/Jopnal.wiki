@@ -20,6 +20,7 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
   - The following filtering symbols are available:
     - Engine (`"En"`)
     - Subsystem (`"Su"`)
+    - Shared scene (`"Sh"`)
     - Scene (`"Sc"`)
     - Layer (`"La"`)
     - Object (`"Ob"`)
@@ -27,7 +28,10 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
   - You can also filter by id (present in all the mentioned systems except `Engine`). To utilize this feature, in the filter field, type either:
     - `id=yourID` (the ID matches `yourID` exactly)
     - `id*yourID` (the ID contains `yourID`)
-  - There's also the function to differentiate between built-in engine commands and overridden functions. 
+  - There's also the function to differentiate between built-in engine commands and overridden functions.
+    - `-c` (Command), message will be forwarded to library commands only
+    - `-m` (Message), message will be forwarded to virtual `sendMessageImpl` calls only
+    - You must not use both of these. If you want to forward the message both directions, leave this bit out of the filter
   - The filter has to appear in the **very beginning** of the message, otherwise it will be disregarded or worse, it may produce errors.
 - Note that every command and filter string is handled in a **case-sensitive** context!
 
