@@ -1,27 +1,40 @@
 Messages are a robust system meant for communication between different engine and game systems.
 
 ### Description
-A message takes the form of a string, coupled with a void*. The string is meant to contain the information needed to process and respond to the message, while the pointer part is primarily meant to write return data to or pass extra data not feasible to be sent in string form.
+A message takes the form of a string, coupled with a wrapped void* pointer. The string is meant to contain the information needed to process and respond to the message, while the pointer part is primarily meant to write return data to. The pointer can be null if you don't need a return value.
 
-Methods for receiving messages are present in `Engine`, `Scene`, `Subsystem`, `Object `and `Component`. The `sendMessage` method in `Engine` and `Object` don't allow custom response logic to be added, as these classes are non-polymorphic.
+Methods for receiving messages are present in `Engine`, `Scene`, `Subsystem`(including `Layer`), `Object `and `Component`. The `sendMessage` method in `Engine` and `Object` don't allow custom response logic to be added, as these classes are non-polymorphic.
 
 You can call the `sendMessage` method on any of the mentioned systems, and it will forward the message to all the underlying systems. Alternatively, you can call `jop::broadcast` to relay a message to the whole system.
 
+**Please note:** While the message system can be quite useful in many situations, overworking it may have a negative performance impact. Whenever possible, you should opt for storing references to objects you need to send messages to so you can call their functions directly.
+
 ### Message format
 - A typical message might have the following format:
-  - `"setActive (1) where(id contains static_)"`
-  - Basically: `"command (argument1, argument2, ...) extra(directives)"`
+  - `"setActive 1"`
+  - This message, sent via `jop::broadcast`, would call `setActive(true)` on all class instances that have this function registered.
 - Filter bit
   - You can include a filter in the beginning of the message to determine where it should be forwarded to.
   - The filter bit takes form in a pair of square brackets with the filtering symbols inside. (Example: `"[SuSc]"`)
   - You can leave out the filter if you want the message to be forwarded everywhere.
   - The following filtering symbols are available:
+    - Engine (`"En"`)
     - Subsystem (`"Su"`)
-    - Scene (`"Sc"`).
+    - Scene (`"Sc"`)
+    - Layer (`"La"`)
+    - Object (`"Ob"`)
+    - Component (`"Co"`)
+  - You can also filter by id (present in all the mentioned systems except `Engine`). To utilize this feature, in the filter field, type either:
+    - `id=yourID` (the ID matches `yourID` exactly)
+    - `id*yourID` (the ID contains `yourID`)
+  - There's also the function to differentiate between built-in engine commands and overridden functions. 
   - The filter has to appear in the **very beginning** of the message, otherwise it will be disregarded or worse, it may produce errors.
+- Note that every command and filter string is handled in a **case-sensitive** context!
 
 ### Message result
 WIP
 
-### Message utilities
-There's a class called `MessageUtil`, which contains some useful functions for handling messages. See the [reference](http://drjonki.github.io/Jopnal/Doxygen/classjop_1_1_message_util.html) for details.
+### Message class
+Whenever you pass a message in `string + void*` form it will get converted into a `Message` class instance. This class will handle separating the filter, command and arguments from the string to make the system more efficient and streamlined. Any `sendMessageImpl` functions you override will have as an argument a reference to an instance of this class. Refer to the documentation on how to utilize this class.
+
+### Example messages
