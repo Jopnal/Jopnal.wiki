@@ -26,8 +26,9 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
     - Object (`"Ob"`)
     - Component (`"Co"`)
   - You can also filter by id (present in all the mentioned systems except `Engine`). To utilize this feature, in the filter field, type either:
-    - `id=yourID` (the ID matches `yourID` exactly)
-    - `id*yourID` (the ID contains `yourID`)
+    - `=yourID` (the ID matches `yourID` exactly)
+    - `*yourID` (the ID contains `yourID`)
+    - The id filter must appear **after all the other filtering symbols**
   - There's also the function to differentiate between built-in engine commands and overridden functions.
     - `-c` (Command), message will be forwarded to library commands only
     - `-m` (Message), message will be forwarded to virtual `sendMessageImpl` calls only
