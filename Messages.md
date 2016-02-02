@@ -50,3 +50,10 @@ Whenever you pass a message in `string + void*` form it will get converted into 
 - `[Ob] setRotation 10 10 0` sets the rotation of all objects to [10, 10, 0].
 - `[Ob*patt] move 1 0.5 0.001` moves all the objects with "patt" in their ids.
 - `[En] exit` exits the engine.
+
+### Future improvements
+As of now, the system is quite limited on how commands can be handled.
+These are the improvements that **might** be included in the message system down the line.
+- Nested commands (For example: `setActive (getChild wasd(isActive))`)
+- Tokens in place of arguments to replace with the current object's id or some other attribute of the object that went through the filter (For example: `[Sc*objTag] cloneObject *id`)
+`)
