@@ -40,9 +40,13 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
 - Note that every command and filter string is handled in a **case-sensitive** context!
 
 ### Message result
-WIP
+From a `receiveMessageImpl` you override, you may return either `jop::MessageResult::Continue` or `jop::MessageResult::Escape`. The former means that after the call, the message will still be forwarded to the remaining destinations. Returning the latter causes the whole message chain to return and not forward it anywhere else.
 
 ### Message class
 Whenever you pass a message in `string + void*` form it will get converted into a `Message` class instance. This class will handle separating the filter, command and arguments from the string to make the system more efficient and streamlined. Any `sendMessageImpl` functions you override will have as an argument a reference to an instance of this class. Refer to the documentation on how to utilize this class.
 
 ### Example messages
+- `removeComponent Camera` removes all components named "Camera" from every object.
+- `[Ob] setRotation 10 10 0` sets the rotation of all objects to [10, 10, 0].
+- `[Ob*patt] move 1 0.5 0.001` moves all the objects with "patt" in their ids.
+- `[En] exit` exits the engine.
