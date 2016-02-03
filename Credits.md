@@ -1,4 +1,4 @@
-- **Contributors**
+- **Team Jopnal**
   - [Joona Tiinanen](https://github.com/DrJonki)
   - [Olli Salminen](https://github.com/Ormanus)
   - [Pyry Kosola](https://github.com/Purilainen)
