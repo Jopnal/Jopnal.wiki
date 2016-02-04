@@ -18,4 +18,10 @@ Here you'll learn how to utilize Jopnal's input system.
 - **[Text](https://github.com/DrJonki/Jopnal/wiki/Text_input)**
 - **[Keyboard](https://github.com/DrJonki/Jopnal/wiki/Keyboard)**
 - **[Mouse](https://github.com/DrJonki/Jopnal/wiki/Mouse)**
-- **[Controllers](Controllers)**
+- **[Controllers](Controllers)**  
+
+### Resource Handling
+- **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource_manager)**
+
+***
+## Graphics
