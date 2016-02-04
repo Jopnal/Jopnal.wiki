@@ -9,4 +9,13 @@ This section will cover the basic architecture of Jopnal and how to use its core
 - **[Components](https://github.com/DrJonki/Jopnal/wiki/Components)**
 - **[Objects](https://github.com/DrJonki/Jopnal/wiki/Objects)**
 - **[Layers](https://github.com/DrJonki/Jopnal/wiki/Layers)**
-- **[Messages](https://github.com/DrJonki/Jopnal/wiki/Messages)**
+- **[Messages](https://github.com/DrJonki/Jopnal/wiki/Messages)**  
+
+### Using Input
+Here you'll learn how to utilize Jopnal's input system.
+- **[WindowEventHandler](https://github.com/DrJonki/Jopnal/wiki/WindowEventHandler)**
+- **[Window events](https://github.com/DrJonki/Jopnal/wiki/Window_events)**
+- **[Text](https://github.com/DrJonki/Jopnal/wiki/Text_input)**
+- **[Keyboard](https://github.com/DrJonki/Jopnal/wiki/Keyboard)**
+- **[Mouse](https://github.com/DrJonki/Jopnal/wiki/Mouse)**
+- **[Controllers](Controllers)**
