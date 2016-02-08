@@ -63,20 +63,6 @@ ___
 ``` c++
 #include <Jopnal/Jopnal.hpp>
 
-class EventHandler : public jop::WindowEventHandler
-{
-public:
-
-    EventHandler(jop::Window& window)
-        : jop::WindowEventHandler(window)
-    {}
-
-    void closed() override
-    {
-        jop::Engine::exit();
-    }
-};
-
 class TestScene : public jop::Scene
 {
 public:
@@ -105,10 +91,6 @@ int main(int argc, char* argv[])
     // Load the default configuration. Refer to this function's documentation
     // for details on what this does.
     eng.loadDefaultConfiguration();
-
-    // One thing the previous function does is create a window with the default settings.
-    // Let us fetch that window and set the event handler.
-    eng.getSubsystem<jop::Window>()->setEventHandler<EventHandler>(/* Window reference will automatically be passed */);
 
     // Create and load a TestScene
     eng.createScene<TestScene>();
