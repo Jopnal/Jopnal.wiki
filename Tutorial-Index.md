@@ -20,7 +20,7 @@ Here you'll learn how to utilize Jopnal's input system.
 - **[Mouse](https://github.com/DrJonki/Jopnal/wiki/Mouse)**
 - **[Controllers](Controllers)**  
 
-### Resource Handling
+### Resources
 - **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager)**
 
 ***
