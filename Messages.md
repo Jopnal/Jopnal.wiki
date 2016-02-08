@@ -51,6 +51,9 @@ Whenever you pass a message in `string + void*` form it will get converted into 
 - `[Ob*patt] move 1 0.5 0.001` moves all the objects with "patt" in their ids.
 - `[En] exit` exits the engine.
 
+### Binding functions to messages
+WIP
+
 ### Future improvements
 As of now, the system is quite limited on how commands can be handled.
 These are the improvements that **might** be included in the message system down the line.
