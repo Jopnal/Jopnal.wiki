@@ -14,14 +14,14 @@ This section will cover the basic architecture of Jopnal and how to use its core
 ### Using Input
 Here you'll learn how to utilize Jopnal's input system.
 - **[WindowEventHandler](https://github.com/DrJonki/Jopnal/wiki/WindowEventHandler)**
-- **[Window events](https://github.com/DrJonki/Jopnal/wiki/Window_events)**
-- **[Text](https://github.com/DrJonki/Jopnal/wiki/Text_input)**
+- **[Window events](https://github.com/DrJonki/Jopnal/wiki/Window-Events)**
+- **[Text](https://github.com/DrJonki/Jopnal/wiki/Text-Input)**
 - **[Keyboard](https://github.com/DrJonki/Jopnal/wiki/Keyboard)**
 - **[Mouse](https://github.com/DrJonki/Jopnal/wiki/Mouse)**
 - **[Controllers](Controllers)**  
 
 ### Resource Handling
-- **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource_manager)**
+- **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager)**
 
 ***
 ## Graphics
