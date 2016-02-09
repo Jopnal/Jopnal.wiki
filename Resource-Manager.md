@@ -35,4 +35,4 @@ To make `ResourceManager` to consider error/default resources, you'll need to de
 static std::weak_ptr<T> getError();
 ```  
 
-**Warning:** You'll need to make sure that the function either succeeds or exits the program. Otherwise it might lead to infinite recursion.
+**Warning:** If you use `ResourceManager` to load the error/default resource (as you should), you'll need to make sure that the function either succeeds or exits the program. Otherwise it might lead to infinite recursion.
