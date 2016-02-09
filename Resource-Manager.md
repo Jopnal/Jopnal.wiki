@@ -26,3 +26,13 @@ The only requirements for being able to load your own resources using the resour
 - Your resource must inherit from `jop::Resource`. There are, however, no virtual methods you'll need to override.
 - Your resource must have a function called `load`, and its return value must be convertible to `bool`.
 - If you wish to use `getResource` rather than `getNamedResoure`, you'll need to have a `load` function which takes a `const std::string&` as its first argument.
+
+### Default and error resources
+`ResourceManager` has a feature that attempts to load a default resource in case of failure. If a resource fails to load, the resource manager first tries to call the resource's `getError` function. Next it tries to call `getDefault`. Only after both have failed, an empty pointer is returned.
+
+To make `ResourceManager` to consider error/default resources, you'll need to define either a static `getError` or `getDefault` function, or you can have both. Both of the functions need to have the following signature:
+```C++
+static std::weak_ptr<T> getError();
+```  
+
+**Warning:** You'll need to make sure that the function either succeeds or exits the program. Otherwise it might lead to infinite recursion.
