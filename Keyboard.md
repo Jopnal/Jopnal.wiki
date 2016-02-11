@@ -10,7 +10,7 @@ if (key == jop::Keyboard::Escape)
     jop::Engine::exit();
 ```  
 
-The seconds argument (scanCode) is the key's scan code, which you can use to differentiate keys in non-us key layouts.  
+The seconds argument (scanCode) is the key's scan code, which you can use to differentiate keys in non-US key layouts.  
 
 The third arguments is a bit field containing all the modifier keys that were pressed down at the time of the key press/release. Example:
 ```C++
