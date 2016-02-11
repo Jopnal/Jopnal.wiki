@@ -12,6 +12,8 @@ public:
       : jop::Component(objRef)
     {}
 
+    JOP_GENERIC_CLONE(className)
+
     void update(const double deltaTime) override
     {
         const float delta = static_cast<float>(1.0 * deltaTime);
@@ -20,3 +22,4 @@ public:
 }
 ```
 - See the reference for all available virtual methods.
+- You'll need to include the macro `JOP_GENERIC_CLONE` to make your component compile. This is because `Component` has a pure virtual method called `clone` which needs to be overridden. The macro simply overrides the function and uses your component's copy constructor to create a copy of the component. This, of course also means that you'll need to have a valid copy constructor in all your components.
