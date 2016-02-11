@@ -22,4 +22,4 @@ public:
 }
 ```
 - See the reference for all available virtual methods.
-- You'll need to include the macro `JOP_GENERIC_CLONE` to make your component compile. This is because `Component` has a pure virtual method called `clone` which needs to be overridden. The macro simply overrides the function and uses your component's copy constructor to create a copy of the component. This, of course also means that you'll need to have a valid copy constructor in all your components.
+- You'll need to include the macro `JOP_GENERIC_CLONE` to make your component compile. This is because `Component` has a pure virtual method called `clone` which needs to be overridden. The macro simply overrides the function and uses your component's copy constructor to create a copy of the component. This, of course also means that all your components need to be copyable.
