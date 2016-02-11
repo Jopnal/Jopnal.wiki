@@ -53,7 +53,9 @@ ___
 ![](http://s24.postimg.org/8hso5ouhh/add_File.png)
 
 - Paste the code from below
-- Hit F5 to compile and run the program. If you see something akin to the next picture, then congratulations, you've successfully linked Jopnal!
+- Hit Ctrl+Shift+B to compile the program.
+- Copy "Jopnal Resources.dll" from the "bin" folder into the Visual Studio working directory.
+- Hit F5 in Visual Studio. If you see something akin to the next picture, then congratulations, you've successfully linked Jopnal!
 
 ![](http://s24.postimg.org/5u7t92qtx/finished.png)
 
