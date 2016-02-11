@@ -21,4 +21,3 @@ int main(int argc, char* argv[])
 }
 ```
 - You can always use the standard entry point (main) as long as you've linked to jopnal-main.lib.
-- The above example gets the engine running, but is not really usable like this. For one, you cannot close the resulting program other than killing it in the task manager or your IDE.
