@@ -73,13 +73,13 @@ public:
         : jop::Scene("TestScene")
     {}
 
-    void postUpdate(const double deltaTime) override
+    void postUpdate(const float deltaTime) override
     {
-        static double count = 0.0;
+        static float count = 0.0f;
         count += deltaTime;
 
         // Close the engine after five seconds or when the window close button is pushed.
-        if (count > 5.0)
+        if (count > 5.0f)
             jop::Engine::exit();
     }
 };
