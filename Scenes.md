@@ -15,7 +15,7 @@ public:
         : jop::Scene("My Awesome Scene")
     {}
 
-    void postUpdate(const double deltaTime) override
+    void postUpdate(const float deltaTime) override
     {
         // Some game update logic here...
     }
