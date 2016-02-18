@@ -4,7 +4,7 @@ See the [reference page](http://drjonki.github.io/Jopnal/Doxygen/classjop_1_1_la
 ### Creating a new layer
 1. Create a new layer using the `jop::Scene`'s `createLayer`. This function will construct the layer and set it active.
 2. Set the camera using `setCamera`. If you don't, the default camera will be used.
-3. Keep a reference to this layer around, as you will need to pass it to any `jop::Drawable` components you mean to use with this layer. If you don't pass the reference, the current scene's default layer will be used.
+3. Keep a reference to this layer around, as you will need to pass it to any `jop::Drawable` components you mean to use with this layer. If you don't pass the reference, the drawable won't be bound to any layer and thus, won't be drawn automatically.
 
 ```C++
 Layer& ref = sceneObject.createLayer<Layer>("New Layer");
