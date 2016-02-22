@@ -40,7 +40,7 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
 - Note that every command and filter string is handled in a **case-sensitive** context!
 
 ### Message result
-From a `receiveMessageImpl` you override, you may return either `jop::MessageResult::Continue` or `jop::MessageResult::Escape`. The former means that after the call, the message will still be forwarded to the remaining destinations. Returning the latter causes the whole message chain to return and not forward it anywhere else.
+From a `receiveMessageImpl` you override, you may return either `jop::Message::Result::Continue` or `jop::Message::Result::Escape`. The former means that after the call, the message will still be forwarded to the remaining destinations. Returning the latter causes the whole message chain to return and not forward it anywhere else.
 
 ### Message class
 Whenever you pass a message in `string + void*` form it will get converted into a `Message` class instance. This class will handle separating the filter, command and arguments from the string to make the system more efficient and streamlined. Any `sendMessageImpl` functions you override will have as an argument a reference to an instance of this class. Refer to the documentation on how to utilize this class.
