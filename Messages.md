@@ -29,7 +29,7 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
     - `=yourID` (the ID matches `yourID` exactly)
     - `*yourID` (the ID contains `yourID`)
   - There's also the function to differentiate between built-in engine commands and overridden functions.
-    - `-c` (Command), message will be forwarded to library commands only
+    - `-c` (Command), message will be forwarded to commands only
     - `-m` (Message), message will be forwarded to virtual `sendMessageImpl` calls only
     - You must not use both of these. If you want to forward the message both directions, leave this bit out of the filter
   - The filter has to appear in the **very beginning** of the message, otherwise it will be disregarded or worse, it may produce errors.
