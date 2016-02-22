@@ -52,7 +52,7 @@ Whenever you pass a message in `string + void*` form it will get converted into 
 - `[En] exit` exits the engine.
 
 ### Binding functions to messages
-WIP
+See the [command tutorial](https://github.com/DrJonki/Jopnal/wiki/Commands).
 
 ### Future improvements
 As of now, the system is quite limited on how commands can be handled.
