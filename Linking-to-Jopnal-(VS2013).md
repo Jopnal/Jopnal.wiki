@@ -27,6 +27,10 @@ ___
 ___
 ### 4. Link to the library
 - In the property pages, select **Configuration Properties->Linker->General**
+- Set **Use Library Dependency Inputs** to **Yes**. This is needed for serialization to work correctly.  
+
+![](http://s23.postimg.org/shrpamoij/Untitled.png)
+
 - In the **Additional Library Directories** box, click on the arrow on the side and select **<Edit...>**
 
 ![](http://s24.postimg.org/6xrxl1bh1/lib_Dir_Edit.png)
