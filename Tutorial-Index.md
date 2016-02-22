@@ -11,6 +11,7 @@ This section will cover the basic architecture of Jopnal and how to use its core
 - **[Objects](https://github.com/DrJonki/Jopnal/wiki/Objects)**
 - **[Layers](https://github.com/DrJonki/Jopnal/wiki/Layers)**
 - **[Messages](https://github.com/DrJonki/Jopnal/wiki/Messages)**  
+  - **[Commands](https://github.com/DrJonki/Jopnal/wiki/Commands)**
 
 ### Using Input
 Here you'll learn how to utilize Jopnal's input system.
