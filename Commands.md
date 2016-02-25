@@ -48,7 +48,8 @@ JOP_DERIVED_COMMAND_HANDLER(Component, MyDerivedHandler)
 
 JOP_END_COMMAND_HANDLER(MyDerivedHandler)
 ```  
-Now when messages are sent to components, MyDerivedHandler's commands will be considered as well.
+Now when messages are sent to components, MyDerivedHandler's commands will be considered as well.  
+**Note:** When using a derived command handler, it must be registered in the same namespace as the original. In `jop::Component`'s case, `MyDerivedHandler` would exist in the `jop` namespace.
 
 ### Calling the bound functions
 There's a dedicated macro for calling a command: 
