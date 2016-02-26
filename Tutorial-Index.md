@@ -24,6 +24,15 @@ Here you'll learn how to utilize Jopnal's input system.
 
 ### Resources
 - **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager)**
+- **[Resource base class](https://github.com/DrJonki/Jopnal/wiki/Resource-Base-Class)**
+  - **[Texture](https://github.com/DrJonki/Jopnal/wiki/Texture)**
+  - **[TextureSampler](https://github.com/DrJonki/Jopnal/wiki/TextureSampler)**
+  - **[Mesh](https://github.com/DrJonki/Jopnal/wiki/Mesh)**
+    - **[Box](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Box)**
+    - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Rectange)**
+    - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Sphere)**
+    - **[Capsule](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Capsule)**
+  - **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
 
 ***
 ## Graphics
