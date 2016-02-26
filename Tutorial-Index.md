@@ -33,6 +33,7 @@ Here you'll learn how to utilize Jopnal's input system.
     - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Sphere)**
     - **[Capsule](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Capsule)**
   - **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
+  - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**
 
 ***
 ## Graphics
