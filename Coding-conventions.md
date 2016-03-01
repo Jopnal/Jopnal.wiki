@@ -1,6 +1,6 @@
 These conventions must be followed when making commits, **especially in the master branch!**
 
-**[Sample header file](https://drive.google.com/open?id=0B7yNTwO_KgKXeThCTk5RV0JGQVE)**
+**[Sample header file](https://drive.google.com/open?id=0B7yNTwO_KgKXeThCTk5RV0JGQVE)**  
 **[Sample source file](https://drive.google.com/open?id=0B7yNTwO_KgKXYU5BaC13YXF3OGs)**
 
 Comments marked with "Comment -" do not actually belong in the file, as you may figure.
