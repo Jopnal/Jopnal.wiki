@@ -1,5 +1,6 @@
 `WindowEventHandler` has a basic interface for capturing keyboard input.  
 
+### Key events
 The following virtual functions are available:  
 - `void keyPressed(const int key, const int scanCode, const int mods)`
 - `void keyReleased(const int key, const int scanCode, const int mods)`
@@ -16,4 +17,11 @@ The third arguments is a bit field containing all the modifier keys that were pr
 ```C++
 if ((mods & jop::Keyboard::Modifier::Shift) != 0)
     // do stuff...
+```  
+
+### Key state  
+Alternatively you can poll the current state of a key. For this the funtion `keyDown(const int key)` is available:  
+```C++
+if (myEventHandler.keyDown(jop::Keyboard::W))
+    moveForward();
 ```
