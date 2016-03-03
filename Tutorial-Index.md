@@ -34,6 +34,7 @@ Here you'll learn how to utilize Jopnal's input system.
     - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Sphere)**
     - **[Capsule](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Capsule)**
     - **[Cylinder](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Cylinder)**
+    - **[Cone](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Cone)**
   - **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
   - **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
   - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**  
