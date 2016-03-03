@@ -27,10 +27,6 @@ ___
 ___
 ### 4. Link to the library
 - In the property pages, select **Configuration Properties->Linker->General**
-- Set **Use Library Dependency Inputs** to **Yes**. This is needed for serialization to work correctly.  
-
-![](http://s23.postimg.org/shrpamoij/Untitled.png)
-
 - In the **Additional Library Directories** box, click on the arrow on the side and select **<Edit...>**
 
 ![](http://s24.postimg.org/6xrxl1bh1/lib_Dir_Edit.png)
@@ -40,7 +36,7 @@ ___
 ![](http://s24.postimg.org/y9n6mdg7p/lib_Dir_Edit_Path.png)
 
 - In the property pages, select **Configuration Properties->Linker->Input**
-- Edit the **Additional Dependencies** field and add **jopnald.lib** and **jopnal-maind.lib**, click **OK**. (Note: In release configuration, you would leave out the 'd' suffix)
+- Edit the **Additional Dependencies** field and add **jopnald.lib** and **jopnal-main.lib**, click **OK**. (Note: In release configuration, you would leave out the 'd' suffix)
 
 ![](http://s24.postimg.org/i6apmkeol/input.png)
 
@@ -58,7 +54,7 @@ ___
 
 - Paste the code from below
 - Hit Ctrl+Shift+B to compile the program.
-- Copy "Jopnal Resources.dll" from the "bin" folder into the Visual Studio working directory.
+- Copy "Jopnal Resources.dll" and "jopnald.dll" from the "bin" folder into the Visual Studio working directory.
 - Hit F5 in Visual Studio. If you see something akin to the next picture, then congratulations, you've successfully linked Jopnal!
 
 ![](http://s24.postimg.org/5u7t92qtx/finished.png)
