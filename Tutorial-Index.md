@@ -2,6 +2,10 @@
 - **[Visual Studio 2013](https://github.com/DrJonki/Jopnal/wiki/Linking-to-Jopnal-(VS2013))**  
 
 ***
+## Editor
+- Check the editor's **[tutorial page](https://github.com/DrJonki/Jopnal/wiki/Jopnal-Editor)**
+
+***
 ## The Basics
 This section will cover the basic architecture of Jopnal and how to use its core functionality.
 - **[Engine Initialization and the Main Loop](https://github.com/DrJonki/Jopnal/wiki/Engine-Initialization-and-the-Main-Loop)**
