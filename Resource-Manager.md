@@ -3,20 +3,34 @@ The resource manager is a central class to handle all your resource loading.
 ### Basic usage
 A `jop::ResourceManager` instance is loaded by `jop::Engine::loadDefaultConfiguration`. It is supposed to be used as a singleton, and any attempts to create additional instances will result in an assertion failure.  
 
-`jop::ResourceManager` has a couple of template functions to load resources:
+`jop::ResourceManager` has a more than one template functions to load resources. All of the functions will return a default/error resource in case the one asked fails to load.
 ```C++
-T& getResource<T>(const Args&...);
-
-T& getNamedResource<T>(const std::string&, const Args&...);  
-
-T& getEmptyResource<T>(const Args&...);
+1. T& getResource<T>(Args&&...);
+2. T& getNamedResource<T>(std::string&, const Args&&...);  
+3. T& getEmptyResource<T>(Args&&...);
+4. T& getExistingResource<T>(const std::string&);
+5. T& copyResource<T>(const std::string&, const std::string&);
 ```
 
-- The first version takes a string as its first argument, which is used to name the resource and also passed to the resource's `load` function. The Args are also passed.
-- The latter version, which always takes a std::string as an argument, will not pass the string into the resource's `load` function, only the Args. The string will be used to name the resource.  
-- The third version will simply construct the resource, passing the arguments to the constructor, without calling the `load` function. The first argument must be a string, as it will be used to name the resource.
+1. This version takes a string as its first argument, which is used to name the resource and also passed to the resource's `load` function. The Args are also passed.
+2. This version, which always takes a std::string as an argument, will not pass the string into the resource's `load` function, only the Args. The string will be used to name the resource.  
+3. This version will simply construct the resource, passing the arguments to the constructor, without calling the `load` function. The first argument must be a string, as it will be used to name the resource.  
+4. This version can be used to get a resource that is already known to exist.  
+5. Finally there's a method to copy an existing resource. The first argument is the resource's name you want to copy and the second a new name for the copied resource. To use this method, the resource must have a valid copy constructor.
 
-All of these versions return a reference to the resource. If the resource failed to load and there's no default available, there will be an assertion failure.
+All of these versions return a reference to the resource. If the resource failed to load and there's no default available, there will be an assertion failure.  
+  
+### Checking the existence of a resource  
+You can poll the existence of a resource by using `resourceExists`. This method will take the name of the resource, plus an optional template argument with the type.
+
+### Unloading resources  
+Every once in a while you might want to free up resources that aren't currently used. There are a couple of methods to do this:  
+```C++
+1. unloadResource(const std::string&);
+2. unloadResources();
+```
+1. This method will unload the resource with the passed name. If not found, nothing happens.
+2. This will clear all the resources which are not flagged as persistent by using `setPersistent`.
 
 ### Defining your own resources
 The only requirements for being able to load your own resources using the resource manager are the following:  
