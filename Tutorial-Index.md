@@ -14,7 +14,6 @@ This section will cover the basic architecture of Jopnal and how to use its core
 - **[Components](https://github.com/DrJonki/Jopnal/wiki/Components)**
 - **[Objects](https://github.com/DrJonki/Jopnal/wiki/Objects)**  
   - **[Transformations](https://github.com/DrJonki/Jopnal/wiki/Transformations)**
-- **[Layers](https://github.com/DrJonki/Jopnal/wiki/Layers)**
 - **[Messages](https://github.com/DrJonki/Jopnal/wiki/Messages)**  
   - **[Commands](https://github.com/DrJonki/Jopnal/wiki/Commands)**
 
