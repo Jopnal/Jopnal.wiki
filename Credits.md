@@ -7,8 +7,11 @@
   - [Lassi Kesäläinen](https://github.com/Kesisto)
   - [Ville Koskinen](https://github.com/Wolohoo)
 
-- **Third party libraries**
+- **External libraries**
   - [GLFW](http://www.glfw.org/) (zlib)
   - [PhysicsFS](https://icculus.org/physfs/) (zlib)
   - [GLM](http://glm.g-truc.net/0.9.7/index.html) (MIT)
   - [RapidJSON](https://github.com/miloyip/rapidjson) (MIT)
+  - [Bullet](http://bulletphysics.org) (zlib)
+  - [Nana](http://nanapro.org/) (Boost)
+  - [SFML](http://www.sfml-dev.org/) (zlib)
