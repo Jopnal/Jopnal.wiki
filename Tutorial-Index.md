@@ -17,7 +17,7 @@ This section will cover the basic architecture of Jopnal and how to use its core
 - **[Messages](https://github.com/DrJonki/Jopnal/wiki/Messages)**  
   - **[Commands](https://github.com/DrJonki/Jopnal/wiki/Commands)**
 
-### Using Input
+### Input
 Here you'll learn how to utilize Jopnal's input system.
 - **[WindowEventHandler](https://github.com/DrJonki/Jopnal/wiki/WindowEventHandler)**
 - **[Window events](https://github.com/DrJonki/Jopnal/wiki/Window-Events)**
