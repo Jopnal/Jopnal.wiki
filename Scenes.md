@@ -22,7 +22,7 @@ public:
 };
 ```
 
-- The 'pre' and 'post' prefixes in the `update`, `fixedUpdate` and `draw` methods represent their timing. 'Pre' means the call takes place before all the objects inside the scene are processed, and the 'post' calls after.
+- The 'pre' and 'post' prefixes in the `update` and `draw` methods represent their timing. 'Pre' means the call takes place before all the objects inside the scene are processed, and the 'post' calls after.
 
 ### Adding your scene to the engine
 1. From the `jop::Engine` object you created before, call the `createScene` function. This will call its constructor and set it as the active scene.
