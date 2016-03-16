@@ -41,7 +41,7 @@ Here you'll learn how to utilize Jopnal's input system.
   - **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
   - **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
   - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**  
-  - **[Sound Buffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
+  - **[SoundBuffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
 
 ***
 ## Graphics  
@@ -61,7 +61,6 @@ Here you'll learn how to utilize Jopnal's input system.
 ***  
 ## Audio  
 - **[Effect](https://github.com/DrJonki/Jopnal/wiki/Sound-Effect)**   
-  - **[Buffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**  
 - **[Stream](https://github.com/DrJonki/Jopnal/wiki/Sound-Stream)**  
 - **[Listener](https://github.com/DrJonki/Jopnal/wiki/Listener)**
 
