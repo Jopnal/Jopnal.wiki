@@ -26,7 +26,7 @@ You can poll the existence of a resource by using `resourceExists`. This method 
 ### Resource persistence
 All resources have a certain persistence level. This value defines the importance of a certain resource and allows you to better control when/how resources are unloaded. The default persistence level for any resource is USHRT_MAX, which translates to the lowest possible importance.
 
-Persistence levels from 0 to 5 are reserved for use by the engine systems. You should avoid using these values unless you really, **really** want to assure that your resources stay alive as long as you free them yourself.
+Persistence levels from 0 to 5 are reserved for use by the engine systems. You should avoid using these values unless you really, **really** want to assure that your resources stay alive until you free them yourself.
 
 ### Unloading resources  
 Every once in a while you might want to free up resources that aren't currently used. There are a couple of methods to do this:  
