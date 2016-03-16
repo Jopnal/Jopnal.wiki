@@ -1,9 +1,9 @@
 Messages are a robust system meant for communication between different engine and game systems.
 
 ### Description
-A message takes the form of a string, coupled with a wrapped void* pointer. The string is meant to contain the information needed to process and respond to the message, while the pointer part is primarily meant to write return data to. The pointer can be null if you don't need a return value.
+A message takes the form of a string, coupled with a return value wrapper. The string is meant to contain the information needed to process and respond to the message, while the data part is meant to write return data to. The wrapper can be empty if you don't need a return value.
 
-Methods for receiving messages are present in `Engine`, `Scene`, `Subsystem`(including `Layer`), `Object `and `Component`. The `sendMessage` method in `Engine` and `Object` don't allow custom response logic to be added, as these classes are non-polymorphic.
+Methods for receiving messages are present in `Engine`, `Scene`, `Subsystem`, `Object `and `Component`. The `sendMessage` method in `Engine` and `Object` don't allow custom response logic to be added, as these classes are non-polymorphic.
 
 You can call the `sendMessage` method on any of the mentioned systems, and it will forward the message to all the underlying systems. Alternatively, you can call `jop::broadcast` to relay a message to the whole system.
 
@@ -22,7 +22,6 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
     - Subsystem (`"Su"`)
     - Shared scene (`"Sh"`)
     - Scene (`"Sc"`)
-    - Layer (`"La"`)
     - Object (`"Ob"`)
     - Component (`"Co"`)
   - You can also filter by id (present in all the mentioned systems except `Engine`). To utilize this feature, in the filter field, type either:
@@ -43,7 +42,7 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
 From a `receiveMessageImpl` you override, you may return either `jop::Message::Result::Continue` or `jop::Message::Result::Escape`. The former means that after the call, the message will still be forwarded to the remaining destinations. Returning the latter causes the whole message chain to return and not forward it anywhere else.
 
 ### Message class
-Whenever you pass a message in `string + void*` form it will get converted into a `Message` class instance. This class will handle separating the filter, command and arguments from the string to make the system more efficient and streamlined. Any `sendMessageImpl` functions you override will have as an argument a reference to an instance of this class. Refer to the documentation on how to utilize this class.
+Whenever you pass a message in `string + jop::Any` form it will get converted into a `Message` class instance. This class will handle separating the filter, command and arguments from the string to make the system more efficient and streamlined. Any `sendMessageImpl` functions you override will have as an argument a reference to an instance of this class. Refer to the documentation on how to utilize this class.
 
 ### Example messages
 - `removeComponent Camera` removes all components named "Camera" from every object.
