@@ -1,4 +1,4 @@
-Rendering groups and masks are tightly coupled to the core of the rendering system. For very simple projects you probably don't need to care about them, but when it comes to selectively render certain objects. An example for this would be to separate your game world from your HUD.  
+Rendering groups and masks are tightly coupled to the core of the rendering system. For very simple projects you probably don't need to care about them, but when it comes to selectively rendering certain objects, they become essential. An example for this would be to separate your game world from your HUD.  
 
 To use said masks and groups, you'll need a basic understanding on how [bit fields](https://en.wikipedia.org/wiki/Bit_field) work.
 
