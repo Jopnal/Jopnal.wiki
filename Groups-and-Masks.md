@@ -13,3 +13,5 @@ The following systems/classes have render masks that you can set:
 
 ### Groups
 Each drawable belongs in a group. The group defines which renderer components will consider it for drawing. For example, if a camera has a rendering mask of 0x00000005 (groups 2 and 3 enabled), and your drawable belongs to group 2, it will be drawn using the camera. If the group would be, for example, 4, the camera will skip drawing the object.
+
+The default group is 0, which corresponds to a mask value 0x00000001. Groups from 0 to 31 are available.
