@@ -4,3 +4,10 @@ Cameras do pretty much what you'd expect them to; they control from which positi
 `Camera` is a component, which needs to be bound into an object. It will then use the objects transformation to construct the view transform.
 
 The transformation is controlled by the object the camera is bound to, but the component itself has a few parameters you can adjust.
+
+- The projection mode, set with `setProjectionMode`. Can be either orthographic or perspective
+- In perspective mode, the parameters you can set are the **field of view** and aspect ratio
+  - The field of view is in **vertical degrees**. You can calculate the desired vertical fov using [this site](http://www.rjdown.co.uk/projects/bfbc2/fovcalculator.php)
+  - The aspect ratio is the ratio of the width and height. You may call `setAspectRatio` directly or use `setSize` and it'll be calculated for you
+- In orthographic mode, you can set the vertical and horizontal size
+- Both projection modes allow you to set the near and far clipping planes
