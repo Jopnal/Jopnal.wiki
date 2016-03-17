@@ -35,7 +35,6 @@ Here you'll learn how to utilize Jopnal's input system.
     - **[Box](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Box)**
     - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Rectange)**
     - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Sphere)**
-  - **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
   - **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
   - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**  
   - **[SoundBuffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
@@ -47,9 +46,9 @@ Here you'll learn how to utilize Jopnal's input system.
 - **[Cameras](https://github.com/DrJonki/Jopnal/wiki/Cameras)**
 - **[Drawables](https://github.com/DrJonki/Jopnal/wiki/Drawables)**  
   - **[GenericDrawable](https://github.com/DrJonki/Jopnal/wiki/Drawables#GenericDrawable)**
-- **[Models](https://github.com/DrJonki/Jopnal/wiki/Using-Models)**  
-- **[Shaders](https://github.com/DrJonki/Jopnal/wiki/Using-Shaders)**
-- **[Materials](https://github.com/DrJonki/Jopnal/wiki/Using-Materials)**
+  - **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
+- **[Shader](https://github.com/DrJonki/Jopnal/wiki/Using-Shaders)**
+- **[Material](https://github.com/DrJonki/Jopnal/wiki/Using-Materials)**
 - **[Lighting](https://github.com/DrJonki/Jopnal/wiki/Lighting)**
 - **[Shadows](https://github.com/DrJonki/Jopnal/wiki/Shadows)**
 - **[Reflections](https://github.com/DrJonki/Jopnal/wiki/Reflections)**
