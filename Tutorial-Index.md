@@ -45,6 +45,7 @@ Here you'll learn how to utilize Jopnal's input system.
 
 ***
 ## Graphics  
+- **[Renderer](https://github.com/DrJonki/Jopnal/wiki/Renderer)**
 - **[Rendering Groups and Masks](https://github.com/DrJonki/Jopnal/wiki/Groups-and-Masks)**  
 - **[Cameras](https://github.com/DrJonki/Jopnal/wiki/Cameras)**
 - **[Drawables](https://github.com/DrJonki/Jopnal/wiki/Drawables)**  
