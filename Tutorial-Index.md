@@ -53,6 +53,9 @@ Here you'll learn how to utilize Jopnal's input system.
 - **[Shaders](https://github.com/DrJonki/Jopnal/wiki/Using-Shaders)**
 - **[Materials](https://github.com/DrJonki/Jopnal/wiki/Using-Materials)**
 - **[Lighting](https://github.com/DrJonki/Jopnal/wiki/Lighting)**
+- **[Shadows](https://github.com/DrJonki/Jopnal/wiki/Shadows)**
+- **[Reflections](https://github.com/DrJonki/Jopnal/wiki/Reflections)**
+  - **[EnvironmentRecorder](https://github.com/DrJonki/Jopnal/wiki/Environment-Recorder)**
   
 ***  
 ## Physics  
