@@ -27,14 +27,15 @@ Here you'll learn how to utilize Jopnal's input system.
 - **[Controllers](Controllers)**  
 
 ### Resources
+
 - **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager)**
 - **[Resource base class](https://github.com/DrJonki/Jopnal/wiki/Resource-Base-Class)**
   - **[Texture](https://github.com/DrJonki/Jopnal/wiki/Texture)**
   - **[TextureSampler](https://github.com/DrJonki/Jopnal/wiki/TextureSampler)**
   - **[Mesh](https://github.com/DrJonki/Jopnal/wiki/Mesh)**
-    - **[Box](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Box)**
-    - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Rectange)**
-    - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#Sphere)**
+    - **[Box](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#box)**
+    - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#rectangle)**
+    - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#sphere)**
   - **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
   - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**  
   - **[SoundBuffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
