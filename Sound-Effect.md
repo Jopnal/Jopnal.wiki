@@ -20,7 +20,7 @@ Referenced methods are:
 4.  pause();
 5.  getStatus();
 6.  setLoop(const bool loop);
-7.  speedOfSound(const bool use);
+7.  [speedOfSound](https://github.com/DrJonki/Jopnal/wiki/Sound-Effect#speed-of-sound)(const bool use);
 8.  setGlobalSpeedOfSound(float speed);
 9.  setPersonalSpeed(float speed);
 10. setVolume(const float vol);
@@ -38,8 +38,8 @@ Every set methods has get-//- method to retrieve data.
 5.  Returns playing, paused or stopped as enumeration.
 6.  Sets sound to start over when it is finished.
 7.  If given parameter true will allow automated calculation when sound is actually played based on distance.
-8.  Sets global multiplier for speed of sound that all sound use. (FTL_MIN-FTL_MAX)
-9.  Sets personal multiplier for speed of sound that only owning sound instance uses.(FTL_MIN-FTL_MAX)
+8.  Sets global multiplier for speed of sound that all sound use. (FTL_MIN-FTL_MAX) Default is 1.f.
+9.  Sets personal multiplier for speed of sound that only owning sound instance uses.(FTL_MIN-FTL_MAX) Default is 1.f.
 10. Sets volume for sound. (0-100.f) Default is 100 and it is maximum.
 11  Sets pitch for sound. (0-2.f) Default is 1.f. It can be set to higher values but it is not meant to be higher and as such causes instability to the program.
 12. Allows usage of [`jop::Listener`](https://github.com/DrJonki/Jopnal/wiki/Listener) that calculates position of the sound. Default is false and that allows sound to be heard from it's absolute position. Parameter true set sound to be heard as if it were next to camera.
@@ -68,3 +68,15 @@ after that we can use `jop::SoundEffect` Sound methods as play() with being cert
 `jop::SoundEffect` updates its position automatically straight from `jop::Object`'s position. But in special cases it can be updated manually without problems straight from reference. Speed of sound once enabled calculates and updates also automatically and is awaken in `jop::SoundEffect`'s own update.
 
 ###Speed of Sound
+
+Constructs as follows time=distance/(343.f*Global*Personal)
+-Time is how much time takes from call `play()` method to the sound actually play.
+-Distance is calculated from origin sound's object's position and camera position.
+-343 meters per seconds is basic speed of sound in clear air in density of 1.2041 kg/m³.
+-Global is determined by `setGlobalSpeedOfSound()` and it can manipulate base speed into slower or faster.
+-Personal is determined by `setPersonalSpeed()`and it can manipulate speed only for its owner component.
+
+As speed of sound is multiplied with variables it will drastically change with small values. It has been declined to go zero or smaller for it makes no sense to have sound that stays still or travels negatively.
+
+Whole process of managing actual calculation is automatic and protected from direct manipulation.
+As it is calculation process will run only once and it will not correct time taken for sound to be heard from camera's position so one moving fast will hear sound same time as one that is still if distance for both is same.
