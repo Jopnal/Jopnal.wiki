@@ -38,8 +38,8 @@ Every set methods has get-//- method to retrieve data.
 5.  Returns playing, paused or stopped as enumeration.
 6.  Sets sound to start over when it is finished.
 7.  If given parameter true will allow automated calculation when sound is actually played based on distance.
-8.  Sets global multiplier for speed of sound that all sound use.
-9.  Sets personal multiplier for speed of sound that only owning sound instance uses.
+8.  Sets global multiplier for speed of sound that all sound use. (FTL_MIN-FTL_MAX)
+9.  Sets personal multiplier for speed of sound that only owning sound instance uses.(FTL_MIN-FTL_MAX)
 10. Sets volume for sound. (0-100.f) Default is 100 and it is maximum.
 11  Sets pitch for sound. (0-2.f) Default is 1.f. It can be set to higher values but it is not meant to be higher and as such causes instability to the program.
 12. Allows usage of [`jop::Listener`](https://github.com/DrJonki/Jopnal/wiki/Listener) that calculates position of the sound. Default is false and that allows sound to be heard from it's absolute position. Parameter true set sound to be heard as if it were next to camera.
@@ -62,3 +62,9 @@ This code creates `jop::SoundEffect` Sound into `jop::Object` Object. Makes it c
 Our play function is possible do many ways but this is the exact version.
 First it tells to compiler that we are looking sound then it finds reference from correct object into correct sound file.
 after that we can use `jop::SoundEffect` Sound methods as play() with being certain that we are only making changes into desired sound. Parameter true enables check that if sound is already playing it will not reset in middle of playing by developer's own mistake. But if sound would be for example gunfire we would want it to false so it starts over with every bullet.
+
+###Updating
+
+`jop::SoundEffect` updates its position automatically straight from `jop::Object`'s position. But in special cases it can be updated manually without problems straight from reference. Speed of sound once enabled calculates and updates also automatically and is awaken in `jop::SoundEffect`'s own update.
+
+###Speed of Sound
