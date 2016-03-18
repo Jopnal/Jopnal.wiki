@@ -24,4 +24,4 @@ differently.
     This path will remain open and as memory's burden as long as `jop::SoundStream` instance remains so it is advisable to         
     delete it when it is no more needed. Especially in projects that have already big memory usage.
 
-**Secondly** `jop::SoundStream` as it is does not use nor support speed of sound.
+**Secondly** `jop::SoundStream` as it is does not use nor support  [speed of sound](https://github.com/DrJonki/Jopnal/wiki/Sound-Effect#speed-of-sound).
