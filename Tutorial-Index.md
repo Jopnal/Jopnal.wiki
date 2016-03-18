@@ -60,6 +60,7 @@ Here you'll learn how to utilize Jopnal's input system.
 ***  
 ## Physics  
 - **[World](https://github.com/DrJonki/Jopnal/wiki/Physics-World)**
+- **[RigidBody](https://github.com/DrJonki/Jopnal/wiki/Rigid-Body)**
 
 ***  
 ## Audio  
