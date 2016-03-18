@@ -1,4 +1,5 @@
-The sound stream is secondary tool for creating sounds. It is component for objects and reads audio data straight from file.
+The sound stream is secondary tool for creating sounds and is meant to be used for long music tracks.  
+It is component for objects and reads audio data straight from file.
 
 ###Basic usage
 A `jop::SoundStream` instance is created when new `jop::SoundStream` component is created into object of choice.
