@@ -20,7 +20,7 @@ Referenced methods are:
 4.  pause();
 5.  getStatus();
 6.  setLoop(const bool loop);
-7.  [speedOfSound](https://github.com/DrJonki/Jopnal/wiki/Sound-Effect#speed-of-sound)(const bool use);
+7.  speedOfSound(const bool use);
 8.  setGlobalSpeedOfSound(float speed);
 9.  setPersonalSpeed(float speed);
 10. setVolume(const float vol);
@@ -37,7 +37,7 @@ Every set methods has get-//- method to retrieve data.
 4.  Pauses sound allowing it to continue from same offset when play is called.
 5.  Returns playing, paused or stopped as enumeration.
 6.  Sets sound to start over when it is finished.
-7.  If given parameter true will allow automated calculation when sound is actually played based on distance.
+7.  If given parameter true [speedOfSound(https://github.com/DrJonki/Jopnal/wiki/Sound-Effect#speed-of-sound) will allow automated calculation when sound is actually played based on distance.
 8.  Sets global multiplier for speed of sound that all sound use. (FTL_MIN-FTL_MAX) Default is 1.f.
 9.  Sets personal multiplier for speed of sound that only owning sound instance uses.(FTL_MIN-FTL_MAX) Default is 1.f.
 10. Sets volume for sound. (0-100.f) Default is 100 and it is maximum.
