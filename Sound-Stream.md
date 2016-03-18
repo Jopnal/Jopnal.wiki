@@ -8,7 +8,7 @@ It is inherited from `jop::SoundSource` as is [`jop::SoundEffect`](https://githu
 2. SoundStream(const SoundEffect& other);
 ```
 
-`jop::SoundStream` uses same methods as `jop::SoundEffect` and as such its [`tutorial page`](https://github.com/DrJonki/Jopnal/wiki/Sound-Effect) should be read first.
+`jop::SoundStream` uses same methods as `jop::SoundEffect` and as such its [tutorial page](https://github.com/DrJonki/Jopnal/wiki/Sound-Effect) should be read first.
 
 There are actually only two differences between them. But own classes were created because these classes read information
 differently.
