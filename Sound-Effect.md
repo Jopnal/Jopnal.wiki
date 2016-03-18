@@ -45,3 +45,20 @@ Every set methods has get-//- method to retrieve data.
 12. Allows usage of [`jop::Listener`](https://github.com/DrJonki/Jopnal/wiki/Listener) that calculates position of the sound. Default is false and that allows sound to be heard from it's absolute position. Parameter true set sound to be heard as if it were next to camera.
 13. Handles how fast sound's volume fades away based on distance. (0-100.f) Default is 1.f. 0.f Means that its volume will always be the same were it far or close.
 14. Determines how far camera must be from sounds origin before sound starts fading. (1 or higher). Default is 1. 0 is forbidden.
+
+For detailed reference list check [SoundEffect's reference page](http://jopnal.net/Doxygen/annotated.html).
+Example code for using creating and using sound.
+```C++
+         getObject("Object")->createComponent<jop::SoundEffect>("Sound")
+         ->speedOfSound(true)
+         .setBuffer("TestSound.wav")
+         .setLoop(true)
+         .setListener(false);
+
+        static_cast<jop::SoundEffect&>(*getObject("Object")->getComponent("Sound")).play(true);
+```
+This code creates `jop::SoundEffect` Sound into `jop::Object` Object. Makes it calculate speed of sound. Loads audio file named TestSound.wav into memory or if it is already in use in some other component it gets pointer into it. Then it sets sound to repeat and finally makes sure it is heard with surround effect from the level.
+
+Our play function is possible do many ways but this is the exact version.
+First it tells to compiler that we are looking sound then it finds reference from correct object into correct sound file.
+after that we can use `jop::SoundEffect` Sound methods as play() with being certain that we are only making changes into desired sound. Parameter true enables check that if sound is already playing it will not reset in middle of playing by developer's own mistake. But if sound would be for example gunfire we would want it to false so it starts over with every bullet.
