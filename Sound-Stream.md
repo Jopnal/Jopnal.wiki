@@ -14,7 +14,7 @@ It is inherited from `jop::SoundSource` as is [`jop::SoundEffect`](https://githu
 There are actually only two differences between them. But own classes were created because these classes read information
 differently.
 
-[SoundStream's reference page](http://jopnal.net/Doxygen/annotated.html)
+[SoundStream's reference page](http://jopnal.net/Doxygen/annotated.html)  
 **Firstly** instead of setBuffer() of `jop::SoundEffect` we use:
 
 ```c++
