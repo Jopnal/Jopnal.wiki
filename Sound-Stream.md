@@ -13,8 +13,8 @@ It is inherited from `jop::SoundSource` as is [`jop::SoundEffect`](https://githu
 There are actually only two differences between them. But own classes were created because these classes read information
 differently.
 
-Firstly instead of setBuffer() of `jop::SoundEffect` we use:
-```
+[SoundStream's reference page](http://jopnal.net/Doxygen/annotated.html)
+**Firstly** instead of setBuffer() of `jop::SoundEffect` we use:
 
 ```c++
 1.  setPath(const std::string& path);
@@ -23,4 +23,4 @@ Firstly instead of setBuffer() of `jop::SoundEffect` we use:
     This path will remain open and as memory's burden as long as `jop::SoundStream` instance remains so it is advisable to         
     delete it when it is no more needed. Especially in projects that have already big memory usage.
 
-Secondly `jop::SoundStream` as it is does not use nor support speed of sound.
+**Secondly** `jop::SoundStream` as it is does not use nor support speed of sound.
