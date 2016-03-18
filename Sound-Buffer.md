@@ -8,4 +8,4 @@ A `````````jop::SoundBuffer````````` instance is loaded by `````````jop::Resourc
 
 Error is given if there is problem in loading data from file. Duplicating same buffer should not be possible. `````````jop::ResourceManager````````` Will create new `````````jop::SoundBuffer````````` instance only if there is not already one in memory with same file parameters.
 
-For further managing check `````````jop::ResourceManager`````````'s [**resource managing tutorial**](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager#checking-the-existence-of-a-resource).
+For further manipulation check `````````jop::ResourceManager`````````'s [**resource managing tutorial**](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager#checking-the-existence-of-a-resource).
