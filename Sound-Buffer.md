@@ -1,6 +1,6 @@
 The sound buffer is class for loading audio files into memory for further usage. It associates with class `jop::SoundEffect`.
 
-[**Basic usage**](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)
+###Basic usage
 
 A `````````jop::SoundBuffer````````` instance is loaded by `````````jop::ResourceManager`````````. It is mould for saving [SFML's](http://www.sfml-dev.org/index.php) char* array data also named [SoundBuffer](http://www.sfml-dev.org/documentation/2.0/classsf_1_1SoundBuffer.php#details) into memory. It is supposed to be used through `````````jop::ResourceManager````````` and this is done automatically with `jop::SoundEffect`. There should be no reason for developer to use this class directly. 
 
