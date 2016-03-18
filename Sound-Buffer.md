@@ -2,7 +2,7 @@ The sound buffer is class for loading audio files into memory for further usage.
 
 ###Basic usage
 
-A `````````jop::SoundBuffer````````` instance is loaded by `````````jop::ResourceManager`````````. It is mould for saving char* array data into memory. It is supposed to be used through `````````jop::ResourceManager````````` and this is done automatically with `jop::SoundEffect`. There should be no reason for developer to use this class directly. 
+A `````````jop::SoundBuffer````````` instance is created by `````````jop::ResourceManager`````````. It is mould for saving audio as char* array data into memory. It is supposed to be used through `````````jop::ResourceManager````````` and this is done automatically with `jop::SoundEffect`. There should be no reason for developer to use this class directly. 
 
 `````````jop::SoundBuffer````````` holds only load method and memory reserve for data. It is friend class for `jop::SoundEffect`.
 
