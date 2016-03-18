@@ -69,12 +69,12 @@ after that we can use `jop::SoundEffect` Sound methods as play() with being cert
 
 ###Speed of Sound
 
-Constructs as follows time=distance/(343.f*Global*Personal)
--Time is how much time takes from call `play()` method to the sound actually play.
--Distance is calculated from origin sound's object's position and camera position.
--343 meters per seconds is basic speed of sound in clear air in density of 1.2041 kg/m³.
--Global is determined by `setGlobalSpeedOfSound()` and it can manipulate base speed into slower or faster.
--Personal is determined by `setPersonalSpeed()`and it can manipulate speed only for its owner component.
+Constructs as follows time=distance/(343.f*Global*Personal)  
+-Time is how much time takes from call `play()` method to the sound actually play.  
+-Distance is calculated from origin sound's object's position and camera position.  
+-343 meters per seconds is basic speed of sound in clear air in density of 1.2041 kg/m³.  
+-Global is determined by `setGlobalSpeedOfSound()` and it can manipulate base speed into slower or faster.  
+-Personal is determined by `setPersonalSpeed()`and it can manipulate speed only for its owner component.  
 
 As speed of sound is multiplied with variables it will drastically change with small values. It has been declined to go zero or smaller for it makes no sense to have sound that stays still or travels negatively.
 
