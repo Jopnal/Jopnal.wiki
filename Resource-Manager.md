@@ -6,13 +6,13 @@ A `jop::ResourceManager` instance is loaded by `jop::Engine::loadDefaultConfigur
 `jop::ResourceManager` has a more than one template functions to load resources. All of the functions will return a default/error resource in case the one asked fails to load.
 ```C++
 1. T& getResource<T>(Args&&...);
-2. T& getNamedResource<T>(std::string&, const Args&&...);  
+2. T& getNamedResource<T>(std::string&, Args&&...);  
 3. T& getEmptyResource<T>(Args&&...);
 4. T& getExistingResource<T>(const std::string&);
 5. T& copyResource<T>(const std::string&, const std::string&);
 ```
 
-1. This version takes a string as its first argument, which is used to name the resource and also passed to the resource's `load` function. The Args are also passed.
+1. This version takes a string as its first argument, which is used to name the resource and also passed to the resource's `load` function. The rest of the Args are also passed.
 2. This version, which always takes a std::string as an argument, will not pass the string into the resource's `load` function, only the Args. The string will be used to name the resource.  
 3. This version will simply construct the resource, passing the arguments to the constructor, without calling the `load` function. The first argument must be a string, as it will be used to name the resource.  
 4. This version can be used to get a resource that is already known to exist.  
