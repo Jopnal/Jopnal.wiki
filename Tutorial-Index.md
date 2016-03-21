@@ -38,6 +38,7 @@ Here you'll learn how to utilize Jopnal's input system.
     - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#sphere)**
   - **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
   - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**  
+  - **[Font](https://github.com/DrJonki/Jopnal/wiki/Font)**
   - **[CollisionShape](https://github.com/DrJonki/Jopnal/wiki/CollisionShape)**
   - **[SoundBuffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
 
@@ -57,6 +58,7 @@ Here you'll learn how to utilize Jopnal's input system.
 - **[Shadows](https://github.com/DrJonki/Jopnal/wiki/Shadows)**
 - **[Reflections](https://github.com/DrJonki/Jopnal/wiki/Reflections)**
   - **[EnvironmentRecorder](https://github.com/DrJonki/Jopnal/wiki/Environment-Recorder)**
+- **[Text](https://github.com/DrJonki/Jopnal/wiki/Text)**
   
 ***  
 ## Physics  
