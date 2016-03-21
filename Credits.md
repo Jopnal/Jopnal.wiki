@@ -16,3 +16,5 @@
   - [Bullet](http://bulletphysics.org) (zlib)
   - [Nana](http://nanapro.org/) (Boost)
   - [SFML](http://www.sfml-dev.org/) (zlib)
+  - [FreeType](http://www.freetype.org/) (FTL or GPL2)
+  - [STB Image](https://github.com/nothings/stb) (Public domain)
