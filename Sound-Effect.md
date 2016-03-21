@@ -4,7 +4,7 @@ The sound effect is main tool for creating sounds. It is component for objects a
 A `jop::SoundEffect` instance is created when new `jop::SoundEffect` component is created into object of choice.
 It is inherited from `jop::SoundSource` as is [`jop::SoundStream`](https://github.com/DrJonki/Jopnal/wiki/Sound-Stream). `jop::SoundSource` is base class and is not used directly. It is either created with name as parameter or it can be cloned from another object. In which case it is created with same values and data including audio.
 ```c++
-1. SoundEffect(Object& object, const std::string& ID);` 
+1. SoundEffect(Object& object, const std::string& ID); 
 2. SoundEffect(const SoundEffect& other);
 ```
 Object is inherited automatically and is not needed to actually include in parameters in actual code. Here is example of usage.
