@@ -14,7 +14,7 @@ Object is inherited automatically and is not needed to actually include in param
 ```
 Referenced methods are:
 ```c++
-1.  setBuffer(const std::string& path);
+1.  setBuffer(const SoundBuffer& buffer);
 2.  play();
 3.  stop();
 4.  pause();
@@ -31,7 +31,7 @@ Referenced methods are:
 ```
 Every set methods has get-//- method to retrieve data.
 
-1.  Uses `jop::ResourceManager` to load pointer to or create new `jop::SoundBuffer` for `jop::SoundEffect`'s usage.
+1.  Takes reference to `jop::SoundBuffer` to insert into `jop::SoundEffect`'s buffer.
 2.  Plays the sound. If boolean true is included into parameter, sound will not be restarted if it is already one playing.
 3.  Stops sound from playing and resets it.
 4.  Pauses sound allowing it to continue from same offset when play is called.
@@ -51,13 +51,13 @@ Example code for using creating and using sound.
 ```C++
          getObject("Object")->createComponent<jop::SoundEffect>("Sound")
          ->speedOfSound(true)
-         .setBuffer("TestSound.wav")
+         .setBuffer(jop::ResourceManager::getResource<jop::SoundBuffer>("TestSound.wav"))
          .setLoop(true)
          .setListener(false);
 
         static_cast<jop::SoundEffect&>(*getObject("Object")->getComponent("Sound")).play(true);
 ```
-This code creates `jop::SoundEffect` Sound into `jop::Object` Object. Makes it calculate speed of sound. Loads audio file named TestSound.wav into memory or if it is already in use in some other component it gets pointer into it. Then it sets sound to repeat and finally makes sure it is heard with surround effect from the level.
+This code creates `jop::SoundEffect` Sound into `jop::Object` Object. Makes it calculate speed of sound. Gets audio file named TestSound.wav from memory. Then it sets sound to repeat and finally makes sure it is heard with surround effect from the level.
 
 Our play function is possible do many ways but this is the exact version.
 First it tells to compiler that we are looking sound then it finds reference from correct object into correct sound file.
