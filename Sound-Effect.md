@@ -57,7 +57,7 @@ Example code for using creating and using sound.
 
         static_cast<jop::SoundEffect&>(*getObject("Object")->getComponent("Sound")).play(true);
 ```
-This code creates `jop::SoundEffect` Sound into `jop::Object` Object. Makes it calculate speed of sound. Gets audio file named TestSound.wav from memory. Then it sets sound to repeat and finally makes sure it is heard with surround effect from the level.
+This code creates `jop::SoundEffect` Sound into `jop::Object` Object. Makes it calculate speed of sound. Gets audio file named TestSound.wav from memory or as in this case `jop::ResourceManager` creates new one. Then it sets sound to repeat and finally makes sure it is heard with surround effect from the level.
 
 Our play function is possible do many ways but this is the exact version.
 First it tells to compiler that we are looking sound then it finds reference from correct object into correct sound file.
