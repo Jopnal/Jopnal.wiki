@@ -11,3 +11,5 @@ The transformation is controlled by the object the camera is bound to, but the c
   - The aspect ratio is the ratio of the width and height. You may call `setAspectRatio` directly or use `setSize` and it'll be calculated for you
 - In orthographic mode, you can set the vertical and horizontal size
 - Both projection modes allow you to set the near and far clipping planes
+
+### Off-Screen Rendering
