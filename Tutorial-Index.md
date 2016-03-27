@@ -32,13 +32,18 @@ Here you'll learn how to utilize Jopnal's input system.
   - **[Texture](https://github.com/DrJonki/Jopnal/wiki/Texture)**
   - **[TextureSampler](https://github.com/DrJonki/Jopnal/wiki/TextureSampler)**
   - **[Mesh](https://github.com/DrJonki/Jopnal/wiki/Mesh)**
-    - **[Box](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#box)**
-    - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#rectangle)**
-    - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Built-in-Meshes#sphere)**
+    - **[Box](https://github.com/DrJonki/Jopnal/wiki/Mesh#box)**
+    - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/Mesh#rectangle)**
+    - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Mesh#sphere)**
   - **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
   - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**  
   - **[Font](https://github.com/DrJonki/Jopnal/wiki/Font)**
   - **[CollisionShape](https://github.com/DrJonki/Jopnal/wiki/CollisionShape)**
+    - **[Box](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#box)**
+    - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#rectangle)**
+    - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#sphere)**
+    - **[InfinitePlane](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#infiniteplane)**
+    - **[Mesh](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#mesh)**
   - **[SoundBuffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
 
 ***
