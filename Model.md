@@ -9,6 +9,6 @@ When loading a model, you can pass an optional LoadOptions structure to modify t
 - centerOrigin (boolean): The vertices will be shifted so that their origin is at the center
 - flipV (boolean): Flip the V texture coordinate
 - generateNormals(boolean): Attempt to generate the surface normals, in case they don't already exist
-- transform (Transform): Set this to other than identity to pre-transform the vertices
+- transform (Transform): Set this to other than identity to pre-transform the vertices. If centerOrigin s true, the vertices will be centered first and then transformed.
 
 All the boolean flags are `false` by default. `transform` is `Transform::Identity` by default.
