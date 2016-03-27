@@ -13,7 +13,9 @@ The transformation is controlled by the object the camera is bound to, but the c
 - Both projection modes allow you to set the near and far clipping planes
 
 ### Viewports
+You may use camera's `setViewport` function to set the view port. It takes two float vectors, the starting and ending points. The start and end coordinates are in normalized, relative coordinates. For example, to select a view port that is in the lower left and fills 1/4th of the screen you would pass [0.0, 0.0] and [0.5, 0.5].
 
+The view port origin is at the lower left of the screen, as is the OpenGL way.
 
 ### Off-Screen Rendering
 The functionality to render off-screen exists within `Camera`. To enable this, all you need to do is to call the following function:
