@@ -8,7 +8,7 @@ Model is, quite simply, just a wrapper for a mesh and a material. They're also u
 When loading a model, you can pass an optional LoadOptions structure to modify the process. You may choose the following options:
 - centerOrigin (boolean): The vertices will be shifted so that their origin is at the center
 - flipV (boolean): Flip the V texture coordinate
-- generateNormals(booleant): Attempt to generate the surface normals, in case they don't already exist
+- generateNormals(boolean): Attempt to generate the surface normals, in case they don't already exist
 - transform (Transform): Set this to other than identity to pre-transform the vertices
 
 All the boolean flags are `false` by default. `transform` is `Transform::Identity` by default.
