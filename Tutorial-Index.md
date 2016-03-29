@@ -44,6 +44,7 @@ Here you'll learn how to utilize Jopnal's input system.
     - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#sphere)**
     - **[InfinitePlane](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#infiniteplane)**
     - **[Mesh](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#mesh)**
+    - **[Compound](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#compound)**
   - **[SoundBuffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
 
 ***
