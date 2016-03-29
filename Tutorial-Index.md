@@ -57,7 +57,7 @@ Here you'll learn how to utilize Jopnal's input system.
   - **[GenericDrawable](https://github.com/DrJonki/Jopnal/wiki/Drawables#genericdrawable)**
 - **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
 - **[ShaderManager](https://github.com/DrJonki/Jopnal/wiki/Shader-Manager)**
-- **[Material](https://github.com/DrJonki/Jopnal/wiki/Materials)**
+- **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
 - **[Lighting](https://github.com/DrJonki/Jopnal/wiki/Lighting)**
   - **[Shadows](https://github.com/DrJonki/Jopnal/wiki/Lighting#shadows)**
 - **[Reflections](https://github.com/DrJonki/Jopnal/wiki/Reflections)**
