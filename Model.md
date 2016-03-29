@@ -2,7 +2,7 @@ Model is, quite simply, just a wrapper for a mesh and a material. They're also u
 
 ### Usage
 **Loading an .obj file**  
-`Model` is not an actual resource, but it still has its own `load` methods. One of the overloads takes a file path, plus an optional options structure. This method, upon success, fills up the vertex & material data so it can be used with a `Drawable`.
+`Model` is not an actual resource, but it still has its own `load` method. One of the overloads takes a file path, plus an optional options structure. This method, upon success, fills up the vertex & material data so it can be used with a `Drawable`.
 
 **Mesh::LoadOptions**  
 When loading a model, you can pass an optional LoadOptions structure to modify the process. You may choose the following options:
