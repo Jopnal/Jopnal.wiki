@@ -3,7 +3,8 @@ Material are used to define how a single object looks and behaves under illumina
 ### Material attributes
 `Material` contains a bit field which is used to describe its attributes. Material attributes are used to determine what sort of shader the material is going to need. To have a material that will, for example, have Phong-model lighting and a diffuse map, you would construct one like this:
 ```C++
-using MA = jop::Material::Attribute; //< Not necessary, but reduces the amount needed to type
+// Not necessary, but reduces the amount needed to type
+using MA = jop::Material::Attribute;
 
 auto mat = jop::Material("myMat", MA::Phong | MA::DiffuseMap);
 ```
