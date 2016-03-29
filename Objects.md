@@ -9,7 +9,7 @@ jop::WeakReference<jop::Object> ref = myScene.createChild("New Object");
 ref->setPosition(0, 0, -50);
 ```
 
-The objects are stored in a std::vector, which implies that its contents may be reallocated as objects are created/deleted, invalidating all references. jop::WeakReference is meant to remedy this. It will keep track of the objects address and update it when it changes, so you may always access the object in a safe way as long as you keep a copy of the reference around. When handling objects that may be deleted at any time, you may check one's existence by calling the `Weakreference` method `expired()`, which will return true if the object doesn't exist any more.
+The objects are stored in a std::vector, which implies that its contents may be reallocated as objects are created/deleted, invalidating all references. `jop::WeakReference` is meant to remedy this. It will keep track of the objects address and update it when it changes, so you may always access the object in a safe way as long as you keep a copy of the reference around. When handling objects that may be deleted at any time, you may check one's existence by calling the `Weakreference` method `expired()`, which will return true if the object doesn't exist any more.
 
 ### Adding components
 You can add components to an object by using the `createComponent` method. It takes as a template argument the type of the component you want to create. This method will return a reference to the component that you can use to access/initialize it.
