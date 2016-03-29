@@ -61,7 +61,7 @@ Here you'll learn how to utilize Jopnal's input system.
 - **[Lighting](https://github.com/DrJonki/Jopnal/wiki/Lighting)**
   - **[Shadows](https://github.com/DrJonki/Jopnal/wiki/Lighting#shadows)**
 - **[Reflections](https://github.com/DrJonki/Jopnal/wiki/Reflections)**
-  - **[EnvironmentRecorder](https://github.com/DrJonki/Jopnal/wiki/Environment-Recorder)**
+  - **[EnvironmentRecorder](https://github.com/DrJonki/Jopnal/wiki/Reflections#environmentrecorder)**
 - **[Text](https://github.com/DrJonki/Jopnal/wiki/Text)**
   
 ***  
