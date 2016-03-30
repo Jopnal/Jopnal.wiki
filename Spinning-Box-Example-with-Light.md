@@ -17,6 +17,11 @@ public:
     {
         createChild("cam")->createComponent<jop::Camera>(getRenderer(), jop::Camera::Projection::Perspective);
 
+        m_object = createChild("box");
+        m_object->createComponent<jop::GenericDrawable>(getRenderer());
+        m_object->setPosition(0.f, 0.f, -2.5f);
+
+
         // Create an object with a directional light component
         auto light = createChild("light");
         light->createComponent<jop::LightSource>(getRenderer(), jop::LightSource::Type::Directional);
@@ -24,10 +29,6 @@ public:
         // Move the light to the right and set it to point to the left
         // Notice that the rotation is expected to be in radians
         light->setPosition(5.f, 0.f, 0.f).setRotation(0.f, glm::radians(90.f), 0.f);
-
-        m_object = createChild("box");
-        m_object->createComponent<jop::GenericDrawable>(getRenderer());
-        m_object->setPosition(0.f, 0.f, -2.5f);
 
         // We must modify our box object's material attributes to make it take the light into account
         auto drawable = m_object->getComponent<jop::GenericDrawable>();
