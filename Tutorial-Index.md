@@ -42,6 +42,9 @@ Here you'll learn how to utilize Jopnal's input system.
     - **[Box](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#box)**
     - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#rectangle)**
     - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#sphere)**
+    - **[Capsule](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#capsule)**
+    - **[Cylinder](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#cylinder)**
+    - **[Cone](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#cone)**
     - **[InfinitePlane](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#infiniteplane)**
     - **[Mesh](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#mesh)**
     - **[Compound](https://github.com/DrJonki/Jopnal/wiki/CollisionShape#compound)**
