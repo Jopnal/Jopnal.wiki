@@ -26,8 +26,10 @@ public:
 };
 ```
 
-To make your window use the brand new event handler, you'll need to bind it first. You can do this by calling the `jop::Window` method `setEventHandler`:
+To make a window use the brand new event handler, you'll need to bind it first. You can do this by calling the `jop::Window` method `setEventHandler`:
 ```C++
-myWindow.setEventHandler<MyEventHandler>();
+jop::Window* myWindow = jop::Engine::getSubsystem<jop::Window>();
+
+myWindow->setEventHandler<MyEventHandler>();
 ```  
 The reference to the window will be passed automatically as the first argument.
