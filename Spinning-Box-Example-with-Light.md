@@ -12,8 +12,8 @@ private:
 public:
 
     MyScene()
-        : jop::Scene ("MyScene"),
-          m_object   ()
+        : jop::Scene("MyScene"),
+        m_object()
     {
         createChild("cam")->createComponent<jop::Camera>(getRenderer(), jop::Camera::Projection::Perspective);
 
@@ -30,15 +30,14 @@ public:
         // Notice that the rotation is expected to be in radians
         light->setPosition(5.f, 0.f, 0.f).setRotation(0.f, glm::radians(90.f), 0.f);
 
-        // We must modify our box object's material attributes to make it take the light into account
         auto drawable = m_object->getComponent<jop::GenericDrawable>();
-        auto material = drawable->getModel().getMaterial();
-        material->setAttributeField(material->getAttributeField() | jop::Material::Attribute::Phong);
 
-        // When the material attributes are changed, the shader must also be updated.
-        // Here we use jop::ShaderManager, which you always should when using built-in
-        // graphics functionality
-        drawable->setShader(jop::ShaderManager::getShader(material->getAttributeField()));
+        // To modify the drawable's material, we must create a new one to replace the default
+        auto& newMaterial = jop::ResourceManager::getEmptyResource<jop::Material>("newMaterial");
+        drawable->getModel().setMaterial(newMaterial);
+
+        // Set the diffuse reflection. This will automatically enable lighting
+        newMaterial.setReflection(jop::Material::Reflection::Diffuse, jop::Color::White);
     }
 
     void preUpdate(const float deltaTime) override
