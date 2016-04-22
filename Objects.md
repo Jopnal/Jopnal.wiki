@@ -20,6 +20,7 @@ ref.doStuffWithTheComponent();
 ```
 
 - `createComponent` automatically passes the object's reference as the first argument into the component's constructor. The constructors of the components you define should always accommodate this.
+- Unlike when using objects, components are guaranteed to keep the same memory address for their whole life time. Thus it's safe to refer to them using a regular reference.
 
 ### Querying objects
 WIP
