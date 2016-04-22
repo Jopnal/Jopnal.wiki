@@ -16,8 +16,7 @@ public:
 
     void update(const float deltaTime) override
     {
-        const float delta = static_cast<float>(1.0 * deltaTime);
-        getObject().rotate(delta, delta, 0.f);
+        getObject().rotate(deltaTime, deltaTime, 0.f);
     }
 }
 ```
