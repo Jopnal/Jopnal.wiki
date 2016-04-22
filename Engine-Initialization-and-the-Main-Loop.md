@@ -1,23 +1,23 @@
-This tutorial will show you the initial starting-up of the Jopnal engine and how to begin adding your own functionality.  
- See the [reference page](http://drjonki.github.io/Jopnal/Doxygen/classjop_1_1_engine.html) for more details on the methods mentioned on this page.
+This tutorial will show you the initial starting-up of the Jopnal engine.  
+See the [reference page](http://drjonki.github.io/Jopnal/Doxygen/classjop_1_1_engine.html) for more details on the methods mentioned on this page.
 
 ### Engine construction
-1. Contruct a `jop::Engine` object. The constructor will take three arguments: The project name and the arguments passed from main().
-2. Call the engine member function `loadDefaultConfiguration`. This will do some basic sub system initialization. However, instead of calling this function, it is possible to load all the required sub systems yourself with the `createSubsystem` function.
-3. Call the engine member function `runMainLoop`. This will start up the main game loop and all the systems will begin their cycle.
+1. Use the JOP_ENGINE_INIT macro to initialize the engine. This will start up the engine and set up all underlying systems.
+2. Use the JOP_MAIN_LOOP macro. This will start running the main loop and all the systems will begin their cycle.
 
 ```C++
+#include <Jopnal/Jopnal.hpp>
+
 int main(int argc, char* argv[])
 {
-    // Construct a jop::Engine object
-    jop::Engine eng("JopTestProject", argc, argv);
+    // Initialize the engine.
+    //
+    // The first argument is your project name. This is needed to initialize the config data directories.
+    // The second and third arguments are for passing the arguments from main().
+    JOP_ENGINE_INIT("MyProject", argc, argv)
 
-    // Load the default configuration. Refer to this function's documentation
-    // for details on what this does.
-    eng.loadDefaultConfiguration();
-
-    // Run the main loop
-    return eng.runMainLoop();
+    // Start the main loop
+    return JOP_MAIN_LOOP;
 }
 ```
 - You can always use the standard entry point (main) as long as you've linked to jopnal-main.lib.
