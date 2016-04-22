@@ -21,3 +21,4 @@ int main(int argc, char* argv[])
 }
 ```
 - You can always use the standard entry point (main) as long as you've linked to jopnal-main.lib.
+- You can close the program by clicking the window's red X.
