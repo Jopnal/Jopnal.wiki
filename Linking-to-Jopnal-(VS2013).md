@@ -87,16 +87,12 @@ public:
 // You can use standard main instead of WinMain as long as you correctly linked to jopnal-main.lib
 int main(int argc, char* argv[])
 {
-    // Construct a jop::Engine object
-    jop::Engine eng("JopTestProject", argc, argv);
-
-    // Load the default configuration. Refer to this function's documentation
-    // for details on what this does.
-    eng.loadDefaultConfiguration();
+    // Initialize the engine
+    JOP_ENGINE_INIT("JopTestProject", argc, argv)
 
     // Create and load a TestScene
     eng.createScene<TestScene>();
 
     // Run the main loop. The engine will return once jop::Engine::exit() has been called.
-    return eng.runMainLoop();
+    return JOP_MAIN_LOOP;
 }
