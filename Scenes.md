@@ -26,12 +26,14 @@ public:
 
 ### Adding your scene to the engine
 1. From the `jop::Engine` object you created before, call the `createScene` function. This will call its constructor and set it as the active scene.
-2. You scene will begin to be used once `runMainLoop` has been called.
+2. Your scene will begin to be used once `runMainLoop` has been called.
 
 ```C++
 eng.createScene<MyScene>();
 ```
-- As you can see, the `createScene` function takes the type of your scene as a template argument. This means it's the engine that will take care of the construction and destruction. You will never need to manage scene objects yourself.
+- As you can see, the `createScene` function takes the type of your scene as a template argument. This means it's the engine that will take care of the construction and destruction. You will never need to manage scene objects yourself.  
+- There is a possibility to load your scenes in a threaded manner. To do so, pass `true` as the second template argument. This makes it possible to create loading screens.  
+- There's also a third boolean template argument, which only has an effect when using threaded scene loading. When it's `false`, the scene will activate as soon as it's loaded. When it's `false`, the newly loaded scene will wait until you call `jop::Engine::signalNewScene()`.
 
 ### The shared scene
 `jop::Engine` contains a scene that always exists, regardless of the state of the "proper" scene. The shared scene can be used in setting up common functionality which is meant to be present always. For example, you could build your game's menu systems using the shared scene, so that the system would stay the same even when a new game world is loaded.  
