@@ -12,7 +12,7 @@
   - [PhysicsFS](https://icculus.org/physfs/) (zlib)
   - [GLM](http://glm.g-truc.net/0.9.7/index.html) (MIT)
   - [RapidJSON](https://github.com/miloyip/rapidjson) (MIT)
-  - [Tinyobjloader](https://syoyo.github.io/tinyobjloader/) (BSD 2)
+  - [Assimp](http://www.assimp.org/) (BSD 3)
   - [Bullet](http://bulletphysics.org) (zlib)
   - [Nana](http://nanapro.org/) (Boost)
   - [SFML](http://www.sfml-dev.org/) (zlib)
