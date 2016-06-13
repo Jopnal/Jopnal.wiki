@@ -5,7 +5,11 @@
   - [Niko Tauriainen](https://github.com/Tauski)
   - [Juuso Martikainen](https://github.com/Hakerai)
   - [Lassi Kesäläinen](https://github.com/Kesisto)
-  - [Ville Koskinen](https://github.com/Wolohoo)
+  - [Ville Koskinen](https://github.com/Wolohoo)  
+  
+- **Contributors**  
+  - [SUPERKIVI](https://github.com/SUPERKIVI)
+  - [Elbereth9001](https://github.com/Elbereth9001)
 
 - **External libraries**
   - [GLFW](http://www.glfw.org/) (zlib)
