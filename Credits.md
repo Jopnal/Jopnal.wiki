@@ -17,5 +17,5 @@
   - [GLM](http://glm.g-truc.net/0.9.7/index.html) (MIT)
   - [RapidJSON](https://github.com/miloyip/rapidjson) (MIT)
   - [Bullet](http://bulletphysics.org) (zlib)
-  - [STB Image](https://github.com/nothings/stb) (Public domain)
+  - [STB libraries](https://github.com/nothings/stb) (Public domain)
   - [OpenAL-soft](http://kcat.strangesoft.net/openal.html) (LGPL)
