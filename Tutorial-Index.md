@@ -1,5 +1,10 @@
 ## Linking to Jopnal
-- **[Visual Studio 2013](https://github.com/DrJonki/Jopnal/wiki/Linking-to-Jopnal-(VS2013))**  
+- **[Visual Studio](https://github.com/DrJonki/Jopnal/wiki/Linking-to-Jopnal-(VS))**  
+- **[Android](https://github.com/DrJonki/Jopnal/wiki/Linking-to-Jopnal-(Android))**  
+
+## Compiling Jopnal
+- **[Visual C++](https://github.com/DrJonki/Jopnal/wiki/Compiling-Jopnal-(VC++))**  
+- **[Android](https://github.com/DrJonki/Jopnal/wiki/Compiling-Jopnal-(Android))** 
 
 ***
 ## Editor
