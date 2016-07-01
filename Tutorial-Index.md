@@ -7,10 +7,6 @@
 - **[Android](https://github.com/DrJonki/Jopnal/wiki/Compiling-Jopnal-(Android))** 
 
 ***
-## ~~Editor~~
-- ~~Check the editor's **[tutorial page](https://github.com/DrJonki/Jopnal/wiki/Jopnal-Editor)**~~
-
-***
 ## The Basics
 
 - **[Engine Initialization and the Main Loop](https://github.com/DrJonki/Jopnal/wiki/Engine-Initialization-and-the-Main-Loop)**
