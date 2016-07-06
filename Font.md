@@ -1,7 +1,7 @@
 Font is used for loading font files and packing characters as glyphs into textures where they can be used for drawing text.
 
 # Loading a font
-When loading a font all you will need is the path to the font file (Resources folder in your project) and the desired size for the font in pixels. For example like this:
+When loading a font all you will need is the path to the font file (Resources folder inside your project directory) and the desired size for the font in pixels. For example like this:
 ```C++
 jop::ResourceManager::getResource<jop::Font>("Fonts/myfont.ttf", 32);
 ```
