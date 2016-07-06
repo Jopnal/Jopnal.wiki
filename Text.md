@@ -1,10 +1,15 @@
 Text is used when you want to draw text in your project. Text's main features include multiple different styles, kerning and support for different fonts.
 
 # Usage
-To use text for drawing you will need an Object that has the text component created for it. But there are some additional necessary methods that need to be called before you can actually render and see the text on your screen. At least you will need the actual string you wish to render and a color for it. Simply:
+To use text for drawing you will need an Object that has the text component created for it. But there are some additional necessary methods that need to be called before you can actually render and see the text on your screen. At least you will need the actual string you wish to render and a color for it. Simple usage:
 ```C++
 jop::WeakReference<jop::Object> myText;
 // Reference to the renderer as parameter just like in other drawables
 myText->createComponent<jop::Text>(getRenderer()).setString("Hello world!).setColor(jop::Color::Red);
 ```
 This will result in a red "Hello world!" text in (0, 0, 0) location, using default size, default font and default style.
+
+For advanced usage you can use the following methods:
+* setFont(const jop::Font& font) - See [Font](https://github.com/Jopnal/Jopnal/wiki/Font) for reference
+* setStyle(const uint32 style) - See below for styles
+
