@@ -12,6 +12,7 @@ This will result in a red "Hello world!" text in (0, 0, 0) location, using defau
 For advanced usage you can use the following methods:
 * setFont(const jop::Font& font) - See [Font](https://github.com/Jopnal/Jopnal/wiki/Font) for reference
 * setStyle(const uint32 style) - See below for styles
+* Note that text size is determined by font size!
 
 ### Styles
 Text supports multiple styles simultaneously. What this means you can use any number of the styles at the same time how ever you desire. By default no style will be active. Styles include:
