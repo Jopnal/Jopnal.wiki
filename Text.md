@@ -13,3 +13,14 @@ For advanced usage you can use the following methods:
 * setFont(const jop::Font& font) - See [Font](https://github.com/Jopnal/Jopnal/wiki/Font) for reference
 * setStyle(const uint32 style) - See below for styles
 
+### Styles
+Text supports multiple styles simultaneously. What this means you can use any number of the styles at the same time how ever you desire. By default no style will be active. Styles include:
+* Italic
+* Underlined
+* Strikethrough
+```C++
+// Using all styles at the same time
+setStyle(jop::Text::Underlined|jop::Text::Strikethrough|jop::Text::Italic)
+```
+
+
