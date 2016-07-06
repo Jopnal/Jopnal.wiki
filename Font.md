@@ -1,4 +1,4 @@
-Font is used for loading font files and packing characters as glyphs into textures where they can be used for drawing text.
+Font is used for loading font files and packing characters as glyphs into textures where they can be used for drawing text. Font is used as a resource. 
 
 # Loading a font
 When loading a font all you will need is the path to the font file (Resources folder inside your project directory) and the desired size for the font in pixels. For example like this:
