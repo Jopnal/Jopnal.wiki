@@ -6,5 +6,5 @@ To use text for drawing you will need an Object that has the text component crea
 jop::WeakReference<jop::Object> myText;
 // Reference to the renderer as parameter just like in other drawables
 myText->createComponent<jop::Text>(getRenderer()).setString("Hello world!).setColor(jop::Color::Red);
-// This will result in a red "Hello world!" text in (0, 0, 0) location, using default size, default font and default style.
 ```
+This will result in a red "Hello world!" text in (0, 0, 0) location, using default size, default font and default style.
