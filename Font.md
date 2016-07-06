@@ -8,7 +8,7 @@ auto& myfont = jop::ResourceManager::getResource<jop::Font>("Fonts/myfont.ttf", 
 ### To note when loading a font
 * Supported font format is .ttf (TrueType font)
 * If a wrong path or invalid font is loaded default font will be used instead
-* Different fonts may vary in quality
+* Different fonts may vary in quality when rendered
 
 ## Font packing
 The main idea behind packing is to avoid the need for having every character in the font in memory. Simply we only use what we need ideology.
