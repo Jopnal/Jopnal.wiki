@@ -12,5 +12,6 @@ jop::ResourceManager::getResource<jop::Font>("Fonts/myfont.ttf", 32);
 
 ## Font packing
 The main idea behind packing is to avoid the need for having every character in the font in memory. Simply we only use what we need ideology.
+
 After font is loaded and you want to use it for drawing text it will be packed in to a texture as a glyph. Instead of packing every character inside the font only the characters used in the text you are drawing will be packed in to the texture. Each different font you have loaded and are using will be packed on its own texture. If the glyphs inside the texture exceed its size the texture will be resized so that the packing can continue. 
 
