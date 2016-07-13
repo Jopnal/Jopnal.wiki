@@ -28,7 +28,8 @@
 - **[Text](https://github.com/DrJonki/Jopnal/wiki/Text-Input)**
 - **[Keyboard](https://github.com/DrJonki/Jopnal/wiki/Keyboard)**
 - **[Mouse](https://github.com/DrJonki/Jopnal/wiki/Mouse)**
-- **[Controllers](Controllers)**  
+- **[Controllers](Controllers)**
+- **[Sensors](Sensors)**  
 
 ### Resources
 
