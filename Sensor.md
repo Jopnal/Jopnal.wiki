@@ -11,8 +11,16 @@
 # Usage
 To use sensors in your project all you need to do is call use method with sensor type as a parameter. 
 ```C++
-// Call use (returns true if sensor is available for use)
+// Call use (returns true if sensor is available for use, false if not)
 if(jop::Sensor::use(jop::Sensor::Type::Gyroscope))
 {
     //Gyroscope successfully taken into use.
 }
+```
+When you want to access the data in your sensor you call getData method with sensor type as a parameter. 
+```C++
+// create a storage for your data and call getData (returns glm::vec3)
+glm::fvec3 data = jop::Sensor::getData(jop::Sensor::Type::Gyroscope);
+```
+
+
