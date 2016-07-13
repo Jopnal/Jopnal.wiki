@@ -19,7 +19,7 @@ if(jop::Sensor::use(jop::Sensor::Type::Gyroscope))
 ```
 When you want to access the data in your sensor you have to call getData method with sensor type as a parameter. 
 ```C++
-// create a storage for your data and call getData (returns glm::vec3)
+// Create a storage for your data and call getData (returns glm::vec3)
 glm::fvec3 data = jop::Sensor::getData(jop::Sensor::Type::Gyroscope);
 ```
 ## Good-to-know
