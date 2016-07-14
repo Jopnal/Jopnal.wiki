@@ -1,4 +1,4 @@
-`Sensor` class is used when you want to use the different type of sensors you have in your device. Which sensors are available for use depends on the devices that you are using. Most commonly used and available sensors are Accelerometer and Gyroscope. There is currently support for android devices.
+`Sensor` class is used when you want to use the different type of sensors you have in your device. Which sensors are available for use depends on the devices that you are using. Most commonly used and available sensors are Accelerometer and Gyroscope. There is currently support for android devices solely.
 
 **Supported sensor types:**
 * **Accelerometer**      - Measures the raw acceleration (gravity included) [meter / second^2]
