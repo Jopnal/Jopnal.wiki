@@ -23,6 +23,6 @@ When you want to access the data in your sensor you have to call getData method 
 glm::fvec3 data = jop::Sensor::getData(jop::Sensor::Type::Gyroscope);
 ```
 ## Good-to-know
-It is important to note that sensors use a fair bit of power on your device and can affect your battery life. One thing you can do to avoid this problem is only use sensors when you need them and disable them when you do not. The engine will also automatically do this when your application loses focus or is terminated.
+It is important to note that sensors use a fair bit of power on your device and can affect your battery life negatively. One thing you can do to avoid this problem is only use sensors when you need them and disable them when you do not. The engine will also automatically do this when your application loses focus or is terminated.
 
 The methods for doing so are: _enable_ and _disable_, both of them work like _use_ and _getData_ methods and similarly take sensor type as parameter. After calling _use_ you do not need to call _enable_ to enable the sensor unless you have disabled it first by calling _disable_. You can also check the sensor status if its enabled or disabled by calling the _getStatus_ method which returns true if a sensor is enabled and false if not.
