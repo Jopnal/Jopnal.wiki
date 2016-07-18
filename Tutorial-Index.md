@@ -27,9 +27,10 @@
 - **[Window events](https://github.com/DrJonki/Jopnal/wiki/Window-Events)**
 - **[Text](https://github.com/DrJonki/Jopnal/wiki/Text-Input)**
 - **[Keyboard](https://github.com/DrJonki/Jopnal/wiki/Keyboard)**
-- **[Mouse](https://github.com/DrJonki/Jopnal/wiki/Mouse)**
+- **[Mouse](Mouse)**
 - **[Controllers](Controllers)**
 - **[Sensors](Sensors)**  
+- **[Touch](Touch)**
 
 ### Resources
 
