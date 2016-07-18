@@ -12,8 +12,6 @@ public:
       : jop::Component(objRef)
     {}
 
-    JOP_GENERIC_CLONE(className)
-
     void update(const float deltaTime) override
     {
         getObject().rotate(deltaTime, deltaTime, 0.f);
@@ -21,4 +19,4 @@ public:
 }
 ```
 - See the reference for all available virtual methods.
-- Copying components works a bit differently than in standard C++. Component's copy constructor takes two arguments: the other component to be copied and a reference to the new object it'll be bound to. If you mean to clone objects that use a specific component, you'll need to define the component's copy constructor correctly, as well as override its `clone()` method.
+- Copying components works a bit differently than in standard C++. Component's copy constructor takes two arguments: the other component to be copied and a reference to the new object it'll be bound to. If you mean to clone objects that use a specific component, you'll need to define the component's copy constructor correctly, as well as override its `clone()` method. For this, see the `JOP_GENERIC_COMPONENT_CLONE` macro.
