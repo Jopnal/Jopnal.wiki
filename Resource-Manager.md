@@ -21,7 +21,7 @@ A `jop::ResourceManager` instance is loaded by `jop::Engine::loadDefaultConfigur
 All of these versions return a reference to the resource. If the resource failed to load and there's no default available, there will be an assertion failure.  
   
 ### Checking the existence of a resource  
-You can poll the existence of a resource by using `exists`. This method will take the name of the resource, plus an optional template argument with the type.
+You can poll the existence of a resource by using `ResourceManager::exists`. This method will take the name of the resource, plus an optional template argument with the type.
 
 ### Resource persistence
 All resources have a certain persistence level. This value defines the importance of a certain resource and allows you to better control when/how resources are unloaded. The default persistence level for any resource is USHRT_MAX, which translates to the lowest possible importance.
