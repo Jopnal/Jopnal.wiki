@@ -36,8 +36,8 @@ eng.createScene<MyScene>();
 - There's also a third boolean template argument, which only has an effect when using threaded scene loading. When it's `false`, the scene will activate as soon as it's loaded. When it's `true`, the newly loaded scene will wait until you call `jop::Engine::signalNewScene()`.
 
 ### The shared scene
-`jop::Engine` contains a scene that always exists, regardless of the state of the actual scene. The shared scene can be used in setting up common functionality which is meant to be present always. For example, you could build your game's menu systems using the shared scene, so that the system would stay the same even when a new game world is loaded.  
+`jop::Engine` contains an optionally created shared scene. The shared scene can be used in setting up common functionality which is meant to be present always. For example, you could build your game's menu systems using the shared scene, so that the system would stay the same even when a new game world is loaded.  
 
 You can access the shared scene by calling `jop::Engine::getSharedScene`.
 
-There's also use `setSharedScene` to replace the default scene with a scene of another type.
+You may call `jop::Engine::setSharedScene` to replace the current shared scene with a scene of another type. This function must be called at least once before attempting to use the shared scene, since it won't be created by default.
