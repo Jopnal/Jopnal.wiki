@@ -63,7 +63,7 @@ static T& getDefault();
 To begin a loading phase, call `ResourceManager::beginLoadPhase()`. After this call, the resource manager will begin to collect references of all resources loaded afterwards. Not much else happens before calling `endLoadPhase()`, which will compare the gathered list of resource references to the actual pool of resources. Resources which were not referenced will be unloaded and deleted. This system, should you use it optimally, will ensure that you'll never have to call `unload` manually.
 
 ### List of resources
-- SoundBuffer
+- [SoundBuffer](Sound-Buffer)
 - Mesh
   - BoxMesh
   - CircleMesh
@@ -75,7 +75,7 @@ To begin a loading phase, call `ResourceManager::beginLoadPhase()`. After this c
   - Texture2D
   - Texture2DDepth
 - [Font](Font)
-- Material
+- [Material](Material)
 - Shader
 - ShaderProgram
 - CollisionShape
