@@ -42,7 +42,8 @@
 
 - **[Renderer](Renderer)**
 - **[Rendering Groups and Masks](Groups-and-Masks)**  
-- **[Rendering passes](Rendering-passes)**
+- **[Rendering Passes](Rendering-passes)**
+- **[Post-processor](Post-processor)**
 - **[Camera](Camera)**
   - **[Off-Screen Rendering](Camera#off-screen-rendering)**
 - **[Drawables](Drawables)**  
