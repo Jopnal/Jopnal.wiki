@@ -32,24 +32,7 @@ JOP_REGISTER_COMMAND_HANDLER(MyHandler)
   // Variant which returns Message::Result::Escape when called
   JOP_BIND_MEMBER_COMMAND_ESCAPE(&MyClass::funcShouldEscape, "funcShouldEscape");
 
-  // Variant which ignores the return type in case it causes compilation errors
-  JOP_BIND_MEMBER_COMMAND_NORETURN(&Myclass::someFunc, "someFunc");
-
 JOP_END_COMMAND_HANDLER(MyHandler)
-```
-
-**Extending and existing handler**  
-In some cases you might want to hook into an existing command handler to add to its commands, such as when deriving a class from `jop::Component`. In these cases you'll use `JOP_DERIVED_COMMAND_HANDLER`:
-```C++
-// Notice that no namespace is specified for Component
-JOP_DERIVED_COMMAND_HANDLER(Component, MyDerivedHandler)
-
-  // Bind your functions like in the previous example...
-
-JOP_END_COMMAND_HANDLER(MyDerivedHandler)
-```  
-Now when messages are sent to components, MyDerivedHandler's commands will be considered as well.  
-**Note:** When using a derived command handler, it must be registered in the same namespace as the original. In `jop::Component`'s case, `MyDerivedHandler` would exist in the `jop` namespace.
 
 ### Calling the bound functions
 There's a dedicated macro for calling a command: 
