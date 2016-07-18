@@ -1,0 +1,8 @@
+On this page you'll find some important notes about Jopnal Engine that you should take into heart before starting development. This page is a constant work-in-progress and it's recommended you check back occasionally for any possible new information.
+
+### Scope & stability
+- Jopnal Engine has not been designed to be suitable for big projects out-of-the-box. You'll need to have decent knowledge about game engineering & computer graphics before attempting to create huge open worlds etc.
+- As of right now, the engine is in a highly experimental state. It has been and is being used successfully to develop simple game projects, but there is still work to be done before we're comfortable calling it stable.
+
+### Internals
+- Jopnal Engine uses radians instead of degrees everywhere, no exceptions.
