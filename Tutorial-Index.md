@@ -10,8 +10,10 @@
 
 ***
 ## The Basics
-- **[Before you begin](Before-you-begin)**
-***
+- **[Before you begin](Before-you-begin)**  
+
+***  
+
 - **[Engine Initialization and the Main Loop](Engine-Initialization-and-the-Main-Loop)**
 - **[Subsystems](Subsystems)**
 - **[Scenes](Scenes)**
