@@ -51,10 +51,3 @@ Whenever you pass a message in `string + jop::Any` form it will get converted in
 
 ### Binding functions to messages
 See the [command tutorial](https://github.com/DrJonki/Jopnal/wiki/Commands).
-
-### Future improvements
-As of now, the system is quite limited on how commands can be handled.
-These are the improvements that **might** be included in the message system down the line.
-- Nested commands (For example: `setActive (getChild wasd(isActive))`)
-- Tokens in place of arguments to replace with the current object's id or some other attribute of the object that went through the filter (For example: `[Sc*objTag] cloneObject *id`)
-`)
