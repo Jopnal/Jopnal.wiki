@@ -5,28 +5,28 @@
 
 ## Compiling Jopnal
 
-- **[Visual C++](https://github.com/DrJonki/Jopnal/wiki/Compiling-Jopnal-(VC++))**  
-- **[Android](https://github.com/DrJonki/Jopnal/wiki/Compiling-Jopnal-(Android))** 
+- **[Visual C++](Compiling-Jopnal-(VC++))**  
+- **[Android](Compiling-Jopnal-(Android))** 
 
 ***
 ## The Basics
 
-- **[Engine Initialization and the Main Loop](https://github.com/DrJonki/Jopnal/wiki/Engine-Initialization-and-the-Main-Loop)**
-- **[Subsystems](https://github.com/DrJonki/Jopnal/wiki/Subsystems)**
-- **[Scenes](https://github.com/DrJonki/Jopnal/wiki/Scenes)**
-- **[Components](https://github.com/DrJonki/Jopnal/wiki/Components)**
-- **[Objects](https://github.com/DrJonki/Jopnal/wiki/Objects)**  
-  - **[Transformations](https://github.com/DrJonki/Jopnal/wiki/Transformations)**
-- **[Messages](https://github.com/DrJonki/Jopnal/wiki/Messages)**  
-  - **[Commands](https://github.com/DrJonki/Jopnal/wiki/Commands)**
-- **[Setting Manager](https://github.com/DrJonki/Jopnal/wiki/SettingManager)**
+- **[Engine Initialization and the Main Loop](Engine-Initialization-and-the-Main-Loop)**
+- **[Subsystems](Subsystems)**
+- **[Scenes](Scenes)**
+- **[Components](Components)**
+- **[Objects](Objects)**  
+  - **[Transformations](Transformations)**
+- **[Messages](Messages)**  
+  - **[Commands](Commands)**
+- **[Setting Manager](SettingManager)**
 
 ### Input
 
-- **[WindowEventHandler](https://github.com/DrJonki/Jopnal/wiki/WindowEventHandler)**
-- **[Window events](https://github.com/DrJonki/Jopnal/wiki/Window-Events)**
-- **[Text](https://github.com/DrJonki/Jopnal/wiki/Text-Input)**
-- **[Keyboard](https://github.com/DrJonki/Jopnal/wiki/Keyboard)**
+- **[WindowEventHandler](WindowEventHandler)**
+- **[Window events](Window-Events)**
+- **[Text](Text-Input)**
+- **[Keyboard](Keyboard)**
 - **[Mouse](Mouse)**
 - **[Controllers](Controllers)**
 - **[Sensors](Sensors)**  
@@ -34,46 +34,47 @@
 
 ### Resources
 
-- **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager)**
-  - **[List of Resources](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager#List-of-Resources)**
+- **[The Resource Manager](Resource-Manager)**
+  - **[List of Resources](Resource-Manager#List-of-Resources)**
 
 ***
 ## Graphics  
 
-- **[Renderer](https://github.com/DrJonki/Jopnal/wiki/Renderer)**
-- **[Rendering Groups and Masks](https://github.com/DrJonki/Jopnal/wiki/Groups-and-Masks)**  
-- **[Camera](https://github.com/DrJonki/Jopnal/wiki/Camera)**
-  - **[Off-Screen Rendering](https://github.com/DrJonki/Jopnal/wiki/Camera#off-screen-rendering)**
-- **[Drawables](https://github.com/DrJonki/Jopnal/wiki/Drawables)**  
-  - **[GenericDrawable](https://github.com/DrJonki/Jopnal/wiki/Drawables#genericdrawable)**
-- **[Model](https://github.com/DrJonki/Jopnal/wiki/Model)**
-- **[ModelLoader](https://github.com/DrJonki/Jopnal/wiki/ModelLoader)**
-- **[ShaderManager](https://github.com/DrJonki/Jopnal/wiki/Shader-Manager)**
-- **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
-- **[Lighting](https://github.com/DrJonki/Jopnal/wiki/Lighting)**
-  - **[Shadows](https://github.com/DrJonki/Jopnal/wiki/Lighting#shadows)**
-- **[Reflections](https://github.com/DrJonki/Jopnal/wiki/Reflections)**
-  - **[EnvironmentRecorder](https://github.com/DrJonki/Jopnal/wiki/Reflections#environmentrecorder)**
-- **[Text](https://github.com/DrJonki/Jopnal/wiki/Text)**
+- **[Renderer](Renderer)**
+- **[Rendering Groups and Masks](Groups-and-Masks)**  
+- **[Rendering passes](Rendering-passes)**
+- **[Camera](Camera)**
+  - **[Off-Screen Rendering](Camera#off-screen-rendering)**
+- **[Drawables](Drawables)**  
+  - **[GenericDrawable](Drawables#genericdrawable)**
+- **[Model](Model)**
+- **[ModelLoader](ModelLoader)**
+- **[ShaderManager](Shader-Manager)**
+- **[Material](Material)**
+- **[Lighting](Lighting)**
+  - **[Shadows](Lighting#shadows)**
+- **[Reflections](Reflections)**
+  - **[EnvironmentRecorder](Reflections#environmentrecorder)**
+- **[Text](Text)**
   
 ***  
 ## Physics 
  
-- **[World](https://github.com/DrJonki/Jopnal/wiki/Physics-World)**
-- **[CollisionShape](https://github.com/DrJonki/Jopnal/wiki/CollisionShape)**
-- **[RigidBody](https://github.com/DrJonki/Jopnal/wiki/Rigid-Body)**
-- **[Collision Checks](https://github.com/DrJonki/Jopnal/wiki/Collision-Checks)**
-- **[Collision Listeners](https://github.com/DrJonki/Jopnal/wiki/Collision-Listeners)**
+- **[World](Physics-World)**
+- **[CollisionShape](CollisionShape)**
+- **[RigidBody](Rigid-Body)**
+- **[Collision Checks](Collision-Checks)**
+- **[Collision Listeners](Collision-Listeners)**
 
 ***  
 ## Audio  
 
-- **[Effect](https://github.com/DrJonki/Jopnal/wiki/Sound-Effect)**   
-- **[Stream](https://github.com/DrJonki/Jopnal/wiki/Sound-Stream)**  
-- **[Listener](https://github.com/DrJonki/Jopnal/wiki/Listener)**
+- **[Effect](Sound-Effect)**   
+- **[Stream](Sound-Stream)**  
+- **[Listener](Listener)**
 
 ***
 ## Examples
 
-- **[Spinning Box](https://github.com/DrJonki/Jopnal/wiki/Spinning-Box-Example)**
-  - **[With a single directional light](https://github.com/DrJonki/Jopnal/wiki/Spinning-Box-Example-with-Light)**
+- **[Spinning Box](Spinning-Box-Example)**
+  - **[With a single directional light](Spinning-Box-Example-with-Light)**
