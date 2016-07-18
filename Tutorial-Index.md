@@ -1,7 +1,7 @@
 ## Linking to Jopnal
 
-- **[Visual Studio](https://github.com/DrJonki/Jopnal/wiki/Linking-to-Jopnal-(VS))**  
-- **[Android](https://github.com/DrJonki/Jopnal/wiki/Linking-to-Jopnal-(Android))**  
+- **[Visual Studio](Linking-to-Jopnal-(VS))**  
+- **[Android](Linking-to-Jopnal-(Android))**  
 
 ## Compiling Jopnal
 
