@@ -27,17 +27,13 @@ You can call the `sendMessage` method on any of the mentioned systems, and it wi
   - You can also filter by id (present in all the mentioned systems except `Engine`). To utilize this feature, in the filter field, type either:
     - `=yourID` (the ID matches `yourID` exactly)
     - `*yourID` (the ID contains `yourID`)
-  - There's also the function to differentiate between built-in engine commands and overridden functions.
-    - `-c` (Command), message will be forwarded to commands only
-    - `-m` (Message), message will be forwarded to virtual `sendMessageImpl` calls only
-    - You must not use both of these. If you want to forward the message both directions, leave this bit out of the filter
   - Filtering by tags is also supported. For tag filtering you'll use the "<>" or "()" brackets inside the filter field. Multiple tags are separated with a comma (,).
     - `<>` (Object must have all the specified tags)
     - `()` (Object must have any of the specified tags)
   - The filter has to appear in the **very beginning** of the message, otherwise it will be disregarded or worse, it may produce errors.
   - **Warning!**
     - The message class assumes certain order when parsing a filter field. This order must be followed in order to forward the message only to the right places.
-    - Correct order example: `"[SuObCo-m*static_(tag,tag2)]"`
+    - Correct order example: `"[SuObCo*static_(tag,tag2)]"`
 
 - Note that every command and filter string is handled in a **case-sensitive** context!
 
