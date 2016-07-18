@@ -34,17 +34,7 @@
 ### Resources
 
 - **[The Resource Manager](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager)**
-  - **[Texture](https://github.com/DrJonki/Jopnal/wiki/Texture)**
-  - **[TextureSampler](https://github.com/DrJonki/Jopnal/wiki/TextureSampler)**
-  - **[Mesh](https://github.com/DrJonki/Jopnal/wiki/Mesh)**
-    - **[Box](https://github.com/DrJonki/Jopnal/wiki/Mesh#box)**
-    - **[Rectangle](https://github.com/DrJonki/Jopnal/wiki/Mesh#rectangle)**
-    - **[Sphere](https://github.com/DrJonki/Jopnal/wiki/Mesh#sphere)**
-  - **[Material](https://github.com/DrJonki/Jopnal/wiki/Material)**
-  - **[Shader](https://github.com/DrJonki/Jopnal/wiki/Shader)**  
-  - **[Font](https://github.com/DrJonki/Jopnal/wiki/Font)**
-  - **[CollisionShape](https://github.com/DrJonki/Jopnal/wiki/CollisionShape)**
-  - **[SoundBuffer](https://github.com/DrJonki/Jopnal/wiki/Sound-Buffer)**
+  - **[List of Resources](https://github.com/DrJonki/Jopnal/wiki/Resource-Manager#List-of-Resources)**
 
 ***
 ## Graphics  
