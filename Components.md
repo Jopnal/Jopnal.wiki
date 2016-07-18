@@ -21,4 +21,4 @@ public:
 }
 ```
 - See the reference for all available virtual methods.
-- You'll need to include the macro `JOP_GENERIC_CLONE` to make your component compile. This is because `Component` has a pure virtual method called `clone` which needs to be overridden. The macro simply overrides the function and uses your component's copy constructor to create a copy of the component. This, of course also means that all your components need to be copyable.
+- Copying components works a bit differently than in standard C++. Component's copy constructor takes two arguments: the other component to be copied and a reference to the new object it'll be bound to. If you mean to clone objects that use a specific component, you'll need to define the component's copy constructor correctly, as well as override its `clone()` method.
