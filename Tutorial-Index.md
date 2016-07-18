@@ -49,7 +49,7 @@
   - **[GenericDrawable](Drawables#genericdrawable)**
 - **[Model](Model)**
 - **[ModelLoader](ModelLoader)**
-- **[ShaderManager](Shader-Manager)**
+- **[ShaderAssembler](Shader-Assembler)**
 - **[Material](Material)**
 - **[Lighting](Lighting)**
   - **[Shadows](Lighting#shadows)**
