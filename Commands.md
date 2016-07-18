@@ -33,6 +33,7 @@ JOP_REGISTER_COMMAND_HANDLER(MyHandler)
   JOP_BIND_MEMBER_COMMAND_ESCAPE(&MyClass::funcShouldEscape, "funcShouldEscape");
 
 JOP_END_COMMAND_HANDLER(MyHandler)
+```
 
 ### Calling the bound functions
 There's a dedicated macro for calling a command: 
