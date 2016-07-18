@@ -19,10 +19,7 @@ Attenuation values are used to dim the light when it's further away from the ill
 - Linear
 - Quandratic (or exponental)
 
-Higher values mean that the light will attenuate more quickly. You can set the attenuation values by calling `setAttenuation`. You can also pass a preset enum into this function, in which case you don't need to worry about choosing the right values. See the `LightSource` reference for all the available presets.
-
-### Range
-The range doesn't affect how the light looks, but acts as the factor used in deciding which lights touch which objects. You must set this correctly to make sure the light illuminates all the objects it's supposed to. The range is set automatically when you set the attenuation using a preset.
+Higher values mean that the light will attenuate more quickly. You can set the attenuation values by calling `setAttenuation`. You can also pass a range into this function, in which case you don't need to worry about choosing the right values if the result is good enough.
 
 ### Cutoff
 The cutoff values are used only with spot lights, and have no effect with other types of light sources. The values define the angle that the light will illuminate the objects inside. The inner cutoff value defines the area inside which the light is at its strongest, and the outer cutoff value is used to dim the light towards the cone's edges. To achieve a spot light with a sharp edge, both cutoff values should be the same.
