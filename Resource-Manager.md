@@ -56,3 +56,5 @@ static T& getDefault();
 ```  
 
 **Warning:** If you use `ResourceManager` to load the error/default resource (as you should), you'll want to use the `getEmptyResource` function to create the resource and then load it separately. Otherwise, if the error/default resource fails to load, it will lead to infinite recursion.
+
+### List of resources
