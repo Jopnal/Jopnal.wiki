@@ -20,8 +20,17 @@ if ((mods & jop::Keyboard::Modifier::Shift) != 0)
 ```  
 
 ### Key state  
-Alternatively you can poll the current state of a key. For this the funtion `keyDown(const int key)` is available:  
+Alternatively you can poll the current state of a key. For this the funtion `isKeyDown(const int key)` is available:  
 ```C++
-if (myEventHandler.keyDown(jop::Keyboard::W))
+if (jop::Keyboard::isKeyDown(jop::Keyboard::W))
     moveForward();
+```
+
+### Virtual keyboard  
+If you are developing for android you can open or close virtual keyboard with function `showVirtualKeyboard(const bool show)`  
+```C++
+jop::Keyboard::showVirtualKeyboard(true); ///< Opens keyboard.
+//Capture input here.
+jop::Keyboard::showVirtualKeyboard(false);///< Closes keyboard.
+
 ```
