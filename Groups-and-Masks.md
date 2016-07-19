@@ -3,7 +3,7 @@ Rendering groups and masks are tightly coupled to the core of the rendering syst
 To use said masks and groups, you'll need a basic understanding on how [bit fields](https://en.wikipedia.org/wiki/Bit_field) work.
 
 ### Masks
-Masks are implemented as bit fields. Each bit represents a render group. Masks have a fixed size of 32 bits, and thus it's possible to have 32 different rendering groups. The default mask value is always 0x00000001, which means that only group 1 will be considered when rendering.
+Masks are implemented as bit fields. Each bit represents a render group. Masks have a fixed size of 32 bits, and thus it's possible to have 32 different rendering groups. The default mask value is always 0x00000001, which means that only group 0 will be considered when rendering.
 
 The following systems/classes have render masks that you can set:
 - **Renderer:** In this case the mask defines which groups should be rendered at all. Take it as the activity flag for render groups
