@@ -29,8 +29,13 @@ if (jop::Keyboard::isKeyDown(jop::Keyboard::W))
 ### Virtual keyboard  
 If you are developing for android you can open or close virtual keyboard with function `showVirtualKeyboard(const bool show)`  
 ```C++
-jop::Keyboard::showVirtualKeyboard(true); ///< Opens keyboard.
+jop::Keyboard::showVirtualKeyboard(true);             ///< Opens keyboard.
 //Capture input here.
-jop::Keyboard::showVirtualKeyboard(false);///< Closes keyboard.
+
+ if (jop::Keyboard::isKeyDown(jop::Keyboard::Enter))
+{
+     //Use captured input here.
+     jop::Keyboard::showVirtualKeyboard(false);       ///< Closes keyboard.
+}
 
 ```
