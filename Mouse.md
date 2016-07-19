@@ -21,8 +21,33 @@ There's a single callback for capturing scroll wheel events: `void mouseScrolled
 As you can see, it supports both vertical and horizontal scrolling.  
 
 ### Mouse button state  
-Like with keyboard keys, you can query the current state of a button, using `mouseButtonDown(const int button)`:
+Like with keyboard keys, you can query the current state of a button, using `isButtonDown(const int button)`:
 ```C++
-if (myEventHandler.mouseButtonDown(jop::Mouse::Left))
+if (jop::Mouse::isButtonDown(jop::Mouse::Left))
     shoot();
+```
+### Mouse mode 
+Mouse can be visible, hidden or locked into center of the screen, using `setMouseMode(const Mode mode)`:  
+Available modes:  
+**Visible** - _Makes cursor visible and behave normally._  
+**Hidden** - _Makes cursor invisible when its not over the client area of the window, but does not restrict it from leaving._  
+**Frozen** - _Hides and grabs the cursor, providing virtual and unlimited cursor movement._  
+```C++
+jop::Mouse::setMouseMode(jop::Mouse::Frozen);
+```
+### Mouse clipping 
+You can restrict freed mouse into aplication's window, using `setClipping()`:
+```C++
+jop::Mouse::setMouseMode(jop::Mouse::Visible)
+jop::Mouse::setClipping();
+```
+If you want to restrict mouse into some area for example ingame menu, you can do so using  
+`setClipping(const int minX, const int maxX, const int minY, const int maxY)`:  
+Parameters are equal to resolution.
+```C++
+jop::Mouse::setClipping(0,100,0,100); ///< Mouse will be stuck in upper left corner.
+```
+You can free mouse, using `releaseClipping()`:
+```C++
+jop::Mouse::releaseClipping();
 ```
