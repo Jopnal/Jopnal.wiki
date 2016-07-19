@@ -5,4 +5,4 @@ On this page you'll find some important notes about Jopnal Engine that you shoul
 - As of right now, the engine is in a highly experimental state. It has been and is being used successfully to develop simple game projects, but there is still work to be done before we're comfortable calling it stable.
 
 ### Internals
-- Jopnal Engine uses radians instead of degrees everywhere, no exceptions. If you prefer to work with degrees, there are [glm::degrees](http://glm.g-truc.net/0.9.4/api/a00136.html#ga034bdb53d458242c506e4d830c7df3aa) and [glm::radians](http://glm.g-truc.net/0.9.4/api/a00136.html#ga4fb76e28851c9ff6653532566084e091).
+- Jopnal Engine uses radians instead of degrees everywhere, **no exceptions**. If you prefer to work with degrees, there are [glm::degrees](http://glm.g-truc.net/0.9.4/api/a00136.html#ga034bdb53d458242c506e4d830c7df3aa) and [glm::radians](http://glm.g-truc.net/0.9.4/api/a00136.html#ga4fb76e28851c9ff6653532566084e091).
