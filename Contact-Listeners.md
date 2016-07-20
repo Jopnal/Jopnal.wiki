@@ -21,7 +21,7 @@ class MyContactListener : public jop::ContactListener
         // This is where you can specify your special behaviour when contact begins
         // For example:
         std::string otherName = col.getObject()->getID();
-        if(name == "trap")
+        if(otherName == "trap")
         {
              // player.takeDamage();
         }
