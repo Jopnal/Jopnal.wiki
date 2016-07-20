@@ -1,4 +1,4 @@
-`World` is a class that is responsible for handling all the physics inside a [Scene](https://github.com/Jopnal/Jopnal/wiki/Scenes). The main idea of worlds is to simulate the physics worlds in time steps so that each object with physics components can update its behaviour reliably and simultaneously with other physical objects in the world. There are two types of worlds for two dimensional (2D) physics and three dimensional (3D) physics.
+`World` is a class that is responsible for handling all the physics inside a [Scene](https://github.com/Jopnal/Jopnal/wiki/Scenes). The main idea of world is to simulate the physics in time steps so that each object with physics components can update its behaviour reliably and simultaneously with other physical objects in the world. There are two types of worlds for two dimensional (2D) physics and three dimensional (3D) physics.
 
 ## Usage
 When using world you do not need to create it separately since it is integrated in [Scene](https://github.com/Jopnal/Jopnal/wiki/Scenes). By calling `getWorld` from scene for the first time you will also create the world and return an instance to the world.
