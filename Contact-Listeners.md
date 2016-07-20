@@ -18,7 +18,6 @@ class MyContactListener : public jop::ContactListener
              // player.takeDamage();
         }
     }
-
     virtual void endContact(jop::Collider& col) override
     {
         // Specify special behaviour for when contact ends
