@@ -42,6 +42,8 @@ class MyContactListener : public jop::ContactListener
 ### Registering a Contact Listener
 After you have created your contact listener in order to use it you have to register it for a collider. See [RigidBody](https://github.com/Jopnal/Jopnal/wiki/Rigid-Body) for reference.
 ```C++
+// Create an instance of your listener
+MyContactListener myListener;
 // RigidBody inherits from Collider so we can call colliders registerListener method like this
-myObject->getComponent<jop::RigidBody>()->registerListener(MyContactListener);
+myObject->getComponent<jop::RigidBody>()->registerListener(myListener);
 ```
