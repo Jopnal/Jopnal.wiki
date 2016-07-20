@@ -4,6 +4,7 @@
 The following virtual functions are available:  
 - `void keyPressed(const int key, const int scanCode, const int mods)`
 - `void keyReleased(const int key, const int scanCode, const int mods)`
+- `void textEntered(const unsigned int)`  
 
 The first argument is the virtual key code, which you can compare against the enums found in the `jop::Keyboard` class. Example:
 ```C++
@@ -18,6 +19,8 @@ The third arguments is a bit field containing all the modifier keys that were pr
 if ((mods & jop::Keyboard::Modifier::Shift) != 0)
     // do stuff...
 ```  
+
+Function ´textEntered(const unsigned int)´ gives unicode value of the pressed key.  
 
 ### Key state  
 Alternatively you can poll the current state of a key. For this the function `isKeyDown(const int key)` is available:  
