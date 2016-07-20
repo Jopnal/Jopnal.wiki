@@ -35,7 +35,9 @@ There are few additional methods in `World` that might come handy in your projec
 Other than this you do not need to worry about physics worlds any longer since scene will handle calling the `update` method.
 
 ## Debugging
-By enabling debugging the world will draw all the collision shapes inside the scene and visualize collisions for you. This can be very useful especially when dealing with complex collision shapes. World has a method for enabling this called `setDebugMode` which takes single bool as parameter. You can also check debugMode by calling `debugMode` which returns true if debugging is enabled, false if not.
+By enabling debugging the world will draw all the collision shapes inside the scene and visualize collisions for you. This can be very useful especially when dealing with complex collision shapes. The `draw` method is being handled by scene so you do not need to worry about it.
+
+World has a method for enabling debugging called `setDebugMode` which takes a single bool as parameter. You can also check debugMode by calling `debugMode` which returns true if debugging is enabled, false if not.
 ```C++
 // Enable debugging in a scene
 getWorld<3>().setDebugMode(true);
