@@ -5,7 +5,7 @@ When using world you do not need to create it separately since it is integrated 
 
 The methods regarding `World` in `Scene` are:
 
-**NOTE:** All the methods take world dimension as a template argument! (2D / 3D : e.g. `getWorld<3>()` )
+**NOTE:** All methods take world dimension as a template argument! (2D/3D : e.g. `getWorld<3>()` )
 
 1. `getWorld`     - Get instance of the world
 2. `worldEnabled` - Is world enabled? True if it has been enabled, false if not
