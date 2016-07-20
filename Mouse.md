@@ -27,12 +27,12 @@ if (jop::Mouse::isButtonDown(jop::Mouse::Left))
     shoot();
 ```
 ### Mouse mode 
-Mouse can be visible, hidden or locked into center of the screen, using  
-`setMouseMode(const Mode mode)`:  
+Mouse can be visible, hidden or locked into center of the screen, using `setMouseMode(const Mode mode)`.  
+
 Available modes:  
-**Visible** - _Makes cursor visible and behave normally._  
-**Hidden** - _Makes cursor invisible when its not over the client area of the window, but does not restrict it from leaving._  
-**Frozen** - _Hides and grabs the cursor, providing virtual and unlimited cursor movement._  
+- **Visible** - _Makes cursor visible and behave normally._  
+- **Hidden** - _Makes cursor invisible when its not over the client area of the window, but does not restrict it from leaving._  
+- **Frozen** - _Hides and grabs the cursor, providing virtual and unlimited cursor movement._  
 ```C++
 jop::Mouse::setMouseMode(jop::Mouse::Frozen);
 ```
