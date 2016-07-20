@@ -1,6 +1,6 @@
 `Contact listener` is a base class which you can use when you want to have some specific behaviour when objects collide between each other. In this tutorial you will learn how to create and use your own Contact listener.
 
-Contact listeners can be used as triggers for example when object A collides with object B do X. In layman's terms for example if player (object A) collides with trap (object B) then player takes damage (X).
+Contact listeners can be used as triggers for example when object A collides with object B do X. In layman's terms for example if a player (object A) collides with a trap (object B) then player takes damage (X).
 
 ## Creating a Contact listener
 **NOTE:** There are different implementations for 3D and 2D Contact listeners. The only difference being Overlap methods that are only supported for 3D listeners.
