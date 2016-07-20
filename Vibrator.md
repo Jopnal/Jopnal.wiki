@@ -3,7 +3,7 @@
 ## Usage
 All methods in Vibrator are static and can be used like shown below:
 ```C++
-int vibrateTime = 1000;
+unsigned int vibrateTime = 1000;
 // vibrate method takes the time to vibrate as argument (in milliseconds)
 jop::Vibrator::vibrate(vibrateTime); 
 
