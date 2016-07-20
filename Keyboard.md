@@ -20,7 +20,7 @@ if ((mods & jop::Keyboard::Modifier::Shift) != 0)
     // do stuff...
 ```  
 
-Function ´textEntered(const unsigned int)´ gives unicode value of the pressed key.  
+Function `textEntered(const unsigned int)` gives unicode value of the pressed key.  
 
 ### Key state  
 Alternatively you can poll the current state of a key. For this the function `isKeyDown(const int key)` is available:  
