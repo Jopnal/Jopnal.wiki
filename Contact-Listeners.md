@@ -1,3 +1,40 @@
 `Contact listener` is a base class which you can use when you want to have some specific behaviour when objects collide between each other. In this tutorial you will learn how to create and use your own Contact listener.
 
-Contact listeners can be used as triggers for example when _object A_ collides with _object B_ do X. In layman's terms for example if player (object A) collides with trap (object B) then player takes damage (X). 
+Contact listeners can be used as triggers for example when object A collides with object B do X. In layman's terms for example if player (object A) collides with trap (object B) then player takes damage (X).
+
+## Creating a Contact listener
+```C++
+class MyContactListener : public jop::ContactListener
+{
+    // The arguments here are:
+    // A Collider that your collider (which has the listener registered for) is colliding with
+    // ContactInfo containing the position and normal vectors of the contact
+    virtual void beginContact(jop::Collider& col, jop::ContactInfo& ci) override
+    {
+        // This is where you can specify your special behaviour when contact begins. For example:
+        std::string otherName = col.getObject()->getID();
+        if(name == "trap")
+        {
+             // player.takeDamage();
+        }
+    }
+
+    virtual void endContact(jop::Collider& col) override
+    {
+        // Specify special behaviour for when contact ends
+    }
+
+    // Overlapping is only supported in 3D Contact listeners
+    // Overlap is called when the objects AABB's are overlapping
+    virtual void beginOverlap(jop::Collider& col) override
+    {
+        // Specify behaviour
+    }
+
+    virtual void endOverlap(jop::Collider& col) override
+    {
+        // Specify behaviour
+    }
+
+}
+```
