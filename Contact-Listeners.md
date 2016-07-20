@@ -26,7 +26,7 @@ class MyContactListener : public jop::ContactListener
     }
 
     // Overlapping is only supported in 3D Contact listeners
-    // Overlap is called when the objects AABB's are overlapping
+    // Overlap is called when the AABB's are overlapping
     virtual void beginOverlap(jop::Collider& col) override
     {
         // Specify behaviour
@@ -36,6 +36,12 @@ class MyContactListener : public jop::ContactListener
     {
         // Specify behaviour
     }
-
 }
+```
+
+### Registering a Contact Listener
+After you have created your contact listener in order to use it you have to register it for a collider. See [RigidBody](https://github.com/Jopnal/Jopnal/wiki/Rigid-Body) for reference.
+```C++
+// Since RigidBody inherits from Collider we can call colliders registerListener method like this
+myObject->getComponent<jop::RigidBody>()->registerListener(MyContactListener);
 ```
