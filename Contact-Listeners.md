@@ -3,6 +3,7 @@
 Contact listeners can be used as triggers for example when object A collides with object B do X. In layman's terms for example if player (object A) collides with trap (object B) then player takes damage (X).
 
 ## Creating a Contact listener
+**NOTE:** There are different implementations for 3D and 2D Contact listeners. The only difference being Overlap methods that are only supported for 3D listeners.
 ```C++
 class MyContactListener : public jop::ContactListener
 {
