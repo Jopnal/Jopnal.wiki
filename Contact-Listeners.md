@@ -8,7 +8,7 @@ Contact listeners can be used as triggers for example when object A collides wit
 3. Create an instance of your contact listener
 4. Register your listener for a collider
 
-## Creating a Contact listener
+## Creating a contact listener
 **NOTE:** There are different implementations for 3D and 2D Contact listeners. The only difference being Overlap methods that are only supported for 3D listeners. Also when creating a 2D contact listener you need to use the 2D suffix correctly (ContactListener2D, Collider2D, ContactInfo2D).
 ```C++
 class MyContactListener : public jop::ContactListener
