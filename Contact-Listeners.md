@@ -8,7 +8,7 @@ Contact listeners can be used as triggers for example when object A collides wit
 class MyContactListener : public jop::ContactListener
 {
     // The arguments here are:
-    // A Collider that your collider (which has the listener registered for) is colliding with
+    // A Collider that your collider (which has this listener registered) is colliding with
     // ContactInfo containing the position and normal vectors of the contact
     virtual void beginContact(jop::Collider& col, jop::ContactInfo& ci) override
     {
