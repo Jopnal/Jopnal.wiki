@@ -8,8 +8,8 @@ int vibrateTime = 1000;
 jop::Vibrator::vibrate(vibrateTime); 
 
 // By calling vibrate() without any arguments your device will vibrate indefinitely
-jop::Vibrate::vibrate();
+jop::Vibrator::vibrate();
 
 // Vibrating will stop when you exit your program or call the stop() method
-jop::Vibrate::stop(); // Stop vibrating
+jop::Vibrator::stop(); // Stop vibrating
 ```
