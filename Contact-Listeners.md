@@ -2,7 +2,7 @@
 
 * Each collider can have multiple different contact listeners, but a single instance of a contact listener can only be registered for a single collider. When registering a listener that is already registered for some collider to another collider the listener will be unregistered from the previous collider. See [RigidBody](https://github.com/Jopnal/Jopnal/wiki/Rigid-Body) for reference.
 
-Contact listeners can be used as triggers for example when object A collides with object B do X. In layman's terms if a player (object A) collides with a trap (object B) then player takes damage (X).
+* Contact listeners can be used as triggers for example when object A collides with object B do X. In layman's terms if a player (object A) collides with a trap (object B) then player takes damage (X).
 
 ## Usage
 1. Define a new class to be your contact listener. Derive from `jop::ContactListener` or `jop::ContactListener2D`
