@@ -20,7 +20,7 @@ if ((mods & jop::Keyboard::Modifier::Shift) != 0)
 ```  
 
 ### Key state  
-Alternatively you can poll the current state of a key. For this the funtion `isKeyDown(const int key)` is available:  
+Alternatively you can poll the current state of a key. For this the function `isKeyDown(const int key)` is available:  
 ```C++
 if (jop::Keyboard::isKeyDown(jop::Keyboard::W))
     moveForward();
