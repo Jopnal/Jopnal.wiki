@@ -12,7 +12,8 @@ class MyContactListener : public jop::ContactListener
     // ContactInfo containing the position and normal vectors of the contact
     virtual void beginContact(jop::Collider& col, jop::ContactInfo& ci) override
     {
-        // This is where you can specify your special behaviour when contact begins. For example:
+        // This is where you can specify your special behaviour when contact begins
+        // For example:
         std::string otherName = col.getObject()->getID();
         if(name == "trap")
         {
