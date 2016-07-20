@@ -1,3 +1,4 @@
+Touch is currently only supported for android.   
 `WindowEventHandler` has a basic interface for capturing touch events.  
 
 ### Touch events
