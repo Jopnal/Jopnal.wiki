@@ -22,7 +22,7 @@ class MyContactListener : public jop::ContactListener
     }
     virtual void endContact(jop::Collider& col) override
     {
-        // Specify special behaviour for when contact ends
+        // Specify behaviour for when contact ends
     }
 
     // Overlapping is only supported in 3D Contact listeners
