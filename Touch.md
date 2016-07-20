@@ -22,22 +22,22 @@ void touchMoved(const int i, const float x, const float y) override
 }
 ```  
 ### Touch state  
-Alternatively you can poll the current state of a touch. For this use function `isDown(const int id=0)`:  
+Alternatively you can poll the current state of a touch. For this use function `isDown(const int id = 0)`:  
 ```C++
 if (jop::Touch::isDown(0... 9))
 //Do something
 ```
 ### Touch position  
-You can get the current position of a touch, with funtion `getPosition(const int id=0)`:  
+You can get the current position of a touch, with funtion `getPosition(const int id = 0)`:  
 ```C++
-if (jop::Touch::getPosition(0... 9)=glm::vec2(5,5))
+if (jop::Touch::getPosition(0... 9) == glm::vec2(5, 5))
 //Do something
 ```
-If touch isn't happening getPosition returns (-1.f,-1.f). It's Recommended to use state and position functions together.  
+If touch isn't happening getPosition returns (-1.f, -1.f). It's Recommended to use state and position functions together.  
 Example:
 ```C++
  glm::vec2 currentTouch;
 
  if (jop::Touch::isDown())
-    currentTouch=(jop::Touch::getPosition();
+    currentTouch = jop::Touch::getPosition();
 ``` 
