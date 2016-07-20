@@ -1,2 +1,3 @@
 `Contact listener` is a base class which you can use when you want to have some specific behaviour when objects collide between each other. In this tutorial you will learn how to create and use your own Contact listener.
+
 Contact listeners can be used as triggers for example when object A collides with object of type B do X. In layman's terms for example if player (object A) collides with spike (object B) then player takes damage (X). 
