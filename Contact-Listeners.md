@@ -1,5 +1,7 @@
 `Contact listener` is a base class which you can use when you want to have some specific behaviour when objects collide between each other. In this tutorial you will learn how to create and use your own contact listeners.
 
+* Each collider can have multiple different contact listeners, but a single instance of a contact listener can only be registered for a single collider. When registering a listener that is already registered for some collider to another collider the listener will be unregistered from the previous collider. See [RigidBody](https://github.com/Jopnal/Jopnal/wiki/Rigid-Body) for reference.
+
 Contact listeners can be used as triggers for example when object A collides with object B do X. In layman's terms if a player (object A) collides with a trap (object B) then player takes damage (X).
 
 ## Usage
@@ -46,7 +48,7 @@ class MyContactListener : public jop::ContactListener
 ```
 
 ### Registering a Contact Listener
-After you have created your contact listener in order to use it you have to register it for a collider. Each collider can have multiple different listeners, but single instance of a listener can only be registered for a single collider. See [RigidBody](https://github.com/Jopnal/Jopnal/wiki/Rigid-Body) for reference.
+After you have created your contact listener in order to use it you have to register it for a collider.
 ```C++
 // Create an instance of your listener
 MyContactListener myListener;
