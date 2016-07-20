@@ -34,6 +34,7 @@
 - **[Controllers](Controllers)**
 - **[Sensors](Sensors)**  
 - **[Touch](Touch)**
+- **[Vibrator](Vibrator)**
 
 ### Resources
 
