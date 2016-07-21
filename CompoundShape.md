@@ -5,6 +5,10 @@ Compound shapes are used when you want to combine multiple different collision s
 // Load collision shape like any other
 auto& compound = jop::ResourceManager::getNamed<jop::CompoundShape>("Compound");
 // After the shape is loaded you can start attaching other shapes together as children for the compound
+
+auto& box = jop::ResourceManager::getNamed<jop::BoxShape>("box", 2.f);
+
+
 // The parameters are: The shape to be attached and the shapes local transform
 compound.addChild(otherShape, otherShapesTransform);
 ```
