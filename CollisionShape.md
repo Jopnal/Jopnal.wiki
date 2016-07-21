@@ -14,14 +14,14 @@ There are plenty of pre-made collision shapes to choose from to achieve the best
 ### 3D Shapes
 * BoxShape           - `load(const float size) or load(const glm::vec3& extents)`
 * CapsuleShape       - `load(const float radius, const float height)`
-* CompoundShape      - Combination of shapes (See [CompoundShape](https://github.com/Jopnal/Jopnal/wiki/CompoundShape)) WIP
+* CompoundShape      - Combination of shapes (See [CompoundShape](https://github.com/Jopnal/Jopnal/wiki/CompoundShape))
 * ConeShape          - `load(const float radius, const float height)`
 * ConvexHullShape    - Create custom shape from triangles (See [ConvexHullShape](https://github.com/Jopnal/Jopnal/wiki/ConvexHullShape))
 * CylinderShape      - `load(const glm::vec3& extents)`
 * InfinitePlaneShape - `bool load(const glm::vec3& normal) (by default (0.f, 1.f, 0.f)`
 * RectangleShape     - `load(const float size) or load(const glm::vec3& extents)`
 * SphereShape        - `load(const float radius)`
-* TerrainShape       - See [TerrainShape](https://github.com/Jopnal/Jopnal/wiki/TerrainShape) WIP
+* TerrainShape       - See [TerrainShape](https://github.com/Jopnal/Jopnal/wiki/TerrainShape)
 
 ### 2D Shapes
 * TODO
