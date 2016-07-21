@@ -11,4 +11,17 @@ There are two overloads of the `load` method
 1. Takes unindexed vertices (= triangles) as parameters.
 2. Takes indexed vertices (= triangles) and the indices as parameters.
 
-TODO: CheckRay
+```C++
+// Terrain shape is used same way as other collision shapes
+// You just need to setup your vertices vector properly
+auto& tshape = jop::ResourceManager::getNamed<jop::TerrainShape>("tshape", vertices);
+```
+
+There is also a unique `checkRay` method defined for terrain shape which can be used to shoot a ray into the terrain shape and return a single triangle if hit.
+
+`checkRay(const glm::vec3& start, const glm::vec3 ray)`
+
+This method returns a terrain shape ray info that contains:
+* Triangle index (unsigned int)
+* Triangle points (glm::vec3 triangle[3])
+* Result if hit (bool)
