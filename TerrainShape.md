@@ -1,4 +1,4 @@
-Terrain shape is used when you want to create a collision shape that mimics the shape of a terrain. It is a good idea to have the collision shape created with terrain shape to be a simplified version of your actual terrain to help with your games performance. See [CollisionShape](https://github.com/Jopnal/Jopnal/wiki/CollisionShape) for more.
+Terrain shape is used when you want to create a collision shape that mimics the shape of a terrain. It is a good idea to have the collision shape created with terrain shape to be a simplified version of your actual terrain to help with your games performance. See [CollisionShape](https://github.com/Jopnal/Jopnal/wiki/CollisionShape) for more detailed information.
 
 Adjusting your terrain shape may prove difficult at times so it is a good idea to use worlds debug mode while working on it. (See [World](https://github.com/Jopnal/Jopnal/wiki/Physics-World))
 
