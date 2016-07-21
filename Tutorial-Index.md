@@ -39,7 +39,7 @@
 ### Resources
 
 - **[The Resource Manager](Resource-Manager)**
-  - **[List of Resources](Resource-Manager#List-of-resources)**
+  - **[List of Resources](Resource-Manager#list-of-resources)**
 
 ***
 ## Graphics  
