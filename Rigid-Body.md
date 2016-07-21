@@ -59,5 +59,7 @@ After you have managed to create your rigid body you probably want to do somethi
 
 (* only in 3D)(** only in 2D)
 
+There is also implementations for _get_ method counter parts for each set method.
+
 ## Listeners
 A rigid body can have a listener registered for it. Contact listeners are designed to be a multipurpose attachment for colliders. For example listeners could be used as triggers. See [Contact Listeners](https://github.com/Jopnal/Jopnal/wiki/Contact-Listeners) for more detailed information.
