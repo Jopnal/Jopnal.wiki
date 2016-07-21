@@ -14,7 +14,7 @@ To use sensors in your project all you need to do is to call the use method with
 // Call use (returns true if sensor is available for use, false if not)
 if(jop::Sensor::use(jop::Sensor::Type::Gyroscope))
 {
-    //Gyroscope successfully taken into use.
+    // Gyroscope successfully taken into use.
 }
 ```
 When you want to access the data in your sensor you have to call getData method with sensor type as a parameter. 
