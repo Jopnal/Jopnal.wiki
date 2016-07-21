@@ -47,4 +47,4 @@ After you have managed to create your rigid body you probably want to do somethi
 5. etc etc
 
 ## Listeners
-A rigid body can have a listener registered for it that are designed to be a multipurpose attachment for colliders. For example listeners could be used as triggers. See [Contact Listeners](https://github.com/Jopnal/Jopnal/wiki/Contact-Listeners) for more detailed information.
+A rigid body can have a listener registered for it. Contact listeners are designed to be a multipurpose attachment for colliders. For example listeners could be used as triggers. See [Contact Listeners](https://github.com/Jopnal/Jopnal/wiki/Contact-Listeners) for more detailed information.
