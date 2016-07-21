@@ -3,8 +3,8 @@
 ## Pre-requisites
 When creating a `RigidBody` component it needs a reference to [World](https://github.com/Jopnal/Jopnal/wiki/Physics-World) and `ConstructInfo` as parameters.
 
-### Construct Info
-Construct info contains some vital data needed for rigid bodies such as:
+### ConstructInfo
+ConstructInfo contains some vital data needed for rigid bodies such as:
 * Collision shape ([CollisionShape](https://github.com/Jopnal/Jopnal/wiki/CollisionShape))
 * Body type (See types below)
 * Mass
