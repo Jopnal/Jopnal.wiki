@@ -1,7 +1,7 @@
 Compound shapes are used when you want to combine multiple different collision shapes into one single shape. Compound shape allows you to use rough collision shapes to create very complex colliders and this can be very useful to optimize your games performance. When it comes to physics its always better to make it as simple as possible to avoid unnecessary calculation.
 
 ## Usage
-By getting a compound shape from resource manager it will hold no data before the first collision shape gets added. After you have your initial shape attached the following ones will be added relative to the first shape. See ([CollisionShape](https://github.com/Jopnal/Jopnal/wiki/CollisionShape) for more.
+By getting a compound shape from resource manager it will hold no data before the first collision shape gets added. After you have your initial shape attached the following ones will be added relative to the first shape. See [CollisionShape](https://github.com/Jopnal/Jopnal/wiki/CollisionShape) for more.
 ```C++
 // Load collision shape like any other
 auto& compound = jop::ResourceManager::getNamed<jop::CompoundShape>("Compound");
