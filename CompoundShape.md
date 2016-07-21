@@ -13,8 +13,8 @@ auto& box = jop::ResourceManager::getNamed<jop::BoxShape>("box", 2.f);
 
 // Create Transform variable to determine where the shape goes
 glm::vec3 position(0.f, 0.f, 0.f);
-glm::vec3 scale(1.f);
-glm::vec3 rotation(0.f);
+glm::vec3 scale(1.f, 1.f, 1.f);
+glm::vec3 rotation(0.f, 0.f, 0.f);
 jop::Transform::Variables tVar(position, scale, rotation);
 
 // When adding first child you will also determine the center point for your compound
@@ -35,6 +35,5 @@ jop::Transform::Variables tVar2(position2, scale2, rotation2);
 
 // Add shape to compound
 compound.addChild(sphere, tVar2);
-
 // Now we have a compound with a BoxShape in the middle and a SphereShape to the left of it.
 ```
