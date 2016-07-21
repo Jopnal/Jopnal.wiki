@@ -12,5 +12,5 @@ There are two overloads of the `load` method
 ```C++
 // Convex hull shape is used same way as other collision shapes
 // You just need to setup your vertices vector properly
-auto& convexHull = jop::ResourceManager::getNamed<jop::ConvexHullShape>("chull", vertices)"
+auto& convexHull = jop::ResourceManager::getNamed<jop::ConvexHullShape>("chull", vertices);
 ```
