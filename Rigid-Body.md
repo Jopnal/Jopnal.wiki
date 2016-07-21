@@ -32,19 +32,32 @@ Sensor types (= no collision response)
 
 ### 2D vs 3D
 There are different implementations for 2D and 3D. What this means for you is that when dealing with 2D you just need to use the 2D suffix properly and to remember use the correct dimensions. All the method calls are similar for both 2D and 3D.
-
+***
 ## Usage
 Using rigid bodies is quite simple after you've got the pre-requisites down. It is just like using any other `Component`.
 ```C++
 myObject->createComponent<jop::RigidBody>(getWorld<3>(), myInfo);
 ```
+
 ### Interacting with RigidBody
 After you have managed to create your rigid body you probably want to do something with it. There are multiple methods for manipulating the rigidbody in the physics world.
-1. setGravity(const float scale) // not similar in 2D/3D ?
-2. setLinearVelocity(const glm::vec3& linearVelocity)
-3. setAngularVelocity(const glm::vec3& angularVelocity)
-4. applyForce(
-5. etc etc
+
+1. `setGravity`*
+2. `setLinearVelocity`
+3. `setLinearFactor`*
+4. `setAngularVelocity`
+5. `setAngularFactor`*
+6. `applyForce`
+7. `applyCentralForce`
+8. `applyImpulse`
+9. `applyCentralImpulse`
+10. `applyAngularImpulse`**
+11. `applyLinearImpulse`**
+12. `applyTorque`
+13. `applyTorqueImpulse`
+14. `clearForces`*
+
+(* only in 3D)(** only in 2D)
 
 ## Listeners
 A rigid body can have a listener registered for it. Contact listeners are designed to be a multipurpose attachment for colliders. For example listeners could be used as triggers. See [Contact Listeners](https://github.com/Jopnal/Jopnal/wiki/Contact-Listeners) for more detailed information.
