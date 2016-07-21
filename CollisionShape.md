@@ -29,4 +29,4 @@ There are plenty of pre-made collision shapes to choose from to achieve the best
 * TODO
 
 ## Performance
-You should not face any specific performance issues and don't need to worry about it, but if you do its good to keep in mind when working with collision shapes that physics can affect your games performance. So to optimize your physics world you should try to simplify your physics as much as possible. What this means in practice is that try to achieve your goals with as few collision shapes as possible and as simple shapes as possible.
+You should not face any specific performance issues and don't need to worry about it, but if you do its good to keep in mind when working with collision shapes that complex physics can affect your games performance. So to optimize your physics world you should try to simplify your physics as much as possible. What this means in practice is that try to achieve your goals with as few collision shapes as possible and as simple shapes as possible.
