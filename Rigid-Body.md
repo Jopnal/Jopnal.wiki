@@ -40,7 +40,7 @@ myObject->createComponent<jop::RigidBody>(getWorld<3>(), myInfo);
 ```
 
 ### Interacting with RigidBody
-After you have managed to create your rigid body you probably want to do something with it. There are multiple methods for manipulating the rigidbody in the physics world.
+After you have managed to create your rigid body you probably want to do something with it. There are multiple methods for manipulating the rigidbody in the physics world. All the details on methods can be found in the reference pages (2D [3D](http://jopnal.net/Doxygen/classjop_1_1_rigid_body.html))
 
 1. `setGravity`*
 2. `setLinearVelocity`
