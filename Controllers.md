@@ -36,7 +36,7 @@ if(jop::Controller::isButtonDown(0, jop::Controller::XBox::B))
 {
 if(jop::Controller::leftStickOffset(0).y>=0.8f)
 exampleClimpUp();
-if(jop::Controller::leftStickOffset(0).y<=-0.8f)
+else if(jop::Controller::leftStickOffset(0).y<=-0.8f)
 exampleDropDown();
 }
 ```  
