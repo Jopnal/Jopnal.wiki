@@ -32,9 +32,12 @@ static glm::vec2 leftStickOffset(const int index);
 ```  
 for example:
 ```C++
-if(jop::Controller::isButtonDown(0, jop::Controller::XBox::A))
+if(jop::Controller::isButtonDown(0, jop::Controller::XBox::B))
 {
-//do something
+if(jop::Controller::leftStickOffset(0).y>=0.8f)
+exampleClimpUp();
+if(jop::Controller::leftStickOffset(0).y<=-0.8f)
+exampleDropDown();
 }
 ```  
 
