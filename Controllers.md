@@ -1,4 +1,4 @@
-`Jopnal` can support up to 16 controllers or joysticks, except on android `Jopnal` can currently support only one controller. There are a total of five callbacks for controller handling. 
+`Jopnal` can support up to 16 controllers or joysticks, except on android `Jopnal` can currently handle only one controller. There are a total of five callbacks for controller handling. 
 
 ### Connects/disconnects
 `WindowEventHandler` is able to detect when controllers are connected or disconnected. The callbacks for this are:  
