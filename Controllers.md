@@ -20,3 +20,22 @@ void controllerButtonPressed(const int index, const int button);
 void controllerButtonReleased(const int index, const int button);
 ```  
 The `Controller` class has enumerations for controller buttons.
+
+### Realtime
+Functions:  
+```C++
+static int controllersPresent();
+static bool iscontrollerPresent(const int index);
+static bool isButtonDown(const int index, const int Button);
+static glm::vec2 rightStickOffset(const int index);
+static glm::vec2 leftStickOffset(const int index);
+```  
+The `Controller` class has enumerations for controller buttons.
+
+for example:
+```C++
+if(jop::Controller::isButtonDown(0, jop::Controller::XBox::A))
+{
+//do something
+}
+```  
