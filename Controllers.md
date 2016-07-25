@@ -27,8 +27,8 @@ Functions:
 static int controllersPresent();
 static bool iscontrollerPresent(const int index);
 static bool isButtonDown(const int index, const int Button);
-static glm::vec2 rightStickOffset(const int index);
 static glm::vec2 leftStickOffset(const int index);
+static glm::vec2 rightStickOffset(const int index);
 ```  
 for example:
 ```C++
