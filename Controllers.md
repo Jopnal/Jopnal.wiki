@@ -30,8 +30,6 @@ static bool isButtonDown(const int index, const int Button);
 static glm::vec2 rightStickOffset(const int index);
 static glm::vec2 leftStickOffset(const int index);
 ```  
-The `Controller` class has enumerations for controller buttons.
-
 for example:
 ```C++
 if(jop::Controller::isButtonDown(0, jop::Controller::XBox::A))
@@ -39,3 +37,5 @@ if(jop::Controller::isButtonDown(0, jop::Controller::XBox::A))
 //do something
 }
 ```  
+
+The `Controller` class has enumerations for controller buttons.
