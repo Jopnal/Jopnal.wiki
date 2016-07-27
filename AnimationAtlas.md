@@ -12,11 +12,10 @@ const glm::uvec2 frames(5, 5);
 // Load atlas with path to your sheet and frames
 animAtlas.load("sheet.png", frames);
 ```
-In the case you might have different sized frames for different animations inside your atlas, you need to calculate the frames correctly for each of those animations. You need to have an atlas for each different frame size you might have.
+In the case you might have different sized frames for different animations inside your atlas, you need to calculate the frames correctly for each of those animations.
 ```C++
-// Get resources for each atlas you are going to need
-auto& atlas1 = jop::ResourceManager::getEmpty<jop::AnimationAtlas>("atlas1");
-auto& atlas2 = jop::ResourceManager::getEmpty<jop::AnimationAtlas>("atlas1");
+// Get your animation atlas resource
+auto& animAtlas = jop::ResourceManager::getEmpty<jop::AnimationAtlas>("atlas");
 
 // How many frames does each part of the sheet have?
 const glm::uvec2 frames(5, 5);
@@ -30,11 +29,10 @@ glm::vec2 min2(100, 100);
 glm::vec2 max2(200, 200);
 
 // Load only the area bounded by min1, max1 from the sheet
-atlas1.load("sheet.png", frames1, min1, max2);
+animAtlas.load("sheet.png", frames1, min1, max2);
 // Load only the area bounded by min2, max2 from the same sheet
-atlas2.load("sheet.png", frames2, min2, max2);
+animAtlas.load("sheet.png", frames2, min2, max2);
 ```
-
 
 ### Sprite sheet requirements
 For each animation inside the sheet the dimensions of the frames must stay constant. What this means is that you can have a sprite sheet which has multiple different animations with variable frame sizes for each animation, but when creating `AnimatedSprite` you need to have constant frame size for each different animation you wish to use.
