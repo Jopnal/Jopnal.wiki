@@ -38,9 +38,9 @@ To use this specific texture in drawing the texture in atlas needs to be set for
 ```
 1. For `RectangleMesh` the parameters are simply the size of the mesh and the maximum and minimum bounds which we get from the atlas (getCoordinates()) 
 
-2. The first overload for `BoxMesh` takes as parameters the size for the box mesh, reference to the atlas, texture indexes for each side of the box and a bool value if the textures should be on the outside or inside of the box.
+2. The first overload for `BoxMesh` takes as parameters the size for the box mesh, reference to the atlas, texture indexes for each face of the box and a bool value if the textures should be on the outside or inside of the box.
 
-3. The second overload for `BoxMesh` does not take the reference to the atlas, but takes the coordinates for each side of the box.
+3. The second overload for `BoxMesh` does not take the reference to the atlas, but takes the coordinates for each face of the box.
 
 ### Loading from JSON file
 Instead of writing every textures path separately you can create a JSON file which contains all the paths to the textures you wish to add into the atlas. Or if you have a single file containing a sheet of textures you can create a file where you specify where each texture is inside your file. These may come handy when creating and loading sprite sheets for example.
