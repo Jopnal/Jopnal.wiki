@@ -52,7 +52,7 @@
   - **[Off-Screen Rendering](Camera#off-screen-rendering)**
 - **[Drawables](Drawables)**  
   - **[GenericDrawable](Drawables#genericdrawable)**
-- **[Model](Model)**
+- **[Mesh](Mesh)**
 - **[ModelLoader](ModelLoader)**
 - **[ShaderAssembler](Shader-Assembler)**
 - **[Material](Material)**
