@@ -62,7 +62,7 @@
   - **[EnvironmentRecorder](Reflections#environmentrecorder)**
 - **[Text](Text)**
 - **[TextureAtlas](TextureAtlas)**
-  - **[Load from JSON file](TextureAtlas#Loading-from-JSON-file)**
+  - **[Load from JSON file](TextureAtlas###Loading-from-JSON-file)**
 - **[AnimationAtlas](AnimationAtlas)**
 - **[AnimatedSprite](AnimatedSprite)**
   
