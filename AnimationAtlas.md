@@ -25,8 +25,8 @@ const glm::uvec2 frames2(4, 5); // Second part of the sheet only has 4 frames on
 glm::vec2 min1(0,0);
 glm::vec2 max1(100, 100);
 // Second part of the sheet contains 4x5 frames of the size 25x20
-glm::vec2 min2(100, 100);
-glm::vec2 max2(200, 200);
+glm::vec2 min2(0, 100);
+glm::vec2 max2(100, 200);
 
 // Load only the area bounded by min1, max1 from the sheet
 animAtlas.load("sheet.png", frames1, min1, max2);
