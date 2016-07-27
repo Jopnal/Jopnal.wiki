@@ -74,6 +74,8 @@ To begin a loading phase, call `ResourceManager::beginLoadPhase()`. After this c
   - CubemapDepth
   - Texture2D
   - Texture2DDepth
+  - [TextureAtlas](TextureAtlas)
+  - [AnimationAtlas](AnimationAtlas)
 - [Font](Font)
 - [Material](Material)
 - Shader
