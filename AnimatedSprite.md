@@ -24,6 +24,6 @@ There are some key methods you need to use to get your animation working.
 
 Minimalist use of animated sprite:
 ```C++
-myObject->createComponent<jop::AnimatedSprite>(getRenderer()).setAtlas(atlas).setAnimationRange(0, 5).setFrameTime(0.1f).play();
+myObject->getComponent<jop::AnimatedSprite>().setAtlas(atlas).setAnimationRange(0, 5).setFrameTime(0.1f).play();
 ```
 The update method inside is called internally so you do not need to worry about updating the sprite yourself.
