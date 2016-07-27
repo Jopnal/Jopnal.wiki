@@ -61,9 +61,9 @@
 - **[Reflections](Reflections)**
   - **[EnvironmentRecorder](Reflections#environmentrecorder)**
 - **[Text](Text)**
--**[TextureAtlas](TextureAtlas)**
--**[AnimationAtlas](AnimationAtlas)**
--**[AnimatedSprite](AnimatedSprite)**
+- **[TextureAtlas](TextureAtlas)**
+- **[AnimationAtlas](AnimationAtlas)**
+- **[AnimatedSprite](AnimatedSprite)**
   
 ***  
 ## Physics 
