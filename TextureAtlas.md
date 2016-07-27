@@ -17,7 +17,8 @@ myAtlas.load(atlasSize, myTexture1, myTexture2, myImage1, "cat.png");
 ### Accessing textures inside atlas
 After you have created your atlas and added textures inside it you will at some point need to retrieve specific textures from the atlas. The way this works is that you can get the coordinates of a single texture inside the texture atlas by specifying the index of the texture. The indexes of textures inside the atlas will be in the same order as you have loaded them starting from 0.
 ```C++
-// Coordinates are in the form of a pair of two vectors first one containing the minimum bounds of the texture
+// Coordinates are in the form of a pair of two vectors 
+// first one containing the minimum bounds of the texture
 // and second one the maximum bounds of the texture
 std::pair<glm::vec2, glm::vec2> coords;
 // Get the coordinates for second texture inside atlas
