@@ -26,4 +26,4 @@ Minimalist use of animated sprite:
 ```C++
 myObject->getComponent<jop::AnimatedSprite>().setAtlas(atlas).setAnimationRange(0, 5).setFrameTime(0.1f).play();
 ```
-**Note: **The update method is called internally so you do not need to worry about updating the sprite yourself.
+**Note:** The update method is called internally so you do not need to worry about updating the sprite yourself.
