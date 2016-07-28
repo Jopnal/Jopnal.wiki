@@ -18,7 +18,7 @@ There are some key methods you need to use to get your animation working.
 1. `setAnimationRange` is where you determine which frames inside the atlas you wish to use for this animation.
 2. `setFrameTime` is used to determine how long each frame is displayed.
 3. `setAtlas` is used to bind animation atlas to this sprite.
-4. `play` starts the animation and repeats it as many times as given value. (-1 = loop forever)
+4. `play` starts the animation and repeats it as many times as given value. (default value is 1 and -1 will loop forever)
 5. `stop` stops the animation. This is called by default when you create the sprite. When resuming animation by calling `play` the animation will start from the first frame in the range.
 6. `pause` pauses the animation. When you resume animation by calling `play` the animation will continue from the frame you called pause on.
 
