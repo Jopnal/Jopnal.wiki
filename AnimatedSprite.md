@@ -19,8 +19,8 @@ There are some key methods you need to use to get your animation working.
 2. `setFrameTime` is used to determine how long we will take for each frame,
 3. `setAtlas` is used to bind animation atlas to this sprite.
 4. `play` starts the animation
-5. `stop` stops the animation. This is called by default when you create the sprite. When resuming animation by calling `play` you will start the animation from the first frame in the range.
-6. `pause` pauses the animation. When you resume animation by calling `play` you will continue animation from the frame you called pause on.
+5. `stop` stops the animation. This is called by default when you create the sprite. When resuming animation by calling `play` the animation will start from the first frame in the range.
+6. `pause` pauses the animation. When you resume animation by calling `play` the animation will continue from the frame you called pause on.
 
 Minimalist use of animated sprite:
 ```C++
