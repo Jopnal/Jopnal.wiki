@@ -80,19 +80,19 @@ To begin a loading phase, call `ResourceManager::beginLoadPhase()`. After this c
 - [Material](Material)
 - Shader
 - ShaderProgram
-- CollisionShape
+- [CollisionShape](CollisionShape)
   - BoxShape
   - CapsuleShape
-  - CompundShape
+  - [CompundShape](CompoundShape)
   - ConeShape
-  - ConvexHullShape
+  - [ConvexHullShape](ConvexHullShape)
   - CylinderShape
   - FrustumShape
   - InfinitePlaneShape
   - RectangleShape
   - SphereShape
-  - TerrainShape
-- CollisionShape2D
+  - [TerrainShape](TerrainShape)
+- [CollisionShape2D](CollisionShape)
   - BoxShape2D
   - CapsuleShape2D
   - CircleShape2D
