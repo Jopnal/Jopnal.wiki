@@ -66,7 +66,10 @@ To begin a loading phase, call `ResourceManager::beginLoadPhase()`. After this c
 - [SoundBuffer](Sound-Buffer)
 - Mesh
   - BoxMesh
+  - CapsuleMesh
   - CircleMesh
+  - ConeMesh
+  - CylinderMesh
   - RectangleMesh
   - SphereMesh
 - Texture
