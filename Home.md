@@ -1,4 +1,4 @@
 <h3 align="center"><b><a href="https://github.com/DrJonki/Jopnal/wiki/Tutorial-Index"><img src="https://s31.postimg.org/ardgei16z/Tutorials.png" width="300" height="100"></img></a></b></h3>
-<h3 align="center"><b><a href="http://jopnal.net/Doxygen/index.html"><img src="http://s15.postimg.org/4xrfpyp9n/Reference_v2_1.png" width="300" height="100"></img></a></b></h3>
+<h3 align="center"><b><a href="http://jopnal.net/Doxygen/index.html"><img src="https://s31.postimg.org/lfynti9dn/Reference.png" width="300" height="100"></img></a></b></h3>
 <h3 align="center"><b><a href="https://github.com/DrJonki/Jopnal/wiki/Contribute"><img src="http://s15.postimg.org/flzs2jomj/Contribute_v2_1.png" width="300" height="100"></img></a></b></h3>
-<h3 align="center"><b><a href="https://github.com/DrJonki/Jopnal/wiki/Credits"><img src="http://s15.postimg.org/tcznr0o6j/Credits_v2_1.png" width="300" height="100"></img></a></b></h3>
+<h3 align="center"><b><a href="https://github.com/DrJonki/Jopnal/wiki/Credits"><img src="https://s32.postimg.org/6qf26wg7p/Credits.png" width="300" height="100"></img></a></b></h3>
