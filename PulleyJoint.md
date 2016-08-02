@@ -2,10 +2,6 @@
 
 Creates a pulley between the given rigidbodies. Simplified: as one body falls down, the other rises up. Distance between the bodies does not matter.
 
-## PulleyJoint 3D  
-
-WIP
-
 ## PulleyJoint 2D  
 
 Construction:  
