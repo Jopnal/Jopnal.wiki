@@ -10,6 +10,6 @@ WIP
 
 Construction:  
 `const float ratio,` Ratio in which the length between the bodies increases/decreases in relation to each other.  
-`const glm::vec2& groundAnchorA, const glm::vec2& groundAnchorB,`  Global coordinates where each body's connection is locked to.
+`const glm::vec2& groundAnchorA, const glm::vec2& groundAnchorB,`  Global coordinates where each body's connection is locked to.  
 `const glm::vec2& localAnchorA = glm::vec2(0.f, 0.f),` Local coordinates where the connection in the body starts from. Center by default.  
 `const glm::vec2& localAnchorB = glm::vec2(0.f, 0.f)`  
