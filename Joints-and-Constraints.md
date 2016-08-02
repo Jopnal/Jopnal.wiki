@@ -20,10 +20,12 @@ auto& craneChain = findChild("crane").getComponent<jop::RigidBody>()->link<jop::
 ## Joints  
 There are many pre-made Joints which can be used in several ways to achieve different results. Keep in mind that a single rigidbody can have several joints connected to it. Don't be afraid to experiment with different combinations!
 
-### 3D Joints  
-
-* [GearJoint](https://github.com/Jopnal/Jopnal/wiki/Joints/GearJoint)
-
-
-### 2D Joints  
+* [GearJoint](https://github.com/Jopnal/Jopnal/wiki/GearJoint)
+* [MotorJoint](https://github.com/Jopnal/Jopnal/wiki/MotorJoint)
+* [PistonJoint](https://github.com/Jopnal/Jopnal/wiki/PistonJoint)
+* [PulleyJoint](https://github.com/Jopnal/Jopnal/wiki/PulleyJoint)
+* [RopeJoint](https://github.com/Jopnal/Jopnal/wiki/RopeJoint)
+* [RotationJoint](https://github.com/Jopnal/Jopnal/wiki/RotationJoint)
+* [WeldJoint](https://github.com/Jopnal/Jopnal/wiki/WeldJoint)
+* [WheelJoint](https://github.com/Jopnal/Jopnal/wiki/WheelJoint)
 
