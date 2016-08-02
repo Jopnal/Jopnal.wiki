@@ -6,6 +6,8 @@ The `link` takes the joint-to-be-created in as a template argument.
 Next argument is the second rigidbody to attach the joint to. This is designated as `bodyB`.
 Rest of the arguments are specific to each joint.
 
+Each joint has specific functions to retrieve and apply new values to the most crucial areas of the joint.
+
 Note:  
 At least one of the rigidbodies being linked must be a dynamic body.
 ```C++
