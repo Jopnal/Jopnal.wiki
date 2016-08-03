@@ -38,8 +38,19 @@ There are many pre-made Joints which can be used in several ways to achieve diff
 auto& craneChain = findChild("crane").getComponent<jop::RigidBody>()->link<jop::RopeJoint>(*findChild("chain")->getComponent<jop::RigidBody>(), false);
 ```  
 
+```C++  
+// Calling joint functions
+findChild("cylinder1")->createComponent<jop::RigidBody2D>(getWorld<2>(), info2)
+    .link<jop::RotationJoint2D>(starReady, true)
+    .enableMotor(true)
+    .setMotorForces(2.f, 500.f);
+
+```
+
 ```C++
 //WRECKING BALL DEMO
+
+//Creates a wall of boxes and smashes it with a freely-moving wrecking ball
 
 //Floor
 {
