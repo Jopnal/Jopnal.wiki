@@ -15,6 +15,7 @@ Construction:
 
 ## WheelJoint 2D  
 
+Construction:  
 `const glm::vec2& axis,`  
 `const glm::vec2& localAnchorA,`  
 `const glm::vec2& localAnchorB = glm::vec2(0.f, 0.f)`  
