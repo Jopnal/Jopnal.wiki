@@ -73,7 +73,7 @@
 - **[Collision Checks](Collision-Checks)**
 - **[Contact Listeners](Contact-Listeners)**
   - **[Registering a Contact Listener](Contact-Listeners#Registering-a-Contact-Listener)**
-- **[Joints & Constraints](Joints-and-Constraints)**
+- **[Joints](Joints)**
 
 ***  
 ## Audio  
