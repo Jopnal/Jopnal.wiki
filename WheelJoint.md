@@ -9,7 +9,7 @@ Construction:
 `const glm::vec3& jPos = glm::vec3(0.f, 0.f, FLT_MAX)` 
 
 `maxSteering` Maximum steering in radians. Applies to both +/- directions.  
-`jRot` Rotation of the joint. By default is calculated via chassis and wheel global positions.  
+`jRot` Rotation of the joint. By default is calculated via chassis and wheel global positions to be axis-aligned either by X- or Z-axis.  
 `jPos` Position of the joint in world coordinates. By default goes to the middle of the wheel.  
 
 
