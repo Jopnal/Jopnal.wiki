@@ -33,6 +33,7 @@ There are many pre-made Joints which can be used in several ways to achieve diff
 // Calling link from the first rigidbody.
 // Creating a RopeJoint.
 // Passing the second rigidbody in as the first argument.
+// Should the linked bodies collide with each other.
 // Other arguments as listed in the joint's constructor.
 auto& craneChain = findChild("crane").getComponent<jop::RigidBody>()->link<jop::RopeJoint>(*findChild("chain")->getComponent<jop::RigidBody>(), false);
 ```  
