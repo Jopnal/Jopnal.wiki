@@ -56,12 +56,12 @@ findChild("cylinder1")->createComponent<jop::RigidBody2D>(getWorld<2>(), info2)
 {
     std::vector<glm::vec3> floor =
     {
-        glm::vec3(90.f, 0.f, 90.f);
-        glm::vec3(90.f, 0.f, -90.f);
-        glm::vec3(-90.f, 0.f, 90.f);
-        glm::vec3(-90.f, 0.f, -90.f);
-        glm::vec3(-90.f, 0.f, 90.f);
-        glm::vec3(90.f, 0.f, -90.f);
+        glm::vec3(90.f, 0.f, 90.f),
+        glm::vec3(90.f, 0.f, -90.f),
+        glm::vec3(-90.f, 0.f, 90.f),
+        glm::vec3(-90.f, 0.f, -90.f),
+        glm::vec3(-90.f, 0.f, 90.f),
+        glm::vec3(90.f, 0.f, -90.f)
     };
 
     jop::RigidBody::ConstructInfo groundInfo(jop::ResourceManager::getNamed<jop::TerrainShape>("ground", floor));
