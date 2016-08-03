@@ -1,6 +1,8 @@
 Joints are a more advanced feature mainly used to build systems where rigidbodies interact with each other. For example: hydraulic press, pulley, car wheels. These are sometimes called constraints in other development tools.  
 
 ## Usage  
+
+### Creation  
 Creating a Joint is done by calling `link` from a rigidbody. This should generally be the heavier, larger or completely static body. This is designated as the `bodyA`.  
 
 Template argument:  
@@ -15,6 +17,10 @@ Each joint has specific functions to retrieve and apply new values to the most c
 
 Note:  
 At least one of the rigidbodies being linked must be a dynamic body.  
+Some joints take in quaternions. `glm::eulerAngles`-functions can be used to convert to-and-from these to radians.  
+
+### Destruction  
+Breaking a joint 
 
 ## Joints  
 There are many pre-made Joints which can be used in several ways to achieve different results. Keep in mind that a single rigidbody can have several joints connected to it. Don't be afraid to experiment with different combinations!
