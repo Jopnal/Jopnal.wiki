@@ -11,7 +11,7 @@ Construction:
 ## RotationJoint 2D  
 
 Construction:  
-`const glm::vec2& localAnchorA= glm::vec2(0.f,0.f)` Position of the joint in local coordinates of bodyA. Center of bodyA by default.  
+`const glm::vec2& localAnchorA = glm::vec2(0.f,0.f)` Position of the joint in local coordinates of bodyA. Center of bodyA by default.  
 
 Anchor point in bodyB can not be changed and is always at the center of the body.  
 
