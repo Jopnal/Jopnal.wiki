@@ -86,4 +86,5 @@
 ## Examples
 
 - **[Spinning Box](Spinning-Box-Example)**
-  - **[With a single directional light](Spinning-Box-Example-with-Light)**
+  - **[With a single directional light](Spinning-Box-Example-with-Light)**  
+- **[Wrecking Ball](Wrecking-Ball-Example)**
