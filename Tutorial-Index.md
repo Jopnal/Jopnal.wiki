@@ -69,7 +69,7 @@
 - **[World](Physics-World)**
 - **[CollisionShape](CollisionShape)**
 - **[RigidBody](Rigid-Body)**
-  - **[ConstructInfo](Rigid-Body#Construct-Info)**
+  - **[ConstructInfo](Rigid-Body#constructinfo)**
 - **[Collision Checks](Collision-Checks)**
 - **[Contact Listeners](Contact-Listeners)**
   - **[Registering a Contact Listener](Contact-Listeners#Registering-a-Contact-Listener)**
