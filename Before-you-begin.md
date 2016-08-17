@@ -2,7 +2,9 @@ On this page you'll find some important notes about Jopnal Engine that you shoul
 
 ### Scope & stability
 - Jopnal Engine has not been designed to be suitable for big projects out-of-the-box. You'll need to have decent knowledge about game engineering & computer graphics before attempting to create huge open worlds etc.
-- As of right now, the engine is in a highly experimental state. It has been and is being used successfully to develop simple game projects, but there is still work to be done before we're comfortable calling it stable.
+- As of right now, the engine is in a highly experimental state (particularly true for Android). It has been and is being used successfully to develop simple game projects, but there is still work to be done before we're comfortable calling it stable.
 
 ### Internals
 - Jopnal Engine uses radians instead of degrees everywhere, **no exceptions**. If you prefer to work with degrees, there are [glm::degrees](http://glm.g-truc.net/0.9.4/api/a00136.html#ga034bdb53d458242c506e4d830c7df3aa) and [glm::radians](http://glm.g-truc.net/0.9.4/api/a00136.html#ga4fb76e28851c9ff6653532566084e091).
+
+## If developing on Android
