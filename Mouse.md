@@ -46,7 +46,7 @@ If you want to restrict mouse into some area for example ingame menu, you can do
 `setClipping(const int minX, const int maxX, const int minY, const int maxY)`:  
 Parameters are equal to resolution.
 ```C++
-jop::Mouse::setClipping(0,100,0,100); ///< Mouse will be stuck in upper left corner.
+jop::Mouse::setClipping(glm::ivec2(0,100), glm::ivec2(0,100)); ///< Mouse will be stuck in upper left corner.
 ```
 You can free mouse, using `releaseClipping()`:
 ```C++
