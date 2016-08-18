@@ -78,7 +78,7 @@ public:
         static float count = 0.0f;
         count += deltaTime;
 
-        // Close the engine after five seconds or when the window close button is pushed.
+        // Close the engine after five seconds.
         if (count > 5.0f)
             jop::Engine::exit();
     }
