@@ -37,16 +37,16 @@ Available modes:
 jop::Mouse::setMouseMode(jop::Mouse::Frozen);
 ```
 ### Mouse clipping 
-You can restrict freed mouse into aplication's window, using `setClipping()`:
+You can restrict freed mouse into application's window, using `setClipping()`:
 ```C++
 jop::Mouse::setMouseMode(jop::Mouse::Visible)
 jop::Mouse::setClipping();
 ```
-If you want to restrict mouse into some area for example ingame menu, you can do so using  
-`setClipping(const int minX, const int maxX, const int minY, const int maxY)`:  
+If you want to restrict mouse into some area for example in-game menu, you can do so using  
+`setClipping(const glm::ivec2& min, const glm::ivec2& max)`:  
 Parameters are equal to resolution.
 ```C++
-jop::Mouse::setClipping(glm::ivec2(0,100), glm::ivec2(0,100)); ///< Mouse will be stuck in upper left corner.
+jop::Mouse::setClipping(glm::ivec2(0, 100), glm::ivec2(0, 100)); ///< Mouse will be stuck in upper left corner.
 ```
 You can free mouse, using `releaseClipping()`:
 ```C++
