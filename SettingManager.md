@@ -28,7 +28,12 @@ This particular example path would produce a file "filename.json" with the follo
 The first argument is the setting path, and the second is a default value. You'll need to always provide the default value in case the entry doesn't exist yet.
 
 ### Setting settings
+Setting a setting works almost identically to getting a setting, but even if the setting already exists, it is always replaced with the new value.
 
+The method for for setting a setting is, unsurprisingly, `get`:
+```C++
+jop::SettingManager::set<bool>("<setting path>", true);
+```
 
 ### Setting callbacks
 
