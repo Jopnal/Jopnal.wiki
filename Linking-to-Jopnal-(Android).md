@@ -9,4 +9,7 @@ The template project is constrained to pre-built Jopnal libraries with pre-defin
 ### Method 2
 
 1. [Build Jopnal from source and install](https://github.com/Jopnal/Jopnal/wiki/Compiling-Jopnal-(Android))
-2. WIP
+2. Add jopnal-activity as a module to your Application.mk, before your application module
+3. Link against jopnal as a shared library
+4. Link against jopnal-main as a static **whole** library
+5. Use your favorite method of building & deploying your application (ANT, Eclipse etc...)
