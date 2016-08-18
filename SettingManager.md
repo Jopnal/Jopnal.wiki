@@ -32,4 +32,25 @@ The first argument is the setting path, and the second is a default value. You'l
 
 ### Setting callbacks
 
-### Dynamic settings
+### DynamicSetting
+`DynamicSetting` is a convenience class which derives from SettingCallback. It can be used as a value which automatically changes depending on the value of the setting it corresponds to.
+
+To create a dynamic setting, define one as such:
+```C++
+jop::DynamicSetting<bool> mySetting("<settingPath>", false);
+```
+
+You may then fetch the value using the member variable `value`:
+```C++
+while (mySetting.value)
+{
+    // Do stuff when mySetting is true
+}
+
+// There's also a conversion operator
+// No need to explicitly refer to the value variable
+if (mySetting)
+{
+    // ...
+}
+```
