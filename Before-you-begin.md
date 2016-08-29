@@ -7,4 +7,8 @@ On this page you'll find some important notes about Jopnal Engine that you shoul
 ### Internals
 - Jopnal Engine uses radians instead of degrees everywhere, **no exceptions**. If you prefer to work with degrees, there are [glm::degrees](http://glm.g-truc.net/0.9.4/api/a00136.html#ga034bdb53d458242c506e4d830c7df3aa) and [glm::radians](http://glm.g-truc.net/0.9.4/api/a00136.html#ga4fb76e28851c9ff6653532566084e091).
 
+### Known issues
+- Audio functionality, as of now, is severely limited. Only buffered .wav sounds work reliably. Fixes are in the works.
+- Shadows & reflections are disabled as of now. They are usable in indev 2.0, should you wish to try them. Will be resolved very soon.
+
 ## If developing on Android
