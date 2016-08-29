@@ -12,3 +12,4 @@ On this page you'll find some important notes about Jopnal Engine that you shoul
 - Shadows & reflections are disabled as of now. They are usable in indev 2.0, should you wish to try them. Will be resolved very soon.
 
 ## If developing on Android
+- Several graphical features are missing or limited on OpenGL ES. These are for the most part mentioned in the reference.
