@@ -96,6 +96,7 @@ int main(int argc, char* argv[])
     // Run the main loop. The engine will return once jop::Engine::exit() has been called.
     return JOP_MAIN_LOOP;
 }
+```
 
 # Static linking
 To link statically, you'll need to compile Jopnal yourself. This must be done due to how some of the internal systems function.
