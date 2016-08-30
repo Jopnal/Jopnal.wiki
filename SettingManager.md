@@ -36,6 +36,24 @@ jop::SettingManager::set<bool>("<setting path>", true);
 ```
 
 ### Setting callbacks
+Setting callbacks can be used when you need to know when a specific setting changes. To define one, derive your own class from `jop::SettingCallback`:
+
+```C++
+class MyCallback : public jop::SettingCallback<bool>
+{
+    void valueChanged(const bool& newValue) override
+    {
+        // The setting has changed, do stuff with the new value...
+    }
+}
+
+// ...
+
+static MyCallback callback;
+jop::SettingManager::registerCallback("setting path", callback);
+```
+
+When callback objects are destroyed, they are automatically unbound from `SettingManager`.
 
 ### DynamicSetting
 `DynamicSetting` is a convenience class which derives from SettingCallback. It can be used as a value which automatically changes depending on the value of the setting it corresponds to.
