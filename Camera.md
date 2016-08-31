@@ -18,4 +18,4 @@ You may use camera's `setViewport` function to set the view port. It takes two f
 The view port origin is at the lower left of the screen, as is the OpenGL way.
 
 ### Off-Screen Rendering
-WIP
+`Camera` has an internal [RenderTexture](http://jopnal.net/Doxygen/classjop_1_1_render_texture.html), which always exists but by default isn't enabled. You can use Camera's `getRenderTexture()` to access it and set it up as you wish. When the render texture is valid, it will be automatically used to draw the camera's view.
