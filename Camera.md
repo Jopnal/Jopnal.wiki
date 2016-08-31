@@ -18,10 +18,4 @@ You may use camera's `setViewport` function to set the view port. It takes two f
 The view port origin is at the lower left of the screen, as is the OpenGL way.
 
 ### Off-Screen Rendering
-The functionality to render off-screen exists within `Camera`. To enable this, all you need to do is to call the following function:
-```C++
-myCamera.enableRenderTexture(true, glm::uvec2(400, 200));
-```
-This will enable a RGBA frame buffer without a depth or stencil buffer. Refer to the RenderTexture reference on how to get a depth/stencil buffer as well.
-
-The enabled render texture will stay enabled until you either explicitly disable it by passing false into `enableRenderTexture` or destroy the camera component.
+WIP
