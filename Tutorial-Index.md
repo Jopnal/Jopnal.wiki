@@ -47,7 +47,7 @@
 - **[Renderer](Renderer)**
 - **[Rendering Groups and Masks](Groups-and-Masks)**  
 - **[Rendering Passes](Rendering-passes)**
-- **[Post-processor](Post-processor)**
+- **[Post Processor](Post-processor)**
 - **[Camera](Camera)**
   - **[Off-Screen Rendering](Camera#off-screen-rendering)**
 - **[Drawables](Drawables)**
@@ -60,8 +60,6 @@
   - **[Shadows](Lighting#shadows)**
 - **[Reflections](Reflections)**
   - **[EnvironmentRecorder](Reflections#environmentrecorder)**
-- **[Text](Text)**
-- **[AnimatedSprite](AnimatedSprite)**
   
 ***  
 ## Physics 
