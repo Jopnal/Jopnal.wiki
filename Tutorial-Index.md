@@ -50,8 +50,7 @@
 - **[Post-processor](Post-processor)**
 - **[Camera](Camera)**
   - **[Off-Screen Rendering](Camera#off-screen-rendering)**
-- **[Drawables](Drawables)**  
-  - **[GenericDrawable](Drawables#genericdrawable)**
+- **[Drawables](Drawables)**
 - **[Mesh](Mesh)**
 - **[ModelLoader](ModelLoader)**
 - **[ShaderAssembler](Shader-Assembler)**
