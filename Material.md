@@ -37,6 +37,6 @@ Maps, or textures, are the next step in providing further detail. Jopnal's `Mate
 You can set a map to be used by calling `setMap`.
 
 ### Reflectivity
-Reflectivity is simply used to define the strength of the environment reflection. Zero means there's no reflection, while the value of 1 makes the surface mirror-like. The reflectivity valu ehas no effect if an environment map has not been set.
+Reflectivity is simply used to define the strength of the environment reflection. Zero means there's no reflection, while the value of 1 makes the surface mirror-like. The reflectivity value has no effect if an environment map has not been set.
 
 You can set the reflectivity value by calling `setReflectivity`.
