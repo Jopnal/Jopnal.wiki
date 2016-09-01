@@ -5,7 +5,7 @@ Drawable acts as a container for a [`Model`](https://github.com/DrJonki/Jopnal/w
 
 - You can set a drawable's mesh & material by calling `setModel`.
 - By default a drawable will fetch the shader from `ShaderManager` when you set its model, matched to the material. You may set a different shader by calling `setOverrideShader`.
-- Drawable has boolean flags that control if the object should receive lights or shadows, if it should cast shadows and if it should be reflected in dynamic environment maps. The methods for setting these are `setReceiveLights()`, `setReceiveShadows()`, `setCastShadows()` and `setReflected()`.
+- Drawable has bit field that controls if the object should receive lights or shadows, if it should cast shadows and if it should be reflected in dynamic environment maps. The method for setting these is `setFlags`.
 
 ### List of Drawables
 - Drawable
