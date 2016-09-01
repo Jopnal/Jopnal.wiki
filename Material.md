@@ -6,10 +6,13 @@ Material are used to define how a single object looks and behaves under illumina
 // Not necessary, but reduces the amount needed to type
 using MA = jop::Material::Attribute;
 
-auto mat = jop::Material("myMat", MA::Phong | MA::DiffuseMap);
+auto mat = jop::Material("myMat", false);
+mat.setAttributes(MA::Phong | MA::DiffuseMap);
 ```
 
 These attributes, once defined, would then be interpreted by `ShaderManager` and it would assemble a new shader, capable of rendering the material.
+
+Notice that the second argument passed to the material's constructor is a boolean. When it is true, the material will try to determine automatically what attributes it needs. Rules for the automatic attributes are explained in the [reference](http://jopnal.net/Doxygen/classjop_1_1_material.html#a836b3b35c6e2c791c70770e5f3596d4e). Using the automatic attributes is convenient but may be error prone. When possible, you should prefer setting the attributes manually.
 
 Notice that the material constructor takes a string as its first argument. This is because `Material` is a resource. Thus, the recommended way to load one is to use the resource manager.
 
