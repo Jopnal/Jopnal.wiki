@@ -6,4 +6,3 @@
 - [ ] There isn't any compiler generated trash lying around
 - [ ] There are no tabs, only spaces. You can check by searching for \t (make sure regular expressions are enabled)
 - [ ] All the methods, classes and variables have at least some brief documentation
-- [ ] The code has Joona's approval ;)
