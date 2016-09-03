@@ -1,5 +1,6 @@
 - [ ] The to-be-merged feature/enhancement is complete. Master shall not have any methods unimplemented if they can be implemented
 - [ ] The engine compiles on all supported platforms
+- [ ] The engine compiles without warnings
 - [ ] The engine doesn't crash
 - [ ] The engine doesn't have any apparent bugs
 - [ ] The code has been finalized to follow the [conventions](https://github.com/DrJonki/Jopnal/wiki/Coding-conventions) exactly
