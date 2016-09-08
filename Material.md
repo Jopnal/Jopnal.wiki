@@ -20,7 +20,7 @@ Maps, or textures, are the next step in providing further detail. Jopnal's `Mate
 - **Diffuse**: Defines the "base" color values for the surface
 - **Emission**: Added to the final lighting value
 - **Specular**: If this is present, it defines the areas on which the specular highlight will appear
-- **Gloss**: Used to multiply the shininess value
+- **Gloss**: An 8-bit map used to multiply the shininess value
 - **Environment**: A cube map used to reflect a surrounding environment
 - **Reflection**: Used to define the areas on which the environment will be reflected
 - **Opacity**: An 8-bit map used to define the opacity values in fully or partially transparent object
