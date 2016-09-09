@@ -23,6 +23,7 @@
 - **[Messages](Messages)**  
   - **[Commands](Commands)**
 - **[Setting Manager](SettingManager)**
+  - **[List of Important Settings](List-of-settings)**
 
 ### Input
 
