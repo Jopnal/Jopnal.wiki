@@ -4,7 +4,7 @@ Jopnal features a post-processing system with several features. These features a
 ### Tone mapping
 Tone mapping is usually used in conjunction with HDR rendering (which is supported). The tone mapping algorithm will balance out intense lighting values in heavily lit scenes, preventing the loss of visible features of the geometry.
 
-The exposure used with tone mapping can be configured with the setting `engine@Graphics|Postprocessor|Tonemapping|fExposure` (default: 1.0).
+The exposure used with tone mapping can be configured with the setting `engine@Graphics|Postprocessor|Tonemapping|fExposure` (default: 1.0). Higher values will make the final image brighter.
 
 ### Gamma correction
 [Gamma correction](http://www.cambridgeincolour.com/tutorials/gamma-correction.htm) is usually used only with lit scenes. Gamma correction will balance out the incorrect gamma values within the final scene, resulting in better image quality.
