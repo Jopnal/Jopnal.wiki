@@ -11,7 +11,7 @@ The exposure used with tone mapping can be configured with the setting `engine@G
 
 The gamma ramp value can be configured with the setting `engine@Graphics|Postprocessor|GammaCorrection|fGamma` (default: 2.2).
 
-**Using gamma correction requires the use of sRGB diffuse & emission textures. See `engine@Graphics|Texture|bAllowSRGB`.**
+**Using gamma correction requires the use of sRGB diffuse & emission textures. See** `engine@Graphics|Texture|bAllowSRGB`.
 
 ### Dithering
 Dithering is used to prevent [color banding](https://en.wikipedia.org/wiki/Colour_banding). Using this effect, however, may lead to a slightly grainy looking image in certain scenes, so you should only enable it when color banding is an issue.
