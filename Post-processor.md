@@ -19,11 +19,6 @@ Dithering is used to prevent [color banding](https://en.wikipedia.org/wiki/Colou
 ### Bloom
 [Bloom](https://en.wikipedia.org/wiki/Bloom_(shader_effect)) is a powerful effect which emphasizes really bright areas & objects. When bloom is applied, areas with bright colors will cast a visible "shadow" around them, as if the color was bleeding into their surroundings.
 
-"fThreshold": 1.0,
-                "uKernelSize": 5,
-                "fSubThresholdExponent": 4.0,
-                "bHDR": true
-
 Several configuration values exist for bloom (prefix `engine@Graphics|Postprocessor|Bloom|`):
 - `fThreshold`: What is the color intensity threshold for maximum bloom value.
 - `uKernelSize`: Size of bloom blur kernel. Higher values create a wider bloom effect, but are also more costly.
