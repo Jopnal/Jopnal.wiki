@@ -3,7 +3,7 @@ Material are used to define how a single object looks and behaves under illumina
 ### Lighting model
 `Material` has several different lighting models, each of which produces differing visuals when enabled.
 
-You may set the lighting model by calling `setLightingModel`. The models are mutually exclusive, and only one may be enabled at a time. For a list of models, see the [material reference page](http://jopnal.net/Doxygen/classjop_1_1_material.html).
+You may set the lighting model by calling `setLightingModel`. The models are mutually exclusive, and only one may be enabled at a time. For a list of models, see the [material reference page](http://jopnal.net/doxygen/classjop_1_1_material.html).
 
 ### Reflection
 The reflection values are used to define how the material reflects light. The following reflection attributes are available:
