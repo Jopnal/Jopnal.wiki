@@ -6,8 +6,8 @@
   - [Juuso Martikainen](https://github.com/Hakerai)
   - [Lassi Kesäläinen](https://github.com/Kesisto)
   - [Ville Koskinen](https://github.com/Wolohoo)  
+  - [Eetu Asikainen](https://github.com/Elbereth9001)  
   
 - **Contributors**  
-  - [SUPERKIVI](https://github.com/SUPERKIVI)
-  - [Elbereth9001](https://github.com/Elbereth9001)
+  - [SUPERKIVI](https://github.com/SUPERKIVI)  
   - [NothingMuch123](https://github.com/NothingMuch123)
