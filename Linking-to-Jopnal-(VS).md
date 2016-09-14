@@ -88,10 +88,10 @@ public:
 int main(int argc, char* argv[])
 {
     // Initialize the engine
-    JOP_ENGINE_INIT("JopTestProject", argc, argv)
+    JOP_ENGINE_INIT("JopTestProject", argc, argv);
 
-    // Create and load a TestScene
-    eng.createScene<TestScene>();
+        // Create and load a TestScene
+    jop::Engine::createScene<TestScene>();
 
     // Run the main loop. The engine will return once jop::Engine::exit() has been called.
     return JOP_MAIN_LOOP;
