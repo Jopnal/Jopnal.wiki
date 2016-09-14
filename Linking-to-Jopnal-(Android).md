@@ -6,7 +6,7 @@ Using the template is recommended if you're not familiar with the Android build 
 The template project is constrained to pre-built Jopnal libraries with pre-defined settings, although it's entirely possible to just replace the included headers & libraries.
 
 
-### Method 2
+### Method 2 (recommended)
 
 1. [Build Jopnal from source and install](https://github.com/Jopnal/Jopnal/wiki/Compiling-Jopnal-(Android))
 2. Add jopnal-activity as a module to your Application.mk, before your application module
