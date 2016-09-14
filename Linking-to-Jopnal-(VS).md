@@ -100,4 +100,4 @@ int main(int argc, char* argv[])
 To link statically, you'll need to compile Jopnal yourself. This must be done due to how some of the internal systems function.
 
 1. [Compile Jopnal](https://github.com/Jopnal/Jopnal/wiki/Compiling-Jopnal-(VC++))
-2. To be continued
+2. WIP...
