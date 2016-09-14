@@ -55,9 +55,7 @@ ___
 - Paste the code from below
 - Hit Ctrl+Shift+B to compile the program.
 - Copy "openal32.dll" and "jopnald.dll" from the "bin" folder into the Visual Studio working directory.
-- Hit F5 in Visual Studio. If you see something akin to the next picture, then congratulations, you've successfully linked Jopnal!
-
-![](http://s24.postimg.org/5u7t92qtx/finished.png)
+- Hit F5 in Visual Studio. If your screen goes black, then congratulations, you've successfully linked Jopnal!
 
 ***
 ### HelloWorld.cpp
