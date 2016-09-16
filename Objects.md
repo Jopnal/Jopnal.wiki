@@ -23,4 +23,4 @@ ref.doStuffWithTheComponent();
 - Unlike when using objects, components are guaranteed to keep the same memory address for their whole life time. Thus it's safe to refer to them using a regular reference.
 
 ### Querying objects
-WIP
+[See the `find*` methods](http://jopnal.net/doxygen/classjop_1_1_object.html#a0aca180d0d9393221dbfc5b1b60434ab)
