@@ -31,6 +31,6 @@ Here you'll learn how to build Jopnal from the ground up, using the CMake build 
 ![](https://s10.postimg.org/cw5pdqrbt/files.png)
 - **Set the start-up project. Choose any of the examples**:  
 
-![]()
+![](https://s11.postimg.org/ovckdrljn/startup.png)
 - **Hit F5, and the engine, all the dependencies and the examples will be compiled. Once done, the example you chose as the start-up will start. If this all happens successfully, you've successfully compiled Jopnal!**
 - You may now start to develop your games. You may use one of the examples as a base, or you may follow the [linking tutorial](Linking-to-Jopnal-(VS)) to create a new project from scratch (only this time using the .lib and .dll files from the compiled project).
