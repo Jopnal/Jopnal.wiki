@@ -1,5 +1,8 @@
 The resource manager is a central class to handle all your resource loading.
 
+### Resource directory
+All paths to resources must be relative to the "Resources" folder in the working directory. What this means is that your resources must be in a folder called "Resources", which exists in the same directory as your executable.
+
 ### Basic usage
 A `jop::ResourceManager` instance is loaded by `jop::Engine::loadDefaultConfiguration`. It is supposed to be used as a singleton, and any attempts to create additional instances will result in an assertion failure.  
 
