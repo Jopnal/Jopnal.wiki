@@ -16,3 +16,5 @@ Two types are already defined in the engine:
 You may also define your own render pass types by deriving your own class from `RenderPass` and overriding its `draw()` function. For directions, see the `RenderPass` [source](https://github.com/Jopnal/Jopnal/blob/master/src/Jopnal/Graphics/RenderPass.cpp).
 
 ### Default pass type & weight
+You may define the default pass type & weight, to be used with drawables when they're not specified in their constructors.
+The functions for these are: `RenderPass::setDefaultType()` and `RenderPass::setDefaultWeight()`.
