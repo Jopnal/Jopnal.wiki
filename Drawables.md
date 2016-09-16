@@ -1,7 +1,7 @@
 `Drawable` is a component which defines an additional virtual function: `draw()`. Drawables are used as proxies by `Renderer` when rendering.
 
 ### Usage
-Drawable acts as a container for a [`Model`](https://github.com/DrJonki/Jopnal/wiki/Model) and a [`Shader`](https://github.com/DrJonki/Jopnal/wiki/Shader). Additionally it defines the logic of how a single object is drawn.
+Drawable acts as a container for a `Material`, `Mesh` and a `Shader`. Additionally it defines the logic of how a single object is drawn.
 
 - You can set a drawable's mesh & material by calling `setModel`.
 - By default a drawable will fetch the shader from `ShaderManager` when you set its model, matched to the material. You may set a different shader by calling `setOverrideShader`.
