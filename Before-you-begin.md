@@ -9,7 +9,7 @@ On this page you'll find some important notes about Jopnal Engine that you shoul
 
 ### Known issues
 - ~~Audio functionality, as of now, is severely limited. Only buffered .wav sounds work reliably. Fixes are in the works.~~
-- Shadows & reflections are disabled as of now. They are usable in indev 0.2, should you wish to try them. Will be resolved very soon.
+- Shadows & reflections are disabled as of now. They are usable in indev 0.2, should you wish to try them.
 
 ## If developing on Android
 - Several graphical features are missing or limited on OpenGL ES. These are for the most part mentioned in the reference.
