@@ -1,7 +1,7 @@
 These conventions must be followed when making commits, **especially in the master branch!**
 
-**[Sample header file](https://drive.google.com/open?id=0B7yNTwO_KgKXeThCTk5RV0JGQVE)**  
-**[Sample source file](https://drive.google.com/open?id=0B7yNTwO_KgKXYU5BaC13YXF3OGs)**
+**[Sample header file](https://pastebin.com/pgbMht9V)**  
+**[Sample source file](https://pastebin.com/YHK7eGHU)**
 
 Comments marked with "Comment -" do not actually belong in the file, as you may figure.
 
@@ -18,4 +18,4 @@ Comments marked with "Comment -" do not actually belong in the file, as you may 
 - Add at least some brief documentation to every public class, method and variable before merging into master
 - When documenting methods, write **not** what the methods are, but rather **what they do**
 
-**[Documented class header sample](https://drive.google.com/open?id=0B7yNTwO_KgKXZE14SjlZYVYxYXM)**
+**[Documented class header sample](https://pastebin.com/fsNZLkMu)**
